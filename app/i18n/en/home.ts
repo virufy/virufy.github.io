@@ -52,6 +52,25 @@ const HomePage: homepage = {
       'Universities and institutions',
     ],
   },
+  validationSection: {
+    title: 'Scientific Validation and Clinical Development',
+    subtitle:
+      'Virufy\'s technology is at the research stage. This is what is under way and what has to happen before any screening result can be shared with the public.',
+    cardtitle: [
+      'Data collection: under way',
+      'Clinical validation: next',
+      'Public health approvals: required',
+      'Published work',
+    ],
+    cardtext: [
+      'Our models are trained on data from 200,000+ patients, drawn from clinical studies with hospital partners, phone-based collection campaigns and public datasets.',
+      'Clinical studies are needed to validate the AI in local conditions before any predictive result is released.',
+      'Approvals from public health authorities in each country are needed before a screening app can be offered.',
+      'Our research is described in peer-reviewed papers and preprints, and a U.S. patent has been granted.',
+    ],
+    link: 'See our publications',
+    note: 'Virufy has not been cleared or approved by any regulator and is not a medical test.',
+  },
   section4: {
     title: 'Advancing Global Health, Together.',
     subtitle:
