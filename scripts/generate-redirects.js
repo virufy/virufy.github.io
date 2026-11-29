@@ -86,7 +86,7 @@ fs.writeFileSync(jsonPath, JSON.stringify(redirects, null, 2), 'utf8');
 console.log(`Generated ${jsonPath}`);
 
 // 3. Generate Netlify _redirects file
-const redirectsLines = redirects.map(({ from, to }) => `/${from} /${to} 301!`);
+const redirectsLines = redirects.map(({ from, to }) => `/${from} ${to.startsWith('http') ? to : `/${to}`} 301!`);
 const redirectsFilePath = path.join(outDir, '_redirects');
 fs.writeFileSync(redirectsFilePath, redirectsLines.join('\n'), 'utf8');
 console.log(`Generated ${redirectsFilePath}`);
