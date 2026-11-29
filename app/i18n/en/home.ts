@@ -59,13 +59,13 @@ const HomePage: homepage = {
     cardtitle: [
       'Data collection: under way',
       'Clinical validation: next',
-      'Public health approvals: required',
+      'Regulatory requirements',
       'Published work',
     ],
     cardtext: [
       'Our models are trained on data from 200,000+ patients, drawn from clinical studies with hospital partners, phone-based collection campaigns and public datasets.',
       'Clinical studies are needed to validate the AI in local conditions before any predictive result is released.',
-      'Approvals from public health authorities in each country are needed before a screening app can be offered.',
+      'Clinical availability will depend on the applicable regulatory requirements and supporting evidence in each jurisdiction.',
       'Our research is described in peer-reviewed papers and preprints, and a U.S. patent has been granted.',
     ],
     link: 'See our publications',

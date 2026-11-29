@@ -59,13 +59,13 @@ const HomePage: homepage = {
     cardtitle: [
       'Recolección de datos: en curso',
       'Validación clínica: lo siguiente',
-      'Aprobaciones de salud pública: necesarias',
+      'Requisitos regulatorios',
       'Trabajo publicado',
     ],
     cardtext: [
       'Nuestros modelos se entrenan con datos de más de 200,000 pacientes, procedentes de estudios clínicos con hospitales asociados, campañas de recolección por teléfono y conjuntos de datos públicos.',
       'Se necesitan estudios clínicos para validar la IA en condiciones locales antes de publicar cualquier resultado predictivo.',
-      'Se necesitan aprobaciones de las autoridades de salud pública de cada país antes de ofrecer una aplicación de cribado.',
+      'La disponibilidad clínica dependerá de los requisitos regulatorios aplicables y de la evidencia que los respalde en cada jurisdicción.',
       'Nuestra investigación se describe en artículos revisados por pares y preprints, y se ha concedido una patente en Estados Unidos.',
     ],
     link: 'Ver nuestras publicaciones',
