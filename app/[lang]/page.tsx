@@ -163,7 +163,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
           }}
         >
           <ExportedImage
-            src="/images/sevenhome/Heart_image.png"
+            src="/images/sevenhome/Heart_Image.png"
             alt="Our mission background"
             width={1100}
             height={750}
