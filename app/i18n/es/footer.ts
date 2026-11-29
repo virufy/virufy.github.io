@@ -653,8 +653,8 @@ const footer: Footer = {
               },
               {
                 type: 'link',
-                text: 'study@virufy.org',
-                href: 'mailto:study@virufy.org',
+                text: 'info@virufy.org',
+                href: 'mailto:info@virufy.org',
               },
               {
                 type: 'text',
