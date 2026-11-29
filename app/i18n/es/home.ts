@@ -37,19 +37,24 @@ const HomePage: homepage = {
   impactSection: {
     title: 'Nuestro Impacto en un Vistazo',
     subtitle:
-      'Construyendo el conjunto de datos abiertos de audio de tos más grande del mundo para avanzar en la investigación de la salud respiratoria a nivel global.',
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+      'Construimos un conjunto de datos amplio y diverso de sonidos respiratorios para impulsar la investigación en salud respiratoria a nivel mundial.',
+    cardtitle: [
+      '200,000+',
+      '1,300+',
+      '9+',
+      '50+',
+    ],
     cardtext: [
-      'Muestras de tos recopiladas',
-      'Países alcanzados',
-      'Voluntarios activos',
-      'Socios de investigación',
+      'Pacientes en Nuestros Datos de Entrenamiento',
+      'Voluntarios desde 2020',
+      'Países de Nuestros Voluntarios',
+      'Universidades Representadas',
     ],
     cardsubtext: [
-      'Contribuyendo a la investigación global',
-      'Construyendo un conjunto de datos verdaderamente global',
-      'Estudiantes e investigadores',
-      'Universidades e instituciones',
+      'Estudios clínicos, campañas telefónicas y conjuntos de datos públicos',
+      'Ingeniería, investigación y operaciones',
+      'Voluntarios en 4 continentes',
+      'Entre nuestros voluntarios',
     ],
   },
   section4: {
