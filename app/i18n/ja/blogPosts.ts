@@ -11,7 +11,7 @@ export const blogPageContent = {
       'AIを用いた呼吸器の健康向上への挑戦、そのストーリー、研究インサイト、最新情報',
     bgImage: '/images/icons/icon-news-bg.png',
     tag: 'インサイトと最新情報',
-    tagIcon: '/images/icons/Blog-icon.png',
+    tagIcon: '/images/icons/Blog-Icon.png',
   },
   pillSelector: {
     options: [

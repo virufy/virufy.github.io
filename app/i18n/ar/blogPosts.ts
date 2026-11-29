@@ -11,7 +11,7 @@ export const blogPageContent = {
       'قصص ورؤى بحثية وآخر المستجدات حول تطوير صحة الجهاز التنفسي باستخدام الذكاء الاصطناعي.',
     bgImage: '/images/icons/icon-news-bg.png',
     tag: 'رؤى ومستجدات',
-    tagIcon: '/images/icons/Blog-icon.png',
+    tagIcon: '/images/icons/Blog-Icon.png',
   },
   pillSelector: {
     options: [
