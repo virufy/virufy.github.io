@@ -11,7 +11,7 @@ export const blogPageContent = {
       'Historias, hallazgos de investigación y novedades sobre el avance de la salud respiratoria impulsada por IA.',
     bgImage: '/images/icons/icon-news-bg.png',
     tag: 'Ideas y novedades',
-    tagIcon: '/images/icons/Blog-icon.png',
+    tagIcon: '/images/icons/Blog-Icon.png',
   },
   pillSelector: {
     options: [
