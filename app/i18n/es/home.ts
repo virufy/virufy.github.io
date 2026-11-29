@@ -2,8 +2,8 @@ import type { homepage } from '../types/home';
 const HomePage: homepage = {
   introSection: {
     title: 'Detección Respiratoria Impulsada por IA',
-    subtitle: 'Tu Compañero Digital de Salud',
-    text: 'Con una simple tos en tu teléfono, la IA de Virufy detecta patrones de sonido asociados con enfermedades respiratorias como COVID-19, VRS, Neumonía, Asma y EPOC',
+    subtitle: 'Convertir el sonido de la tos en información sobre la salud respiratoria',
+    text: "Virufy es una organización de investigación sin fines de lucro que desarrolla cribado acústico con IA: sonidos de tos y respiración, analizados en cualquier teléfono inteligente, como complemento escalable y no invasivo de los diagnósticos respiratorios habituales. Nuestra tecnología está en fase de investigación y no es una prueba médica.",
     missionbutton: 'Nuestra Misión',
     supportbutton: 'Apóyanos',
   },

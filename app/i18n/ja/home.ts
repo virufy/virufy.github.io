@@ -2,8 +2,8 @@ import type { homepage } from '../types/home';
 const HomePage: homepage = {
   introSection: {
     title: 'AIを活用した呼吸器ヘルススクリーニング',
-    subtitle: 'あなたの健康を支えるデジタルパートナー',
-    text: 'スマートフォンに向かって咳をするだけで、VirufyのAIが咳の音を解析し、呼吸器疾患に関連しうる特徴があるかをチェックします（COVID-19、RSV、肺炎、喘息、COPDなど）',
+    subtitle: '咳の音を、呼吸器の健康に関する手がかりへ',
+    text: "Virufyは、咳や呼吸の音をスマートフォンで解析するAI音響スクリーニングを研究する非営利の研究団体です。標準的な呼吸器診断を補う、拡張しやすく体に負担のない手段を目指しています。本技術は研究段階にあり、医療検査ではありません。",
     missionbutton: '私たちのミッション',
     supportbutton: 'ご支援のお願い',
   },
