@@ -64,7 +64,7 @@ const sevenwhoweare: Story = {
     cardtext: [
       'Pacientes en Nuestros Datos de Entrenamiento',
       'Voluntarios desde 2020',
-      'Países de Nuestros Voluntarios',
+      'Países Donde Residen Nuestros Voluntarios',
       'Universidades Representadas',
     ],
     cardsubtext: [
