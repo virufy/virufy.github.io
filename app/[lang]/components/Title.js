@@ -6,8 +6,8 @@ export default function Title({ Text, H, TitleClassProps, as = '', style = {} })
       <span className={`${TitleClassProps} ${TitleProps?.[H]}`}>{Text}</span>
     );
   }
+  const Heading = /^h[1-6]$/.test(as) ? as : 'h1';
   return (
-    // TODO: Evaluar la etiqueta H1 para cambiarla por un span
-    <h1 className={`${TitleClassProps} ${TitleProps?.[H]}`} style={style}>{Text}</h1>
+    <Heading className={`${TitleClassProps} ${TitleProps?.[H]}`} style={style}>{Text}</Heading>
   );
 }
