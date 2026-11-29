@@ -120,13 +120,14 @@ const HalfmyDAF2025Letter = () => {
             </li>
             <li>
               <strong>Initiate the Donation:</strong>
+
+              <ul className="mx-10">
+                <li>
+                  Make a grant recommendation from their DAF sponsor’s platform
+                  to <strong>Virufy</strong> (minimum grant amount $250)
+                </li>
+              </ul>
             </li>
-            <ul className="mx-10">
-              <li>
-                Make a grant recommendation from their DAF sponsor’s platform to{' '}
-                <strong>Virufy</strong> (minimum grant amount $250)
-              </li>
-            </ul>
             <li>
               Complete the{' '}
               <a
@@ -136,19 +137,19 @@ const HalfmyDAF2025Letter = () => {
                 Commitment Form
               </a>
               :
+              <ul className="mx-10">
+                <li>
+                  Fill out this simple commitment form pledging to spend at
+                  least half of their DAF account balance by{' '}
+                  <strong className="text-[#ff9900] underline">
+                    September 26, 2025
+                  </strong>
+                </li>
+                <li>
+                  Confirm their DAF grant to <strong>Virufy</strong>
+                </li>
+              </ul>
             </li>
-            <ul className="mx-10">
-              <li>
-                Fill out this simple commitment form pledging to spend at least
-                half of their DAF account balance by{' '}
-                <strong className="text-[#ff9900] underline">
-                  September 26, 2025
-                </strong>
-              </li>
-              <li>
-                Confirm their DAF grant to <strong>Virufy</strong>
-              </li>
-            </ul>
           </ol>
           <p>
             More information for donors at{' '}
@@ -171,28 +172,30 @@ const HalfmyDAF2025Letter = () => {
           <ol className="mx-10 my-2">
             <li>
               <strong>Identify and Reach Potential DAF Donors:</strong>
+
+              <ul className="mx-10">
+                <li>
+                  Board members and stakeholders may use their networks to find
+                  individuals or organizations with existing DAF accounts.
+                </li>
+                <li>
+                  Direct donors to complete the commitment form on the
+                  #HalfMyDAF website.
+                </li>
+              </ul>
             </li>
-            <ul className="mx-10">
-              <li>
-                Board members and stakeholders may use their networks to find
-                individuals or organizations with existing DAF accounts.
-              </li>
-              <li>
-                Direct donors to complete the commitment form on the #HalfMyDAF
-                website.
-              </li>
-            </ul>
             <li>
               <strong>Facilitate Efficient Fund Transfers:</strong>
+
+              <ul className="mx-10">
+                <li>
+                  Register for electronic ACH payments through Amalgamated
+                  Foundation’s GranteeView Portal to ensure we receive the money
+                  in a timely manner (funds are issued the month following each
+                  drawing).
+                </li>
+              </ul>
             </li>
-            <ul className="mx-10">
-              <li>
-                Register for electronic ACH payments through Amalgamated
-                Foundation’s GranteeView Portal to ensure we receive the money
-                in a timely manner (funds are issued the month following each
-                drawing).
-              </li>
-            </ul>
           </ol>
         </section>
         <section className="block rounded-xl bg-[#255292] px-5 py-5">
