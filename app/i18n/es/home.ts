@@ -27,8 +27,8 @@ const HomePage: homepage = {
       'Interfaz Fácil de Usar',
     ],
     cardtext: [
-      'Tu grabación de tos se convierte en características acústicas para el análisis de investigación. Virufy está en fase de investigación y no ofrece un diagnóstico.',
-      'Siéntete seguro sabiendo que tus resultados son solo para tus ojos.',
+      'De tu grabación de tos se extraen características acústicas que se analizan con fines de investigación. Virufy está en fase de investigación y no ofrece un diagnóstico.',
+      'Tu grabación se trata con privacidad y tus datos permanecen seguros y confidenciales.',
       'Interfaz fácil de usar Diseño intuitivo para una navegación fácil y una experiencia de usuario sin problemas',
     ],
     disclaimer:

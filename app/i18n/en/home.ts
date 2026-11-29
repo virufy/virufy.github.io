@@ -28,7 +28,7 @@ const HomePage: homepage = {
     ],
     cardtext: [
       'Your cough recording is converted into acoustic features for research analysis. Virufy is research-stage and does not provide a diagnosis.',
-      'Feel secure knowing that your results are only for your eyes.',
+      'Your recording is handled with privacy in mind, and your data remains secure and confidential.',
       'User-Friendly Interface Intuitive design for easy navigation and seamless user experience',
     ],
     disclaimer:
