@@ -17,15 +17,17 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     env:
-      JOBS_CSV_URL: ${{ vars.JOBS_CSV_URL }}
+      JOBS_CSV_URL_US: ${{ vars.JOBS_CSV_URL_US }}
+      JOBS_CSV_URL_UAE: ${{ vars.JOBS_CSV_URL_UAE }}
+      JOBS_CSV_URL_JP: ${{ vars.JOBS_CSV_URL_JP }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: Check configuration
         id: config
         shell: bash
         run: |
-          if [ -z "$JOBS_CSV_URL" ]; then
-            echo '::notice::JOBS_CSV_URL is unset. Skipping jobs sync.'
+          if [ -z "$JOBS_CSV_URL_US" ] && [ -z "$JOBS_CSV_URL_UAE" ] && [ -z "$JOBS_CSV_URL_JP" ]; then
+            echo '::notice::All regional CSV URLs are unset. Skipping jobs sync.'
             echo 'enabled=false' >> "$GITHUB_OUTPUT"
           else
             echo 'enabled=true' >> "$GITHUB_OUTPUT"

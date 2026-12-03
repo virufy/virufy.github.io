@@ -4,7 +4,7 @@ import { usei18n } from '../../../i18n';
 import Title from '../../components/Title';
 import englishJobDetails from '@/app/i18n/en/jobDetails';
 
-// Regional Join Virufy forms (the button above opens the US and global form)
+// Regional Join Virufy application forms.
 const UAE_FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSfuKhMOcFKcj0g_x4r3EsPd0d1lKNShRfri_xPbdKGfuieovg/viewform';
 const JAPAN_FORM_URL =
@@ -54,17 +54,21 @@ const JobDetailPage = ({
 }) => {
   const {
     jobDetails,
-    jobListing: { jobDetailSectionTitles },
+    jobListing: { jobDetailSectionTitles, regions, jobList },
   } = usei18n(lang);
   const {
     title,
+    region,
     description,
     responsibilities,
     minQualifications,
     desiredSkills,
     hours,
     questions,
-  } = jobDetails[id];
+  } = jobDetails[id] ?? {};
+  const position = jobList
+    .flatMap((group) => group.positions)
+    .find((item) => String(item.id) === id);
 
   const renderQuestions = (questions: string[]) => {
     return questions.map((element, index) => {
@@ -141,6 +145,10 @@ const JobDetailPage = ({
               </div>
             </div>
             <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+              <p>
+                {position?.remote}
+                {region && ` · ${regions[region]}`}
+              </p>
               <p>{description}</p>
             </div>
             {responsibilities && responsibilities.length > 0 && (
@@ -275,22 +283,35 @@ const JobDetailPage = ({
                   border: '1px solid rgba(22,34,58,0.2)',
                 }}
                 target="_blank"
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform"
+                href={
+                  region === 'UAE'
+                    ? UAE_FORM_URL
+                    : region === 'JP'
+                      ? JAPAN_FORM_URL
+                      : 'https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform'
+                }
               >
                 {jobDetailSectionTitles.applyButtonText}
               </Link>
             </div>
-            <p className="mb-16 w-full px-12 text-start text-sm text-[#16223A]">
-              {REGION_FORM_TEXT[lang]?.uae ?? REGION_FORM_TEXT.en.uae}{' '}
-              <Link className="underline" target="_blank" href={UAE_FORM_URL}>
-                {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
-              </Link>
-              {' · '}
-              {REGION_FORM_TEXT[lang]?.japan ?? REGION_FORM_TEXT.en.japan}{' '}
-              <Link className="underline" target="_blank" href={JAPAN_FORM_URL}>
-                {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
-              </Link>
-            </p>
+            {region === 'US' && (
+              <p className="mb-16 w-full px-12 text-start text-sm text-[#16223A]">
+                {REGION_FORM_TEXT[lang]?.uae ?? REGION_FORM_TEXT.en.uae}{' '}
+                <Link className="underline" target="_blank" href={UAE_FORM_URL}>
+                  {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+                </Link>
+                {' · '}
+                {REGION_FORM_TEXT[lang]?.japan ??
+                  REGION_FORM_TEXT.en.japan}{' '}
+                <Link
+                  className="underline"
+                  target="_blank"
+                  href={JAPAN_FORM_URL}
+                >
+                  {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+                </Link>
+              </p>
+            )}
           </div>
         </div>
       )}
