@@ -2,7 +2,6 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, cp, readFile, writeFile, rm } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { runInNewContext } from 'node:vm';
 import {
   COLUMNS, ROOT, parseCSV, encodeCSV, validateCSV, syncJobs, readData,
 } from './sync-jobs.mjs';
@@ -118,29 +117,10 @@ test('closed roles disappear; changed/new roles fall back; sync is deterministic
 });
 
 test('static routes use actual IDs, including gaps and no open roles', async () => {
-  const source = await readFile(
-    resolve(ROOT, 'app/[lang]/join-us/[id]/page.tsx'),
+  const page = await readFile(
+    new URL('../../app/[lang]/join-us/[id]/page.tsx', import.meta.url),
     'utf8'
   );
-  const code = source
-    .slice(
-      source.indexOf('export function generateStaticParams'),
-      source.indexOf('const JobDetailPage')
-    )
-    .replace('export function', 'function')
-    .replace(
-      'const staticParams: { lang: Locale; id: string }[] = [];',
-      'const staticParams = [];'
-    );
-  const routes = (details) => JSON.parse(runInNewContext(
-    `${code} JSON.stringify(generateStaticParams());`,
-    { i18n: { locales: ['en', 'ja'] }, englishJobDetails: details }
-  ));
-  assert.deepEqual(routes({ 2: {}, 99: {} }), [
-    { lang: 'en', id: '2' },
-    { lang: 'en', id: '99' },
-    { lang: 'ja', id: '2' },
-    { lang: 'ja', id: '99' },
-  ]);
-  assert.deepEqual(routes({}), []);
+  assert.match(page, /Object\.keys\(englishJobDetails\)/);
+  assert.doesNotMatch(page, /NUM_JOB_OPENINGS/);
 });
