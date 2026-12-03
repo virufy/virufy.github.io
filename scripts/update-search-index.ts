@@ -54,6 +54,7 @@ let data: {
     await parseOneYoungWorld(lang);
     await parseShareYourCough(lang);
     await parseDonate(lang);
+    await parseBlog(lang);
 
     // Create/update search-index files
     outputPath = path.join(__dirname, `../public/search-index/${lang}.json`); // To be changed once finished with the script
@@ -567,6 +568,52 @@ async function parseShareYourCough(lang: string) {
     url: `/${lang}/study/welcome`,
   });
 }
+async function parseBlog(lang: string) {
+  // blogPosts.ts default-exports the posts map, but the page hero is a named
+  // export, so import the whole module instead of using loadFile().
+  let mod;
+  try {
+    mod = await import(`../app/i18n/${lang}/blogPosts.ts`);
+  } catch (err) {
+    console.error(`❌ Failed to load blogPosts.ts for language ${lang}:`, err);
+    return;
+  }
+
+  const { blogPageContent } = mod;
+  const posts = (mod.blogPosts ?? mod.default ?? {}) as Record<
+    string,
+    { slug: string; title: string; description?: string; date?: string }
+  >;
+  const baseUrl = `/${lang}/blog`;
+
+  // Blog landing page (hero)
+  if (blogPageContent?.hero) {
+    data.push({
+      id: `${lang}-blog-hero`,
+      lang,
+      title: blogPageContent.hero.title,
+      content:
+        `${blogPageContent.hero.tag ?? ''} ${blogPageContent.hero.subtitle ?? ''}`.trim(),
+      url: baseUrl,
+    });
+  }
+
+  // Individual blog posts
+  Object.values(posts).forEach((post, index) => {
+    if (!post?.slug || !post?.title) return;
+    data.push({
+      id: `${lang}-blog-${String(index + 1).padStart(2, '0')}`,
+      lang,
+      title: post.title,
+      // Prefix with the localized blog title so searching "blog" lists posts
+      content: [blogPageContent?.hero?.title, post.date, post.description]
+        .filter(Boolean)
+        .join(' '),
+      url: `${baseUrl}/${post.slug}`,
+    });
+  });
+}
+
 async function parseDonate(lang: string) {
   const content = await loadFile(lang, 'donate');
 
