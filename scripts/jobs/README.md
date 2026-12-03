@@ -1,65 +1,72 @@
-# Volunteer roles from Google Sheets
+# Regional volunteer roles
 
-## HR setup and editing
+## HR editing
 
-Import `jobs_seed.csv` into one Google Sheet tab. Keep the header names and stable
-positive numeric IDs. Add a new unique ID for each new role; never recycle IDs.
-Set `status` to `open` or `closed`. Closed or deleted rows disappear from all four
-languages, including their detail routes. CSV row order controls category and role
-order. Keep categories together.
+Use three tabs: US and Global, UAE, and Japan. Import `seed/us.csv`,
+`seed/uae.csv`, and `seed/jp.csv` into the matching tabs. Each feed has these
+columns:
 
-Columns: `id`, `status`, `title` (listing), `detail_title` (detail page), `category`,
-`location`, `commitment`, `summary`, `responsibilities`, `qualifications`,
-`desired_skills`, `questions`.
+`id`, `status`, `title`, `detail_title`, `category`, `location`, `commitment`,
+`summary`, `responsibilities`, `qualifications`, `desired_skills`, `questions`,
+`hiring_manager`.
 
-Separate list items in commitment, responsibilities, qualifications, desired skills
-and questions with ` | `. Empty lists are allowed. Do not put that separator inside
-an item. Commas and line breaks within cells are supported. Plain text only; HTML
-and script content are rejected. Titles, categories and locations are required
-(max 300 characters); other cells allow 20,000 characters, list items 4,000.
-At most 1,000 roles and 2 MB per CSV are accepted. A header-only sheet is rejected;
-to close every role, retain the rows and mark them all closed.
+`id` and `hiring_manager` are optional columns. Keep existing US numeric IDs to
+preserve their URLs. A blank ID generates a lowercase region-prefixed title slug,
+for example `uae-executive-intern`. IDs must be unique across all tabs, including
+closed roles. A title change changes a generated URL; enter the previous ID to
+keep that URL. Never recycle IDs. `hiring_manager` is internal and is never written
+to site data or the translation TODO. Keep it blank in publicly published feeds.
 
-Some existing listing and detail titles differ; both columns preserve them. Existing
-em dash punctuation is represented as the literal escape `\u2014` in CSV and decoded
-on import to preserve the rendered text. Existing source comments and shared page
-labels are outside the role model. The Unix Administrator placeholder remains.
+To add a role, add a row in each region where it is available and set `status` to
+`open`. To close a role, mark it `closed` or delete its row in the relevant tab.
+Closed roles lose their listing and detail route. To close an entire region, keep
+at least one row marked closed. Header-only feeds are rejected.
 
-## Publish and configure
+Use ` | ` between list items in commitment, responsibilities, qualifications,
+desired skills, and questions. Empty lists are allowed. Do not use that separator
+inside an item. CSV quoting supports commas and line breaks. Content must be plain
+text. Titles, categories, and locations are required, up to 300 characters.
+Other fields allow 20,000 characters, list items 4,000. Each CSV allows up to
+1,000 rows and 2 MB. Existing punctuation can use the literal escape `\u2014`.
+The Unix Administrator placeholder is preserved.
 
-In Sheets, use File > Share > Publish to web. Select only the jobs tab and choose
-Comma-separated values (.csv), then publish. This makes that tab public: include
-only public role descriptions. Copy the published CSV URL.
+## Repository configuration
 
-In the repository, Settings > Secrets and variables > Actions > Variables, add
-`JOBS_CSV_URL` with that URL. Enable Actions and the repository setting allowing
-GitHub Actions to create pull requests. No personal access token is needed.
+Publish a separate CSV feed for each region using Sheets' Publish to web option.
+Published feeds are public. Include only public job information and leave the
+internal hiring manager column blank, or publish a separate sanitized tab.
+Configure these repository Actions variables with HTTPS CSV URLs:
+
+- `JOBS_CSV_URL_US`
+- `JOBS_CSV_URL_UAE`
+- `JOBS_CSV_URL_JP`
+
+The weekly or manually triggered workflow skips if all three are unset. Partial
+configuration fails without applying data. Changes go to a new review branch and
+a PR targeting `Testing`; the workflow never pushes directly to `Testing` or
+`main`. Enable Actions' permission to create PRs. No personal token is needed.
+Scheduled workflows must be present on the default branch.
 
 ## Local checks
 
-Use Node 20 or newer, without installing dependencies:
+Use Node 20 or newer. No dependency installation is needed.
 
 ```sh
+node scripts/jobs/sync-jobs.mjs scripts/jobs/seed
+node scripts/jobs/sync-jobs.mjs scripts/jobs/seed/us.csv scripts/jobs/seed/uae.csv scripts/jobs/seed/jp.csv
+node --test scripts/jobs/
 node scripts/jobs/export-jobs-csv.mjs
-node scripts/jobs/sync-jobs.mjs scripts/jobs/jobs_seed.csv
-node --test scripts/jobs/sync-jobs.test.mjs
 ```
 
-The exporter overwrites the seed using current English data; normally leave the
-seed as the initial import. To fetch the configured Sheet locally, set
-`JOBS_CSV_URL` in your environment and run `node scripts/jobs/sync-jobs.mjs`.
-Invalid input fails before writing files.
+Without arguments, sync downloads all three configured URLs. All feeds are
+validated and all outputs rendered before files are written. The exporter writes
+the three seed files from current English data, retaining IDs and leaving hiring
+managers blank. Seed row order controls category and role order.
 
-## Review and translations
+## Translation review
 
-The workflow runs weekly or through Actions > Sync volunteer jobs > Run workflow.
-An unset variable produces a notice and exits successfully. Changes open a PR
-into `Testing` on `jobs-sync/DATE` (a unique suffix is added for same-day reruns).
-Review and merge through the normal process; the workflow never pushes to Testing
-or main. Scheduled workflows run from the default branch, so this workflow must
-also reach that branch for the weekly trigger to activate.
-
-Unchanged roles retain existing ja, es and ar text. New or changed English roles
-use English for the whole role and appear in `TRANSLATION_TODO.md`; pending entries
-survive repeated syncs. Translators update the locale files in a reviewed PR, then
-remove the corresponding TODO entries once all three languages are complete.
+Matching English field values reuse reviewed Japanese, Spanish, and Arabic text
+across regions and IDs. Unmatched fields fall back to English and the role appears
+in `TRANSLATION_TODO.md`. Pending roles remain pending on repeated syncs.
+Translate the locale files and remove the role's TODO entry after all three
+languages are reviewed. The two new Management roles already have translations.

@@ -17,7 +17,9 @@ export const COLUMNS = [
   'qualifications',
   'desired_skills',
   'questions',
+  'hiring_manager',
 ];
+export const REGIONS = ['US', 'UAE', 'JP'];
 const LISTS = {
   commitment: 'hours',
   responsibilities: 'responsibilities',
@@ -57,7 +59,8 @@ export function parseCSV(input) {
       }
     } else if (c === '"' && state === 'start') state = 'quoted';
     else {
-      if (state === 'end' || c === '"') throw new Error('Malformed CSV quoting');
+      if (state === 'end' || c === '"')
+        throw new Error('Malformed CSV quoting');
       field += c;
       state = 'plain';
     }
@@ -71,27 +74,34 @@ export function encodeCSV(rows) {
   return (
     rows
       .map((row) =>
-        row.map((value) => {
-          // Keep original punctuation without literal em dashes in the seed.
-          const text = String(value).replaceAll('\u2014', '\\u2014');
-          return /[",\r\n]/.test(text)
-            ? `"${text.replaceAll('"', '""')}"`
-            : text;
-        }).join(',')
+        row
+          .map((value) => {
+            // Keep original punctuation without literal em dashes in the seed.
+            const text = String(value).replaceAll('\u2014', '\\u2014');
+            return /[",\r\n]/.test(text)
+              ? `"${text.replaceAll('"', '""')}"`
+              : text;
+          })
+          .join(',')
       )
       .join('\r\n') + '\r\n'
   );
 }
 
-export function validateCSV(text) {
+export function validateCSV(text, region = 'US') {
+  if (!REGIONS.includes(region)) throw new Error('Invalid region');
   const [header, ...records] = parseCSV(text);
   if (
     !header ||
     new Set(header).size !== header.length ||
-    COLUMNS.some((key) => !header.includes(key)) ||
+    COLUMNS.filter((key) => !['id', 'hiring_manager'].includes(key)).some(
+      (key) => !header.includes(key)
+    ) ||
     header.some((key) => !COLUMNS.includes(key))
   ) {
-    throw new Error(`CSV must have exactly these columns: ${COLUMNS.join(', ')}`);
+    throw new Error(
+      `CSV has invalid columns. Supported columns: ${COLUMNS.join(', ')}`
+    );
   }
   if (!records.length || records.length > 1000) {
     throw new Error('Expected 1-1000 role rows');
@@ -103,25 +113,40 @@ export function validateCSV(text) {
     };
     if (record.length !== header.length) fail('incorrect column count');
     const row = Object.fromEntries(
-      header.map((key, i) => [
-        key,
-        record[i].replaceAll('\\u2014', '\u2014'),
-      ])
+      header.map((key, i) => [key, record[i].replaceAll('\\u2014', '\u2014')])
     );
     for (const [key, value] of Object.entries(row)) {
-      const limit = ['title', 'detail_title', 'category', 'location'].includes(key)
+      const limit = ['title', 'detail_title', 'category', 'location'].includes(
+        key
+      )
         ? 300
         : 20000;
       if (value.length > limit) fail(`${key} is too long (max ${limit})`);
-      if (/[<>]|\b(?:javascript|vbscript)\s*:|\bon\w+\s*=|\b(?:eval|alert|Function)\s*\(|\bdocument\s*\.|\bwindow\s*\.|\bdata\s*:\s*text\/html|[\x00-\x08\x0b\x0c\x0e-\x1f]/i.test(value)) {
+      if (
+        /[<>]|\b(?:javascript|vbscript)\s*:|\bon\w+\s*=|\b(?:eval|alert|Function)\s*\(|\bdocument\s*\.|\bwindow\s*\.|\bdata\s*:\s*text\/html|[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/i.test(
+          value
+        )
+      ) {
         fail(`${key} contains HTML, script content or control characters`);
       }
     }
-    if (!/^[1-9]\d{0,8}$/.test(row.id) || ids.has(row.id)) {
-      fail('id must be unique, positive and numeric (max 9 digits)');
+    row.id ||= `${region.toLowerCase()}-${row.title
+      .toLowerCase()
+      .normalize('NFKD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '')}`;
+    if (
+      !/^(?:[1-9]\d{0,8}|[a-z][a-z0-9]*(?:-[a-z0-9]+)+)$/.test(row.id) ||
+      row.id.length > 300 ||
+      ids.has(row.id)
+    ) {
+      fail('id must be a unique numeric ID or lowercase hyphenated slug');
     }
+    row.region = region;
     ids.add(row.id);
-    if (!['open', 'closed'].includes(row.status)) fail('status must be open or closed');
+    if (!['open', 'closed'].includes(row.status))
+      fail('status must be open or closed');
     for (const key of ['title', 'detail_title', 'category', 'location']) {
       if (!row[key].trim()) fail(`${key} is required`);
     }
@@ -146,12 +171,22 @@ export function parseLiteral(text) {
   const skip = () => {
     for (;;) {
       while (i < text.length && /\s/.test(text[i])) i++;
-      if (text.startsWith('//', i)) i = text.indexOf('\n', i) < 0 ? text.length : text.indexOf('\n', i);
-      else if (text.startsWith('/*', i)) i = text.indexOf('*/', i) < 0 ? text.length : text.indexOf('*/', i) + 2;
+      if (text.startsWith('//', i))
+        i = text.indexOf('\n', i) < 0 ? text.length : text.indexOf('\n', i);
+      else if (text.startsWith('/*', i))
+        i = text.indexOf('*/', i) < 0 ? text.length : text.indexOf('*/', i) + 2;
       else return;
     }
   };
-  const ESCAPES = { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f', v: '\v', 0: '\0' };
+  const ESCAPES = {
+    n: '\n',
+    r: '\r',
+    t: '\t',
+    b: '\b',
+    f: '\f',
+    v: '\v',
+    0: '\0',
+  };
   const string = () => {
     const quote = text[i++];
     let out = '';
@@ -218,7 +253,9 @@ export function parseLiteral(text) {
       i++;
       return object;
     }
-    const m = /^(-?\d+(?:\.\d+)?|true|false|null)\b/.exec(text.slice(i, i + 40));
+    const m = /^(-?\d+(?:\.\d+)?|true|false|null)\b/.exec(
+      text.slice(i, i + 40)
+    );
     if (!m) fail('value');
     i += m[0].length;
     return JSON.parse(m[0]);
@@ -234,24 +271,34 @@ export async function readData(root, lang, name) {
   const source = await readFile(path, 'utf8');
   const start = source.indexOf(' = {') + 3;
   const end = source.lastIndexOf(`;\n\nexport default ${name}`);
-  if (start < 3 || end < start) throw new Error(`Unexpected module layout: ${path}`);
+  if (start < 3 || end < start)
+    throw new Error(`Unexpected module layout: ${path}`);
   return { path, source, data: parseLiteral(source.slice(start, end)) };
 }
 
 export function seedRows(listing, details) {
-  return listing.jobList.flatMap(({ category, positions }) => positions.map((position) => {
-    const detail = details[position.id];
-    const row = {
-      id: String(position.id), status: 'open', title: position.title,
-      detail_title: detail.title, category, location: position.remote,
-      summary: detail.description,
-    };
-    for (const [column, key] of Object.entries(LISTS)) {
-      if (detail[key].some((item) => item.includes(' | '))) throw new Error('List contains reserved separator');
-      row[column] = detail[key].join(' | ');
-    }
-    return row;
-  }));
+  return listing.jobList.flatMap(({ category, positions }) =>
+    positions.map((position) => {
+      const detail = details[position.id];
+      const row = {
+        id: String(position.id),
+        region: position.region || 'US',
+        hiring_manager: '',
+        status: 'open',
+        title: position.title,
+        detail_title: detail.title,
+        category,
+        location: position.remote,
+        summary: detail.description,
+      };
+      for (const [column, key] of Object.entries(LISTS)) {
+        if (detail[key].some((item) => item.includes(' | ')))
+          throw new Error('List contains reserved separator');
+        row[column] = detail[key].join(' | ');
+      }
+      return row;
+    })
+  );
 }
 
 // Stable single-quoted TypeScript literals, without a formatter dependency.
@@ -274,15 +321,18 @@ function literal(value, depth = 0) {
     if (!value.length) return '[]';
     const items = value.map((item) => literal(item, depth + 1));
     const inline = `[${items.join(', ')}]`;
-    if (!inline.includes('\n') && next.length + inline.length < 80) return inline;
+    if (!inline.includes('\n') && next.length + inline.length < 80)
+      return inline;
     return `[\n${items.map((item) => `${next}${item},`).join('\n')}\n${pad}]`;
   }
   const properties = Object.entries(value).map(([key, item]) => {
     const label = /^[a-zA-Z]\w*$/.test(key) ? key : literal(key);
     const content = literal(item, depth + 1);
     const prefix = `${next}${label}:`;
-    const separator = typeof item === 'string' &&
-      prefix.length + content.length + 2 > 80 ? `\n${next}  ` : ' ';
+    const separator =
+      typeof item === 'string' && prefix.length + content.length + 2 > 80
+        ? `\n${next}  `
+        : ' ';
     return `${prefix}${separator}${content},`;
   });
   return `{\n${properties.join('\n')}\n${pad}}`;
@@ -292,12 +342,24 @@ function render(module, name, data) {
   if (isDeepStrictEqual(module.data, data)) return module.source;
   const start = module.source.indexOf(' = {') + 3;
   const end = module.source.lastIndexOf(`;\n\nexport default ${name}`);
-  if (start < 3 || end < start) throw new Error(`Unexpected module layout: ${module.path}`);
-  return module.source.slice(0, start) + literal(data) + module.source.slice(end);
+  if (start < 3 || end < start)
+    throw new Error(`Unexpected module layout: ${module.path}`);
+  return (
+    module.source.slice(0, start) + literal(data) + module.source.slice(end)
+  );
 }
 
-export async function syncJobs(text, root = ROOT) {
-  const rows = validateCSV(text).filter((row) => row.status === 'open');
+export async function syncJobs(inputs, root = ROOT) {
+  if (!inputs || REGIONS.some((region) => typeof inputs[region] !== 'string')) {
+    throw new Error('All three regional CSVs are required');
+  }
+  const allRows = REGIONS.flatMap((region) =>
+    validateCSV(inputs[region], region)
+  );
+  if (new Set(allRows.map((row) => row.id)).size !== allRows.length) {
+    throw new Error('IDs must be unique across all regions');
+  }
+  const rows = allRows.filter((row) => row.status === 'open');
   const enListing = await readData(root, 'en', 'jobListing');
   const enDetails = await readData(root, 'en', 'jobDetails');
   const oldRows = new Map(
@@ -311,13 +373,15 @@ export async function syncJobs(text, root = ROOT) {
     if (error.code !== 'ENOENT') throw error;
   }
   const pending = new Set(
-    [...previousTodo.matchAll(/^- (\d+):/gm)].map((match) => match[1])
+    [...previousTodo.matchAll(/^- ([a-z0-9-]+):/gm)].map((match) => match[1])
   );
   const changes = [];
   const todos = new Set();
   for (const lang of ['en', 'ja', 'es', 'ar']) {
-    const listing = lang === 'en' ? enListing : await readData(root, lang, 'jobListing');
-    const details = lang === 'en' ? enDetails : await readData(root, lang, 'jobDetails');
+    const listing =
+      lang === 'en' ? enListing : await readData(root, lang, 'jobListing');
+    const details =
+      lang === 'en' ? enDetails : await readData(root, lang, 'jobDetails');
     const positions = new Map(
       listing.data.jobList.flatMap((group) =>
         group.positions.map((position) => [
@@ -329,38 +393,89 @@ export async function syncJobs(text, root = ROOT) {
     const groups = new Map();
     const result = {};
     for (const row of rows) {
-      const translated =
-        lang !== 'en' &&
-        isDeepStrictEqual(oldRows.get(row.id), row) &&
-        positions.has(row.id) &&
-        details.data[row.id];
-      if (lang !== 'en' && (!translated || pending.has(row.id))) todos.add(row.id);
-      const category = translated ? positions.get(row.id).category : row.category;
+      let missing = false;
+      const translate = (column, getValue) => {
+        if (lang === 'en') return getValue(row.id, row);
+        const candidates = [...oldRows.values()].filter(
+          (old) => old[column] === row[column]
+        );
+        // Prefer reviewed translations over a pending English fallback.
+        candidates.sort(
+          (a, b) => Number(pending.has(a.id)) - Number(pending.has(b.id))
+        );
+        for (const old of candidates) {
+          if (
+            !pending.has(old.id) &&
+            positions.has(old.id) &&
+            details.data[old.id]
+          ) {
+            return getValue(old.id, old);
+          }
+        }
+        missing = true;
+        return column in LISTS
+          ? row[column]
+            ? row[column].split(' | ')
+            : []
+          : row[column];
+      };
+      const category = translate('category', (id, source) =>
+        lang === 'en' ? source.category : positions.get(id).category
+      );
       if (!groups.has(category)) groups.set(category, []);
-      groups.get(category).push(translated ? {
-        title: positions.get(row.id).title,
-        remote: positions.get(row.id).remote,
-        id: Number(row.id),
-      } : { title: row.title, remote: row.location, id: Number(row.id) });
-      const detail = { title: row.detail_title, description: row.summary };
+      groups.get(category).push({
+        title: translate('title', (id, source) =>
+          lang === 'en' ? source.title : positions.get(id).title
+        ),
+        remote: translate('location', (id, source) =>
+          lang === 'en' ? source.location : positions.get(id).remote
+        ),
+        id: /^\d+$/.test(row.id) ? Number(row.id) : row.id,
+        region: row.region,
+      });
+      const detail = {
+        title: translate('detail_title', (id, source) =>
+          lang === 'en' ? source.detail_title : details.data[id].title
+        ),
+        description: translate('summary', (id, source) =>
+          lang === 'en' ? source.summary : details.data[id].description
+        ),
+        region: row.region,
+      };
       for (const [column, key] of Object.entries(LISTS)) {
-        detail[key] = row[column] ? row[column].split(' | ') : [];
+        detail[key] = translate(column, (id, source) =>
+          lang === 'en'
+            ? source[column]
+              ? source[column].split(' | ')
+              : []
+            : details.data[id][key]
+        );
       }
-      result[row.id] = translated ? details.data[row.id] : detail;
+      if (missing) todos.add(row.id);
+      result[row.id] = detail;
     }
     const nextListing = {
       ...listing.data,
-      jobList: [...groups].map(([category, positions]) => ({ category, positions })),
+      jobList: [...groups].map(([category, positions]) => ({
+        category,
+        positions,
+      })),
     };
     changes.push([listing.path, render(listing, 'jobListing', nextListing)]);
     changes.push([details.path, render(details, 'jobDetails', result)]);
   }
-  const todo = '# Translation TODO\n\n' + (todos.size
-    ? 'English fallback roles needing review in ja, es and ar:\n\n' +
-      rows.filter((row) => todos.has(row.id))
-        .map((row) => `- ${row.id}: ${row.title.replaceAll('\u2014', '\\u2014')}`)
-        .join('\n') + '\n'
-    : 'No roles need translation.\n');
+  const todo =
+    '# Translation TODO\n\n' +
+    (todos.size
+      ? 'English fallback roles needing review in ja, es and ar:\n\n' +
+        rows
+          .filter((row) => todos.has(row.id))
+          .map(
+            (row) => `- ${row.id}: ${row.title.replaceAll('\u2014', '\\u2014')}`
+          )
+          .join('\n') +
+        '\n'
+      : 'No roles need translation.\n');
   changes.push([todoPath, todo]);
   // All parsing, validation and rendering finish before any file is changed.
   for (const [path, content] of changes) {
@@ -376,38 +491,60 @@ export async function syncJobs(text, root = ROOT) {
 }
 
 async function main() {
-  const path = process.argv[2];
-  let text;
-  if (path) text = await readFile(resolve(path), 'utf8');
-  else {
-    if (!process.env.JOBS_CSV_URL) throw new Error('Set JOBS_CSV_URL or pass a local CSV path');
-    const url = new URL(process.env.JOBS_CSV_URL);
-    if (url.protocol !== 'https:') throw new Error('JOBS_CSV_URL must use HTTPS');
-    const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
-    if (!response.ok) throw new Error(`CSV download failed: HTTP ${response.status}`);
-    const chunks = [];
-    let size = 0;
-    for await (const chunk of response.body) {
-      size += chunk.length;
-      if (size > MAX_BYTES) throw new Error('CSV exceeds 2 MB');
-      chunks.push(chunk);
+  const paths = process.argv.slice(2);
+  if (paths.length && ![1, 3].includes(paths.length))
+    throw new Error('Pass a directory or three CSV paths');
+  const inputs = {};
+  // Check every URL before starting downloads. Never print URL values.
+  if (!paths.length) {
+    for (const region of REGIONS) {
+      const value = process.env[`JOBS_CSV_URL_${region}`];
+      if (!value) throw new Error(`Missing JOBS_CSV_URL_${region}`);
+      if (new URL(value).protocol !== 'https:')
+        throw new Error('CSV URLs must use HTTPS');
     }
-    text = Buffer.concat(chunks).toString('utf8');
   }
-  try {
-    validateCSV(text);
-  } catch (error) {
-    console.error(`CSV validation failed: ${error.message}`);
-    process.exitCode = 1;
-    return;
+  for (const [index, region] of REGIONS.entries()) {
+    if (paths.length) {
+      const path =
+        paths.length === 1
+          ? resolve(paths[0], `${region.toLowerCase()}.csv`)
+          : resolve(paths[index]);
+      if (!path.toLowerCase().endsWith('.csv'))
+        throw new Error('Local inputs must be .csv files');
+      inputs[region] = await readFile(path, 'utf8');
+    } else {
+      const response = await fetch(process.env[`JOBS_CSV_URL_${region}`], {
+        signal: AbortSignal.timeout(30000),
+        redirect: 'follow',
+      });
+      // Google Sheets CSV exports redirect to another Google host. Only HTTPS is accepted.
+      if (new URL(response.url).protocol !== 'https:')
+        throw new Error('CSV download was redirected away from HTTPS');
+      if (!response.ok)
+        throw new Error(`CSV download failed: HTTP ${response.status}`);
+      const chunks = [];
+      let size = 0;
+      for await (const chunk of response.body) {
+        size += chunk.length;
+        if (size > MAX_BYTES) throw new Error('CSV exceeds 2 MB');
+        chunks.push(chunk);
+      }
+      inputs[region] = Buffer.concat(chunks).toString('utf8');
+    }
   }
-  console.log(`Synced ${await syncJobs(text)} open roles.`);
+  console.log(`Synced ${await syncJobs(inputs)} open roles.`);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(resolve(process.argv[1])).href
+) {
   main().catch(() => {
     // Avoid echoing a published URL, response body or other environment values.
-    console.error('Jobs sync failed. Check CSV schema, content, path and URL availability. No invalid CSV was applied.');
+    console.error(
+      'Jobs sync failed. Check CSV schema, content, path and URL availability. No invalid CSV was applied.'
+    );
     process.exitCode = 1;
   });
 }
