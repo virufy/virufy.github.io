@@ -2,17 +2,15 @@ import { i18n, type Locale } from '@/i18n-config';
 import Link from 'next/link';
 import { usei18n } from '../../../i18n';
 import Title from '../../components/Title';
-
-const NUM_JOB_OPENINGS = 27; // Update this when a new job is added
+import englishJobDetails from '@/app/i18n/en/jobDetails';
 
 export function generateStaticParams() {
   const staticParams: { lang: Locale; id: string }[] = [];
   // loop locales
   i18n.locales.forEach((locale) => {
-    // loop number of current job openings
-    for (let i = 1; i <= NUM_JOB_OPENINGS; i++) {
-      staticParams.push({ lang: locale, id: i.toString() });
-    }
+    Object.keys(englishJobDetails).forEach((id) => {
+      staticParams.push({ lang: locale, id });
+    });
   });
 
   return staticParams;
