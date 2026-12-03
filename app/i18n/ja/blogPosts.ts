@@ -2,7 +2,7 @@ import type { I18nData } from '../types';
 import {
   competitiveMedicalTechnologyBlogPost,
   earlyRespiratoryScreeningForSeniorsBlogPost,
-} from '../en/blogPosts';
+} from '../en/blogPosts.ts';
 
 export const blogPageContent = {
   hero: {
