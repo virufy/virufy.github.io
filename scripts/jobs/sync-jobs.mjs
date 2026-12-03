@@ -1,7 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
-import { runInNewContext } from 'node:vm';
 import { isDeepStrictEqual } from 'node:util';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
@@ -138,19 +137,105 @@ export function validateCSV(text) {
   });
 }
 
-// Only trusted, checked-in TS modules are evaluated. CSV is always plain data.
+// The checked-in TS data modules are parsed as plain object literals. Nothing is evaluated.
+export function parseLiteral(text) {
+  let i = 0;
+  const fail = (what) => {
+    throw new Error(`Unsupported data literal (${what}) at offset ${i}`);
+  };
+  const skip = () => {
+    for (;;) {
+      while (i < text.length && /\s/.test(text[i])) i++;
+      if (text.startsWith('//', i)) i = text.indexOf('\n', i) < 0 ? text.length : text.indexOf('\n', i);
+      else if (text.startsWith('/*', i)) i = text.indexOf('*/', i) < 0 ? text.length : text.indexOf('*/', i) + 2;
+      else return;
+    }
+  };
+  const ESCAPES = { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f', v: '\v', 0: '\0' };
+  const string = () => {
+    const quote = text[i++];
+    let out = '';
+    while (i < text.length && text[i] !== quote) {
+      if (text[i] === '\n') fail('line break in string');
+      if (text[i] !== '\\') {
+        out += text[i++];
+        continue;
+      }
+      const c = text[++i];
+      if (c === 'u') {
+        const hex = text.slice(i + 1, i + 5);
+        if (!/^[0-9a-fA-F]{4}$/.test(hex)) fail('unicode escape');
+        out += String.fromCharCode(Number.parseInt(hex, 16));
+        i += 5;
+      } else {
+        out += c in ESCAPES ? ESCAPES[c] : c;
+        i++;
+      }
+    }
+    if (text[i] !== quote) fail('unterminated string');
+    i++;
+    return out;
+  };
+  const value = () => {
+    skip();
+    const c = text[i];
+    if (c === "'" || c === '"') return string();
+    if (c === '[') {
+      i++;
+      const list = [];
+      for (;;) {
+        skip();
+        if (text[i] === ']') break;
+        list.push(value());
+        skip();
+        if (text[i] === ',') i++;
+        else if (text[i] !== ']') fail('array');
+      }
+      i++;
+      return list;
+    }
+    if (c === '{') {
+      i++;
+      const object = {};
+      for (;;) {
+        skip();
+        if (text[i] === '}') break;
+        let key;
+        if (text[i] === "'" || text[i] === '"') key = string();
+        else {
+          const m = /^[A-Za-z_$][\w$]*|^\d+/.exec(text.slice(i, i + 80));
+          if (!m) fail('object key');
+          key = m[0];
+          i += key.length;
+        }
+        skip();
+        if (text[i++] !== ':') fail('missing colon');
+        object[key] = value();
+        skip();
+        if (text[i] === ',') i++;
+        else if (text[i] !== '}') fail('object');
+      }
+      i++;
+      return object;
+    }
+    const m = /^(-?\d+(?:\.\d+)?|true|false|null)\b/.exec(text.slice(i, i + 40));
+    if (!m) fail('value');
+    i += m[0].length;
+    return JSON.parse(m[0]);
+  };
+  const result = value();
+  skip();
+  if (i !== text.length) fail('trailing content');
+  return result;
+}
+
 export async function readData(root, lang, name) {
   const path = resolve(root, `app/i18n/${lang}/${name}.ts`);
   const source = await readFile(path, 'utf8');
-  const code = source
-    .replace(/^import .*;\r?\n/gm, '')
-    .replace(new RegExp(`const ${name}: \\w+ =`), `const ${name} =`)
-    .replace(`export default ${name};`, `JSON.stringify(${name});`);
-  return {
-    path,
-    source,
-    data: JSON.parse(runInNewContext(code, {}, { timeout: 1000 })),
-  };
+  const start = source.indexOf(' = {') + 3;
+  const end = source.lastIndexOf(`;\n\nexport default ${name}`);
+  if (start < 3 || end < start) throw new Error(`Unexpected module layout: ${path}`);
+  return { path, source, data: parseLiteral(source.slice(start, end)) };
 }
 
 export function seedRows(listing, details) {
