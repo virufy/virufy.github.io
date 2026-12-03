@@ -586,14 +586,27 @@ async function parseBlog(lang: string) {
   >;
   const baseUrl = `/${lang}/blog`;
 
+  // Keywords prefixed to every blog entry so searching "blog" finds blog
+  // content in every language: the localized title, plus the English word
+  // "Blog" when the localized title doesn't already contain it.
+  const blogTitle: string = blogPageContent?.hero?.title ?? '';
+  const blogKeywords = /blog/i.test(blogTitle)
+    ? blogTitle
+    : `${blogTitle} Blog`.trim();
+
   // Blog landing page (hero)
   if (blogPageContent?.hero) {
     data.push({
       id: `${lang}-blog-hero`,
       lang,
       title: blogPageContent.hero.title,
-      content:
-        `${blogPageContent.hero.tag ?? ''} ${blogPageContent.hero.subtitle ?? ''}`.trim(),
+      content: [
+        blogKeywords,
+        blogPageContent.hero.tag,
+        blogPageContent.hero.subtitle,
+      ]
+        .filter(Boolean)
+        .join(' '),
       url: baseUrl,
     });
   }
@@ -605,8 +618,8 @@ async function parseBlog(lang: string) {
       id: `${lang}-blog-${String(index + 1).padStart(2, '0')}`,
       lang,
       title: post.title,
-      // Prefix with the localized blog title so searching "blog" lists posts
-      content: [blogPageContent?.hero?.title, post.date, post.description]
+      // Prefix with the blog keywords so searching "blog" lists posts
+      content: [blogKeywords, post.date, post.description]
         .filter(Boolean)
         .join(' '),
       url: `${baseUrl}/${post.slug}`,
