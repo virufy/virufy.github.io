@@ -38,6 +38,10 @@ const redirects = [
   },
   { from: 'join-jp', to: 'https://forms.gle/nxGbL1pd1R8Q27qe7' },
   {
+    from: 'join-uae',
+    to: 'https://docs.google.com/forms/d/e/1FAIpQLSfuKhMOcFKcj0g_x4r3EsPd0d1lKNShRfri_xPbdKGfuieovg/viewform',
+  },
+  {
     from: 'apply',
     to: 'https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform',
   },
