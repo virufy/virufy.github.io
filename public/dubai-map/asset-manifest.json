@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/dubai-map/static/css/main.0202bdca.css",
-    "main.js": "/dubai-map/static/js/main.34aa8b31.js",
+    "main.js": "/dubai-map/static/js/main.c5ab9c2f.js",
     "static/js/453.7312566c.chunk.js": "/dubai-map/static/js/453.7312566c.chunk.js",
     "index.html": "/dubai-map/index.html",
     "main.0202bdca.css.map": "/dubai-map/static/css/main.0202bdca.css.map",
-    "main.34aa8b31.js.map": "/dubai-map/static/js/main.34aa8b31.js.map",
+    "main.c5ab9c2f.js.map": "/dubai-map/static/js/main.c5ab9c2f.js.map",
     "453.7312566c.chunk.js.map": "/dubai-map/static/js/453.7312566c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0202bdca.css",
-    "static/js/main.34aa8b31.js"
+    "static/js/main.c5ab9c2f.js"
   ]
 }
