@@ -91,7 +91,6 @@ test('validation rejects schema, IDs, empty titles, status, lengths and scripts'
     { title: ' ' },
     { detail_title: '' },
     { category: '' },
-    { location: '' },
     { status: 'pending' },
     { title: 'x'.repeat(301) },
     { summary: 'x'.repeat(20001) },

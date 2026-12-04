@@ -28,7 +28,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '2': {
@@ -46,7 +46,6 @@ const jobDetails: JobDetails = {
       'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
     ],
     minQualifications: [
-      'Edad de 18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -61,7 +60,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (autodidacta).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '3': {
@@ -92,7 +91,7 @@ const jobDetails: JobDetails = {
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '4': {
@@ -120,7 +119,7 @@ const jobDetails: JobDetails = {
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '5': {
@@ -152,7 +151,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '6': {
@@ -184,7 +183,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '7': {
@@ -211,7 +210,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '8': {
@@ -240,7 +239,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '9': {
@@ -270,7 +269,7 @@ const jobDetails: JobDetails = {
       'Experiencia viviendo y trabajando en varios países y continentes.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '10': {
@@ -289,7 +288,6 @@ const jobDetails: JobDetails = {
       'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -303,7 +301,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (proactivo/a).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '11': {
@@ -321,7 +319,6 @@ const jobDetails: JobDetails = {
       'Comunicarse con el equipo de marketing y con partes interesadas externas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -336,7 +333,7 @@ const jobDetails: JobDetails = {
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '12': {
@@ -371,7 +368,7 @@ const jobDetails: JobDetails = {
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '13': {
@@ -403,7 +400,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '14': {
@@ -431,7 +428,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '15': {
@@ -461,7 +458,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '16': {
@@ -494,7 +491,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '17': {
@@ -516,7 +513,6 @@ const jobDetails: JobDetails = {
       'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -534,7 +530,7 @@ const jobDetails: JobDetails = {
       'Alta competencia en redacción técnica.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '18': {
@@ -556,7 +552,7 @@ const jobDetails: JobDetails = {
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '19': {
@@ -578,7 +574,6 @@ const jobDetails: JobDetails = {
       'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -597,7 +592,7 @@ const jobDetails: JobDetails = {
       'Experiencia usando herramientas XML para crear documentación.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '20': {
@@ -633,7 +628,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '21': {
@@ -676,7 +671,7 @@ const jobDetails: JobDetails = {
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '22': {
@@ -699,7 +694,6 @@ const jobDetails: JobDetails = {
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
-      '18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
       'Graduado de escuela secundaria o con título universitario.',
       'Identificación con foto válida (Licencia de conducir o pasaporte).',
@@ -728,7 +722,7 @@ const jobDetails: JobDetails = {
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '23': {
@@ -760,7 +754,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '24': {
@@ -800,7 +794,7 @@ const jobDetails: JobDetails = {
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '25': {
@@ -828,7 +822,6 @@ const jobDetails: JobDetails = {
       'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
       'Graduado de escuela secundaria o título universitario.',
       'Identificación con fotografía válida (licencia de conducir o pasaporte).',
@@ -841,7 +834,7 @@ const jobDetails: JobDetails = {
       'Fuerte sentido de responsabilidad.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   '27': {
@@ -931,7 +924,6 @@ const jobDetails: JobDetails = {
       'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
       'Graduado de escuela secundaria o título universitario.',
       'Identificación con fotografía válida (licencia de conducir o pasaporte).',
@@ -944,7 +936,7 @@ const jobDetails: JobDetails = {
       'Fuerte sentido de responsabilidad.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-software-engineer': {
@@ -974,7 +966,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-machine-learning-engineer': {
@@ -992,7 +984,6 @@ const jobDetails: JobDetails = {
       'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
     ],
     minQualifications: [
-      'Edad de 18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -1007,7 +998,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (autodidacta).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-machine-learning-engineer-modeling': {
@@ -1038,7 +1029,7 @@ const jobDetails: JobDetails = {
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-audio-signal-processing-engineer': {
@@ -1066,7 +1057,7 @@ const jobDetails: JobDetails = {
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-devops-engineer': {
@@ -1098,7 +1089,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-infosec-engineer': {
@@ -1130,7 +1121,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-data-privacy-intern': {
@@ -1157,7 +1148,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-associate-data-scientist': {
@@ -1186,7 +1177,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-project-manager': {
@@ -1205,7 +1196,6 @@ const jobDetails: JobDetails = {
       'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -1219,7 +1209,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (proactivo/a).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-product-manager': {
@@ -1237,7 +1227,6 @@ const jobDetails: JobDetails = {
       'Comunicarse con el equipo de marketing y con partes interesadas externas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -1252,7 +1241,7 @@ const jobDetails: JobDetails = {
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-executive-intern': {
@@ -1335,7 +1324,7 @@ const jobDetails: JobDetails = {
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-hr-administrative-assistant': {
@@ -1367,7 +1356,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-technical-recruiter': {
@@ -1395,7 +1384,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-corporate-attorney-it-oriented': {
@@ -1425,7 +1414,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-paralegal': {
@@ -1458,7 +1447,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-business-analyst': {
@@ -1480,7 +1469,6 @@ const jobDetails: JobDetails = {
       'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -1498,7 +1486,7 @@ const jobDetails: JobDetails = {
       'Alta competencia en redacción técnica.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-python-programmer': {
@@ -1520,7 +1508,7 @@ const jobDetails: JobDetails = {
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-technical-writer': {
@@ -1542,7 +1530,6 @@ const jobDetails: JobDetails = {
       'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -1561,7 +1548,7 @@ const jobDetails: JobDetails = {
       'Experiencia usando herramientas XML para crear documentación.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-quality-assurance-engineer': {
@@ -1597,7 +1584,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-aws-developer': {
@@ -1640,7 +1627,7 @@ const jobDetails: JobDetails = {
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-aws-architect': {
@@ -1663,7 +1650,6 @@ const jobDetails: JobDetails = {
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
-      '18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
       'Graduado de escuela secundaria o con título universitario.',
       'Identificación con foto válida (Licencia de conducir o pasaporte).',
@@ -1692,7 +1678,7 @@ const jobDetails: JobDetails = {
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-aws-engineer': {
@@ -1724,7 +1710,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-cloud-engineer': {
@@ -1764,7 +1750,7 @@ const jobDetails: JobDetails = {
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'uae-unix-administrator': {
@@ -1816,7 +1802,6 @@ const jobDetails: JobDetails = {
       'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
       'Graduado de escuela secundaria o título universitario.',
       'Identificación con fotografía válida (licencia de conducir o pasaporte).',
@@ -1829,7 +1814,7 @@ const jobDetails: JobDetails = {
       'Fuerte sentido de responsabilidad.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-software-engineer': {
@@ -1859,7 +1844,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-machine-learning-engineer': {
@@ -1877,7 +1862,6 @@ const jobDetails: JobDetails = {
       'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
     ],
     minQualifications: [
-      'Edad de 18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -1892,7 +1876,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (autodidacta).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-machine-learning-engineer-modeling': {
@@ -1923,7 +1907,7 @@ const jobDetails: JobDetails = {
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-audio-signal-processing-engineer': {
@@ -1951,7 +1935,7 @@ const jobDetails: JobDetails = {
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-devops-engineer': {
@@ -1983,7 +1967,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-infosec-engineer': {
@@ -2015,7 +1999,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-data-privacy-intern': {
@@ -2042,7 +2026,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-associate-data-scientist': {
@@ -2071,7 +2055,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-project-manager': {
@@ -2090,7 +2074,6 @@ const jobDetails: JobDetails = {
       'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -2104,7 +2087,7 @@ const jobDetails: JobDetails = {
       'Actitud de liderazgo (proactivo/a).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-product-manager': {
@@ -2122,7 +2105,6 @@ const jobDetails: JobDetails = {
       'Comunicarse con el equipo de marketing y con partes interesadas externas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -2137,7 +2119,7 @@ const jobDetails: JobDetails = {
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-executive-intern': {
@@ -2220,7 +2202,7 @@ const jobDetails: JobDetails = {
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-hr-administrative-assistant': {
@@ -2252,7 +2234,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-technical-recruiter': {
@@ -2280,7 +2262,7 @@ const jobDetails: JobDetails = {
       'Autonomía y sentido de urgencia.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-corporate-attorney-it-oriented': {
@@ -2310,7 +2292,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-paralegal': {
@@ -2343,7 +2325,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-business-analyst': {
@@ -2365,7 +2347,6 @@ const jobDetails: JobDetails = {
       'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -2383,7 +2364,7 @@ const jobDetails: JobDetails = {
       'Alta competencia en redacción técnica.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-python-programmer': {
@@ -2405,7 +2386,7 @@ const jobDetails: JobDetails = {
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-technical-writer': {
@@ -2427,7 +2408,6 @@ const jobDetails: JobDetails = {
       'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -2446,7 +2426,7 @@ const jobDetails: JobDetails = {
       'Experiencia usando herramientas XML para crear documentación.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-quality-assurance-engineer': {
@@ -2482,7 +2462,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-aws-developer': {
@@ -2525,7 +2505,7 @@ const jobDetails: JobDetails = {
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-aws-architect': {
@@ -2548,7 +2528,6 @@ const jobDetails: JobDetails = {
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
-      '18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
       'Graduado de escuela secundaria o con título universitario.',
       'Identificación con foto válida (Licencia de conducir o pasaporte).',
@@ -2577,7 +2556,7 @@ const jobDetails: JobDetails = {
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-aws-engineer': {
@@ -2609,7 +2588,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-cloud-engineer': {
@@ -2649,7 +2628,7 @@ const jobDetails: JobDetails = {
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
     questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
+      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
     ],
   },
   'jp-unix-administrator': {
