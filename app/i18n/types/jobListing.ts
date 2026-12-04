@@ -1,4 +1,7 @@
+export type JobRegion = 'US' | 'UAE' | 'JP';
+
 export interface JobListing {
+  regions: Record<JobRegion, string>;
   jobList: Job[];
   title: {
     before: string;
@@ -32,7 +35,8 @@ export interface JobModal {
 interface JobPosition {
   title: string;
   remote: string;
-  id: number;
+  id: string | number;
+  region: JobRegion;
 }
 
 interface JobDetailSectionTitles {

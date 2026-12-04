@@ -27,6 +27,7 @@ const JobListingPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       positiontitle,
       positionsubtitle,
       placeholder,
+      regions,
     },
   } = usei18n(lang);
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
@@ -101,6 +102,7 @@ const JobListingPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
           jobList={jobList}
           modal={modal}
           placeholder={placeholder}
+          regions={regions}
         />
       </div>
       <ActionBanner
