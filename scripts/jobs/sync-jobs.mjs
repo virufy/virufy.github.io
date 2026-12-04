@@ -96,9 +96,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     new Set(header).size !== header.length ||
     COLUMNS.filter(
       (key) => !['id', 'hiring_manager', 'location'].includes(key)
-    ).some(
-      (key) => !header.includes(key)
-    ) ||
+    ).some((key) => !header.includes(key)) ||
     header.some((key) => !COLUMNS.includes(key))
   ) {
     throw new Error(
@@ -136,7 +134,8 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     // existing URL and location by title, else fall back to the region default.
     const prior = known.get(`${region}|${row.title.trim().toLowerCase()}`);
     row.id ||= prior?.id || '';
-    row.location ||= prior?.location || known.get(`${region}|`)?.location || 'Remote';
+    row.location ||=
+      prior?.location || known.get(`${region}|`)?.location || 'Remote';
     row.id ||= `${region.toLowerCase()}-${row.title
       .toLowerCase()
       .normalize('NFKD')
