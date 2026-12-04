@@ -57,7 +57,15 @@ const Card: React.FC<CardProps> = ({ title, text, icon, first, last }) => (
 
 const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {
-    home: { introSection, section2, section3, impactSection, section4, section5 },
+    home: {
+      introSection,
+      section2,
+      section3,
+      impactSection,
+      validationSection,
+      section4,
+      section5,
+    },
   } = usei18n(lang);
 
   const [open, setOpen] = useState(false);
@@ -262,6 +270,40 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             </div>
           </section>
         </div>
+      </div>
+
+      {/* SCIENTIFIC VALIDATION */}
+      <div className="w-full border-b border-[#BCC7D4] bg-white">
+        <section className="mx-auto w-full max-w-7xl px-5 py-20 md:px-10 lg:px-20">
+          <h2 className={titlestyle}>{validationSection.title}</h2>
+          <p className="mb-10 text-lg text-gray-600 md:max-w-4xl md:text-xl">
+            {validationSection.subtitle}
+          </p>
+          <div className="grid gap-6 md:grid-cols-2">
+            {validationSection.cardtitle.map((t, i) => (
+              <div
+                key={t}
+                className="rounded-2xl border border-[#BCC7D4] p-6 shadow-sm"
+              >
+                <h3 className="mb-2 text-xl font-semibold text-gray-800 md:text-2xl">
+                  {t}
+                </h3>
+                <p className="text-gray-600 md:text-lg">
+                  {validationSection.cardtext[i]}
+                </p>
+                {i === validationSection.cardtitle.length - 1 && (
+                  <Link
+                    href={`/${lang}/publications`}
+                    className="mt-3 inline-block font-semibold text-blue-500 underline"
+                  >
+                    {validationSection.link}
+                  </Link>
+                )}
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-gray-500">{validationSection.note}</p>
+        </section>
       </div>
 
       {/* SECTION 4 */}
