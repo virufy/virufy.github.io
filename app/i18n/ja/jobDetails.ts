@@ -25,7 +25,7 @@ const jobDetails: JobDetails = {
       'ボーナス：エンタープライズ製品でのAIプログラミングの実務経験。',
       'ボーナス：臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '2': {
     title: '機械学習エンジニア',
@@ -40,7 +40,6 @@ const jobDetails: JobDetails = {
       '機械学習チームに必要なその他の管理業務を行う。',
     ],
     minQualifications: [
-      '18歳以上',
       '米国での合法的な就労資格（ビザのスポンサーはありません）',
       '高校卒業または大学の学位',
       '有効な写真付き身分証明書（運転免許証またはパスポート）',
@@ -54,7 +53,7 @@ const jobDetails: JobDetails = {
       '効率的でスケーラブルなETLパイプラインの知識。',
       'リーダーシップ態度（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '3': {
     title: '機械学習エンジニア（モデリング）',
@@ -83,7 +82,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '4': {
     title: 'オーディオ信号処理エンジニア',
@@ -109,7 +108,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       'Virufyのミッションに情熱を持ち、効果的にコミュニケーションを取り、学びをチームと共有する。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '5': {
     title: 'DevOpsエンジニア',
@@ -137,7 +136,7 @@ const jobDetails: JobDetails = {
       'Flask、Bottle、DjangoフレームワークでのAPI構築の1年の経験。',
       '音声データベースでの実務プログラミング経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '6': {
     title: 'インフォセックエンジニア',
@@ -165,7 +164,7 @@ const jobDetails: JobDetails = {
       'Figma、Trello、Slackの使用経験。',
       '非常に応答性が高く、柔軟な勤務時間を持ち、細部に注意を払う。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '7': {
     title: 'データプライバシーインターン',
@@ -190,7 +189,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語およびブラジルポルトガル語に堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '8': {
     title: 'アソシエイトデータサイエンティスト',
@@ -217,7 +216,7 @@ const jobDetails: JobDetails = {
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '9': {
     title: 'ビジネスマネージャー',
@@ -242,7 +241,7 @@ const jobDetails: JobDetails = {
       '強い責任感を持ち、独立してタスクを遂行できる。',
     ],
     desiredSkills: ['非営利団体での経験（研究またはインターンシップを含む）。', 'さまざまな国や大陸での生活および労働経験。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '10': {
     title: 'プロジェクトマネージャー',
@@ -258,7 +257,6 @@ const jobDetails: JobDetails = {
       'プロジェクトに起因する問題をリスク軽減し、効率的なソリューションを迅速に提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -271,7 +269,7 @@ const jobDetails: JobDetails = {
       '整理整頓が得意。',
       'リーダーシップの姿勢（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '11': {
     title: 'プロダクトマネージャー',
@@ -288,7 +286,6 @@ const jobDetails: JobDetails = {
       'マーケティングチームおよび外部ステークホルダーとコミュニケーションを取る。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -302,7 +299,7 @@ const jobDetails: JobDetails = {
       'スペイン語またはブラジルポルトガル語に堪能であると尚良い。',
       'ラテンアメリカの文化に関する知識や経験があると尚良い。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '12': {
     title: 'HRビジネスパートナー',
@@ -332,7 +329,7 @@ const jobDetails: JobDetails = {
       '北米/南米のタイムゾーンで数時間対応可能（6am-9pm PT）。',
       '平日および週末に迅速な対応ができること、例：オンボーディング。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '13': {
     title: '人事アドミニストレーティブアシスタント',
@@ -358,7 +355,7 @@ const jobDetails: JobDetails = {
       'Gsuite、Slackなどのウェブベースのツールでの業務経験。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '14': {
     title: 'テクニカルリクルーター',
@@ -380,7 +377,7 @@ const jobDetails: JobDetails = {
       '優れた交渉スキル。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '15': {
     title: '企業弁護士（IT志向）',
@@ -406,7 +403,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語またはブラジルポルトガル語が堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '16': {
     title: 'パラリーガル',
@@ -431,7 +428,7 @@ const jobDetails: JobDetails = {
       '強い責任感を持ち、独立してタスクを遂行できる。',
     ],
     desiredSkills: ['非営利団体での経験（研究またはインターンシップを含む）。', 'スペイン語またはブラジルポルトガル語に堪能。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '17': {
     title: 'ビジネスアナリスト',
@@ -452,7 +449,6 @@ const jobDetails: JobDetails = {
       'パートナーとの関係を構築し、システム統合を最適化し、マネージャーや経営陣からの質問や懸念に対してサポート研究や提案を提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -469,7 +465,7 @@ const jobDetails: JobDetails = {
       'データビジュアライゼーションの広範な経験。',
       '技術的な執筆に高い熟練度。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '18': {
     title: 'Pythonプログラマー',
@@ -489,7 +485,7 @@ const jobDetails: JobDetails = {
       'プロジェクトの所有権を持ち、独立して設計、実行、トラブルシューティングを行い、顧客に提供できる。',
       '新しい知識や技術を積極的に追求している。あなたがウェブフロントエンドのエキスパートなら、バックエンドスキルを伸ばしているでしょうか？ 組み込み開発者なら、AndroidやiOS向けのアプリを開発していますか？',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '19': {
     title: 'テクニカルライター',
@@ -510,7 +506,6 @@ const jobDetails: JobDetails = {
       '現在のコンテンツを評価し、改善のための革新的な方法を開発する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（ビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -528,7 +523,7 @@ const jobDetails: JobDetails = {
       '専門的な認定（例：Society for Technical Communication）。',
       'XMLツールを使用してドキュメントを作成する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '20': {
     title: '品質保証エンジニア',
@@ -562,7 +557,7 @@ const jobDetails: JobDetails = {
       '効果的なコミュニケーションおよび対人関係スキル。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '21': {
     title: 'AWS開発者',
@@ -603,7 +598,7 @@ const jobDetails: JobDetails = {
       '優れたコミュニケーションおよびコラボレーションスキル。',
       'クラウドコンピューティングの最新トレンドやアップデートに関心を持ち、常に最新の情報を追い求める。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '22': {
     title: 'AWSアーキテクト',
@@ -625,7 +620,6 @@ const jobDetails: JobDetails = {
       '特定の技術領域（ソフトウェア開発、クラウドコンピューティング、システムエンジニアリング、インフラストラクチャ、セキュリティ、ネットワーキング、データ＆アナリティクス）における2年以上の経験。',
       'Linux OS、Windows OS、AWS、Azure、SQLプログラミング、Pythonにおける2年以上の経験。',
       '技術的な主題や新興技術と、それらが市場に関連することを理解するためのコミュニケーションスキル。',
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -652,7 +646,7 @@ const jobDetails: JobDetails = {
       '複数のチームと連携してソリューションを成功させる能力（統合チーム、データアーキテクチャチーム、ベンダー、および/またはソリューション開発チームなど）。',
       '設計およびシステム開発のリスクおよび問題を特定、文書化、伝達し、解決/緩和する能力。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '23': {
     title: 'AWSエンジニア',
@@ -682,7 +676,7 @@ const jobDetails: JobDetails = {
       '継続的な学習、適応、新しい挑戦を受け入れる姿勢に情熱を持っていること。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '24': {
     title: 'クラウドエンジニア',
@@ -718,7 +712,7 @@ const jobDetails: JobDetails = {
       'Javaのスキル。',
       '機械学習ライブラリおよびフレームワークへの精通。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '25': {
     title: 'Unix管理者',
@@ -745,14 +739,13 @@ const jobDetails: JobDetails = {
       '開発チーム、UI/UX、パートナー企業と協力して作業します。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で働くことが法的に認められている（当社はビザのスポンサーではありません）。',
       '高校卒業または大学卒業。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
       '多言語（英語、スペイン語、ポルトガル語）に堪能である必要があります。',
     ],
     desiredSkills: ['製品に関するこれまでの経験。', '組織的で、協力的で、細部を重視します。', '卓越したコミュニケーション能力。', '責任感が強い。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   '27': {
     title: '助成金ライター',
@@ -829,14 +822,13 @@ const jobDetails: JobDetails = {
       '開発チーム、UI/UX、パートナー企業と協力して作業します。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で働くことが法的に認められている（当社はビザのスポンサーではありません）。',
       '高校卒業または大学卒業。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
       '多言語（英語、スペイン語、ポルトガル語）に堪能である必要があります。',
     ],
     desiredSkills: ['製品に関するこれまでの経験。', '組織的で、協力的で、細部を重視します。', '卓越したコミュニケーション能力。', '責任感が強い。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-software-engineer': {
     title: 'ソフトウェアエンジニア',
@@ -862,7 +854,7 @@ const jobDetails: JobDetails = {
       'ボーナス：エンタープライズ製品でのAIプログラミングの実務経験。',
       'ボーナス：臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-machine-learning-engineer': {
     title: '機械学習エンジニア',
@@ -877,7 +869,6 @@ const jobDetails: JobDetails = {
       '機械学習チームに必要なその他の管理業務を行う。',
     ],
     minQualifications: [
-      '18歳以上',
       '米国での合法的な就労資格（ビザのスポンサーはありません）',
       '高校卒業または大学の学位',
       '有効な写真付き身分証明書（運転免許証またはパスポート）',
@@ -891,7 +882,7 @@ const jobDetails: JobDetails = {
       '効率的でスケーラブルなETLパイプラインの知識。',
       'リーダーシップ態度（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-machine-learning-engineer-modeling': {
     title: '機械学習エンジニア（モデリング）',
@@ -920,7 +911,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-audio-signal-processing-engineer': {
     title: 'オーディオ信号処理エンジニア',
@@ -946,7 +937,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       'Virufyのミッションに情熱を持ち、効果的にコミュニケーションを取り、学びをチームと共有する。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-devops-engineer': {
     title: 'DevOpsエンジニア',
@@ -974,7 +965,7 @@ const jobDetails: JobDetails = {
       'Flask、Bottle、DjangoフレームワークでのAPI構築の1年の経験。',
       '音声データベースでの実務プログラミング経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-infosec-engineer': {
     title: 'インフォセックエンジニア',
@@ -1002,7 +993,7 @@ const jobDetails: JobDetails = {
       'Figma、Trello、Slackの使用経験。',
       '非常に応答性が高く、柔軟な勤務時間を持ち、細部に注意を払う。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-data-privacy-intern': {
     title: 'データプライバシーインターン',
@@ -1027,7 +1018,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語およびブラジルポルトガル語に堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-associate-data-scientist': {
     title: 'アソシエイトデータサイエンティスト',
@@ -1054,7 +1045,7 @@ const jobDetails: JobDetails = {
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-project-manager': {
     title: 'プロジェクトマネージャー',
@@ -1070,7 +1061,6 @@ const jobDetails: JobDetails = {
       'プロジェクトに起因する問題をリスク軽減し、効率的なソリューションを迅速に提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -1083,7 +1073,7 @@ const jobDetails: JobDetails = {
       '整理整頓が得意。',
       'リーダーシップの姿勢（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-product-manager': {
     title: 'プロダクトマネージャー',
@@ -1100,7 +1090,6 @@ const jobDetails: JobDetails = {
       'マーケティングチームおよび外部ステークホルダーとコミュニケーションを取る。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -1114,7 +1103,7 @@ const jobDetails: JobDetails = {
       'スペイン語またはブラジルポルトガル語に堪能であると尚良い。',
       'ラテンアメリカの文化に関する知識や経験があると尚良い。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-executive-intern': {
     title: 'エグゼクティブ・インターン',
@@ -1182,7 +1171,7 @@ const jobDetails: JobDetails = {
       '北米/南米のタイムゾーンで数時間対応可能（6am-9pm PT）。',
       '平日および週末に迅速な対応ができること、例：オンボーディング。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-hr-administrative-assistant': {
     title: '人事アドミニストレーティブアシスタント',
@@ -1208,7 +1197,7 @@ const jobDetails: JobDetails = {
       'Gsuite、Slackなどのウェブベースのツールでの業務経験。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-technical-recruiter': {
     title: 'テクニカルリクルーター',
@@ -1230,7 +1219,7 @@ const jobDetails: JobDetails = {
       '優れた交渉スキル。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-corporate-attorney-it-oriented': {
     title: '企業弁護士（IT志向）',
@@ -1256,7 +1245,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語またはブラジルポルトガル語が堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-paralegal': {
     title: 'パラリーガル',
@@ -1281,7 +1270,7 @@ const jobDetails: JobDetails = {
       '強い責任感を持ち、独立してタスクを遂行できる。',
     ],
     desiredSkills: ['非営利団体での経験（研究またはインターンシップを含む）。', 'スペイン語またはブラジルポルトガル語に堪能。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-business-analyst': {
     title: 'ビジネスアナリスト',
@@ -1302,7 +1291,6 @@ const jobDetails: JobDetails = {
       'パートナーとの関係を構築し、システム統合を最適化し、マネージャーや経営陣からの質問や懸念に対してサポート研究や提案を提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -1319,7 +1307,7 @@ const jobDetails: JobDetails = {
       'データビジュアライゼーションの広範な経験。',
       '技術的な執筆に高い熟練度。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-python-programmer': {
     title: 'Pythonプログラマー',
@@ -1339,7 +1327,7 @@ const jobDetails: JobDetails = {
       'プロジェクトの所有権を持ち、独立して設計、実行、トラブルシューティングを行い、顧客に提供できる。',
       '新しい知識や技術を積極的に追求している。あなたがウェブフロントエンドのエキスパートなら、バックエンドスキルを伸ばしているでしょうか？ 組み込み開発者なら、AndroidやiOS向けのアプリを開発していますか？',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-technical-writer': {
     title: 'テクニカルライター',
@@ -1360,7 +1348,6 @@ const jobDetails: JobDetails = {
       '現在のコンテンツを評価し、改善のための革新的な方法を開発する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（ビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -1378,7 +1365,7 @@ const jobDetails: JobDetails = {
       '専門的な認定（例：Society for Technical Communication）。',
       'XMLツールを使用してドキュメントを作成する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-quality-assurance-engineer': {
     title: '品質保証エンジニア',
@@ -1412,7 +1399,7 @@ const jobDetails: JobDetails = {
       '効果的なコミュニケーションおよび対人関係スキル。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-aws-developer': {
     title: 'AWS開発者',
@@ -1453,7 +1440,7 @@ const jobDetails: JobDetails = {
       '優れたコミュニケーションおよびコラボレーションスキル。',
       'クラウドコンピューティングの最新トレンドやアップデートに関心を持ち、常に最新の情報を追い求める。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-aws-architect': {
     title: 'AWSアーキテクト',
@@ -1475,7 +1462,6 @@ const jobDetails: JobDetails = {
       '特定の技術領域（ソフトウェア開発、クラウドコンピューティング、システムエンジニアリング、インフラストラクチャ、セキュリティ、ネットワーキング、データ＆アナリティクス）における2年以上の経験。',
       'Linux OS、Windows OS、AWS、Azure、SQLプログラミング、Pythonにおける2年以上の経験。',
       '技術的な主題や新興技術と、それらが市場に関連することを理解するためのコミュニケーションスキル。',
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -1502,7 +1488,7 @@ const jobDetails: JobDetails = {
       '複数のチームと連携してソリューションを成功させる能力（統合チーム、データアーキテクチャチーム、ベンダー、および/またはソリューション開発チームなど）。',
       '設計およびシステム開発のリスクおよび問題を特定、文書化、伝達し、解決/緩和する能力。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-aws-engineer': {
     title: 'AWSエンジニア',
@@ -1532,7 +1518,7 @@ const jobDetails: JobDetails = {
       '継続的な学習、適応、新しい挑戦を受け入れる姿勢に情熱を持っていること。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-cloud-engineer': {
     title: 'クラウドエンジニア',
@@ -1568,7 +1554,7 @@ const jobDetails: JobDetails = {
       'Javaのスキル。',
       '機械学習ライブラリおよびフレームワークへの精通。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-unix-administrator': {
     title: 'Unix管理者',
@@ -1617,14 +1603,13 @@ const jobDetails: JobDetails = {
       '開発チーム、UI/UX、パートナー企業と協力して作業します。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で働くことが法的に認められている（当社はビザのスポンサーではありません）。',
       '高校卒業または大学卒業。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
       '多言語（英語、スペイン語、ポルトガル語）に堪能である必要があります。',
     ],
     desiredSkills: ['製品に関するこれまでの経験。', '組織的で、協力的で、細部を重視します。', '卓越したコミュニケーション能力。', '責任感が強い。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-software-engineer': {
     title: 'ソフトウェアエンジニア',
@@ -1650,7 +1635,7 @@ const jobDetails: JobDetails = {
       'ボーナス：エンタープライズ製品でのAIプログラミングの実務経験。',
       'ボーナス：臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-machine-learning-engineer': {
     title: '機械学習エンジニア',
@@ -1665,7 +1650,6 @@ const jobDetails: JobDetails = {
       '機械学習チームに必要なその他の管理業務を行う。',
     ],
     minQualifications: [
-      '18歳以上',
       '米国での合法的な就労資格（ビザのスポンサーはありません）',
       '高校卒業または大学の学位',
       '有効な写真付き身分証明書（運転免許証またはパスポート）',
@@ -1679,7 +1663,7 @@ const jobDetails: JobDetails = {
       '効率的でスケーラブルなETLパイプラインの知識。',
       'リーダーシップ態度（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-machine-learning-engineer-modeling': {
     title: '機械学習エンジニア（モデリング）',
@@ -1708,7 +1692,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-audio-signal-processing-engineer': {
     title: 'オーディオ信号処理エンジニア',
@@ -1734,7 +1718,7 @@ const jobDetails: JobDetails = {
       'エンタープライズ製品でのAIプログラミングの実務経験。',
       'Virufyのミッションに情熱を持ち、効果的にコミュニケーションを取り、学びをチームと共有する。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-devops-engineer': {
     title: 'DevOpsエンジニア',
@@ -1762,7 +1746,7 @@ const jobDetails: JobDetails = {
       'Flask、Bottle、DjangoフレームワークでのAPI構築の1年の経験。',
       '音声データベースでの実務プログラミング経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-infosec-engineer': {
     title: 'インフォセックエンジニア',
@@ -1790,7 +1774,7 @@ const jobDetails: JobDetails = {
       'Figma、Trello、Slackの使用経験。',
       '非常に応答性が高く、柔軟な勤務時間を持ち、細部に注意を払う。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-data-privacy-intern': {
     title: 'データプライバシーインターン',
@@ -1815,7 +1799,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語およびブラジルポルトガル語に堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-associate-data-scientist': {
     title: 'アソシエイトデータサイエンティスト',
@@ -1842,7 +1826,7 @@ const jobDetails: JobDetails = {
       '臨床研究でAIを使用した経験、および実世界の問題を解決する経験。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-project-manager': {
     title: 'プロジェクトマネージャー',
@@ -1858,7 +1842,6 @@ const jobDetails: JobDetails = {
       'プロジェクトに起因する問題をリスク軽減し、効率的なソリューションを迅速に提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -1871,7 +1854,7 @@ const jobDetails: JobDetails = {
       '整理整頓が得意。',
       'リーダーシップの姿勢（セルフスターター）。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-product-manager': {
     title: 'プロダクトマネージャー',
@@ -1888,7 +1871,6 @@ const jobDetails: JobDetails = {
       'マーケティングチームおよび外部ステークホルダーとコミュニケーションを取る。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国での合法的な就労資格（ビザのスポンサーはありません）。',
       '高校卒業または大学の学位。',
       '有効な写真付き身分証明書（運転免許証またはパスポート）。',
@@ -1902,7 +1884,7 @@ const jobDetails: JobDetails = {
       'スペイン語またはブラジルポルトガル語に堪能であると尚良い。',
       'ラテンアメリカの文化に関する知識や経験があると尚良い。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-executive-intern': {
     title: 'エグゼクティブ・インターン',
@@ -1970,7 +1952,7 @@ const jobDetails: JobDetails = {
       '北米/南米のタイムゾーンで数時間対応可能（6am-9pm PT）。',
       '平日および週末に迅速な対応ができること、例：オンボーディング。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-hr-administrative-assistant': {
     title: '人事アドミニストレーティブアシスタント',
@@ -1996,7 +1978,7 @@ const jobDetails: JobDetails = {
       'Gsuite、Slackなどのウェブベースのツールでの業務経験。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-technical-recruiter': {
     title: 'テクニカルリクルーター',
@@ -2018,7 +2000,7 @@ const jobDetails: JobDetails = {
       '優れた交渉スキル。',
     ],
     desiredSkills: ['非常に応答性が高く、柔軟な勤務時間を持つ。', '強い動機づけと緊急感を持つ。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-corporate-attorney-it-oriented': {
     title: '企業弁護士（IT志向）',
@@ -2044,7 +2026,7 @@ const jobDetails: JobDetails = {
       '「合理的な努力」などの法的用語の深い意味を理解している。',
       'スペイン語またはブラジルポルトガル語が堪能であることが望ましい。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-paralegal': {
     title: 'パラリーガル',
@@ -2069,7 +2051,7 @@ const jobDetails: JobDetails = {
       '強い責任感を持ち、独立してタスクを遂行できる。',
     ],
     desiredSkills: ['非営利団体での経験（研究またはインターンシップを含む）。', 'スペイン語またはブラジルポルトガル語に堪能。'],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-business-analyst': {
     title: 'ビジネスアナリスト',
@@ -2090,7 +2072,6 @@ const jobDetails: JobDetails = {
       'パートナーとの関係を構築し、システム統合を最適化し、マネージャーや経営陣からの質問や懸念に対してサポート研究や提案を提供する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -2107,7 +2088,7 @@ const jobDetails: JobDetails = {
       'データビジュアライゼーションの広範な経験。',
       '技術的な執筆に高い熟練度。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-python-programmer': {
     title: 'Pythonプログラマー',
@@ -2127,7 +2108,7 @@ const jobDetails: JobDetails = {
       'プロジェクトの所有権を持ち、独立して設計、実行、トラブルシューティングを行い、顧客に提供できる。',
       '新しい知識や技術を積極的に追求している。あなたがウェブフロントエンドのエキスパートなら、バックエンドスキルを伸ばしているでしょうか？ 組み込み開発者なら、AndroidやiOS向けのアプリを開発していますか？',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-technical-writer': {
     title: 'テクニカルライター',
@@ -2148,7 +2129,6 @@ const jobDetails: JobDetails = {
       '現在のコンテンツを評価し、改善のための革新的な方法を開発する。',
     ],
     minQualifications: [
-      '18歳以上。',
       '米国で合法的に働く資格があること（ビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -2166,7 +2146,7 @@ const jobDetails: JobDetails = {
       '専門的な認定（例：Society for Technical Communication）。',
       'XMLツールを使用してドキュメントを作成する経験。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-quality-assurance-engineer': {
     title: '品質保証エンジニア',
@@ -2200,7 +2180,7 @@ const jobDetails: JobDetails = {
       '効果的なコミュニケーションおよび対人関係スキル。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-aws-developer': {
     title: 'AWS開発者',
@@ -2241,7 +2221,7 @@ const jobDetails: JobDetails = {
       '優れたコミュニケーションおよびコラボレーションスキル。',
       'クラウドコンピューティングの最新トレンドやアップデートに関心を持ち、常に最新の情報を追い求める。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-aws-architect': {
     title: 'AWSアーキテクト',
@@ -2263,7 +2243,6 @@ const jobDetails: JobDetails = {
       '特定の技術領域（ソフトウェア開発、クラウドコンピューティング、システムエンジニアリング、インフラストラクチャ、セキュリティ、ネットワーキング、データ＆アナリティクス）における2年以上の経験。',
       'Linux OS、Windows OS、AWS、Azure、SQLプログラミング、Pythonにおける2年以上の経験。',
       '技術的な主題や新興技術と、それらが市場に関連することを理解するためのコミュニケーションスキル。',
-      '18歳以上。',
       '米国で合法的に働く資格があること（H-1Bビザのスポンサーは行いません）。',
       '高校卒業または大学の学位。',
       '有効な写真付きID（運転免許証またはパスポート）。',
@@ -2290,7 +2269,7 @@ const jobDetails: JobDetails = {
       '複数のチームと連携してソリューションを成功させる能力（統合チーム、データアーキテクチャチーム、ベンダー、および/またはソリューション開発チームなど）。',
       '設計およびシステム開発のリスクおよび問題を特定、文書化、伝達し、解決/緩和する能力。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-aws-engineer': {
     title: 'AWSエンジニア',
@@ -2320,7 +2299,7 @@ const jobDetails: JobDetails = {
       '継続的な学習、適応、新しい挑戦を受け入れる姿勢に情熱を持っていること。',
     ],
     desiredSkills: [],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-cloud-engineer': {
     title: 'クラウドエンジニア',
@@ -2356,7 +2335,7 @@ const jobDetails: JobDetails = {
       'Javaのスキル。',
       '機械学習ライブラリおよびフレームワークへの精通。',
     ],
-    questions: ['frederick.cosper@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-unix-administrator': {
     title: 'Unix管理者',

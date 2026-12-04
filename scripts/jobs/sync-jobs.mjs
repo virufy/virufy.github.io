@@ -88,15 +88,15 @@ export function encodeCSV(rows) {
   );
 }
 
-export function validateCSV(text, region = 'US') {
+export function validateCSV(text, region = 'US', known = new Map()) {
   if (!REGIONS.includes(region)) throw new Error('Invalid region');
   const [header, ...records] = parseCSV(text);
   if (
     !header ||
     new Set(header).size !== header.length ||
-    COLUMNS.filter((key) => !['id', 'hiring_manager'].includes(key)).some(
-      (key) => !header.includes(key)
-    ) ||
+    COLUMNS.filter(
+      (key) => !['id', 'hiring_manager', 'location'].includes(key)
+    ).some((key) => !header.includes(key)) ||
     header.some((key) => !COLUMNS.includes(key))
   ) {
     throw new Error(
@@ -130,6 +130,12 @@ export function validateCSV(text, region = 'US') {
         fail(`${key} contains HTML, script content or control characters`);
       }
     }
+    // HR may drop the id and location columns from the Sheet: keep the role's
+    // existing URL and location by title, else fall back to the region default.
+    const prior = known.get(`${region}|${row.title.trim().toLowerCase()}`);
+    row.id ||= prior?.id || '';
+    row.location ||=
+      prior?.location || known.get(`${region}|`)?.location || 'Remote';
     row.id ||= `${region.toLowerCase()}-${row.title
       .toLowerCase()
       .normalize('NFKD')
@@ -353,8 +359,17 @@ export async function syncJobs(inputs, root = ROOT) {
   if (!inputs || REGIONS.some((region) => typeof inputs[region] !== 'string')) {
     throw new Error('All three regional CSVs are required');
   }
+  const known = new Map();
+  for (const row of seedRows(
+    (await readData(root, 'en', 'jobListing')).data,
+    (await readData(root, 'en', 'jobDetails')).data
+  )) {
+    const entry = { id: String(row.id), location: row.location };
+    known.set(`${row.region}|${row.title.trim().toLowerCase()}`, entry);
+    if (!known.has(`${row.region}|`)) known.set(`${row.region}|`, entry);
+  }
   const allRows = REGIONS.flatMap((region) =>
-    validateCSV(inputs[region], region)
+    validateCSV(inputs[region], region, known)
   );
   if (new Set(allRows.map((row) => row.id)).size !== allRows.length) {
     throw new Error('IDs must be unique across all regions');
