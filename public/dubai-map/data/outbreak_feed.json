@@ -1,0 +1,2004 @@
+{
+ "generated_at": "2026-12-04T13:52:30.856Z",
+ "sources": [
+  {
+   "id": "flunet",
+   "name": "WHO FluNet (GISRS)",
+   "url": "https://www.who.int/tools/flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion",
+   "licence_url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+   "attribution": "Source: WHO FluNet (GISRS), accessed 2026-12-04. Data provided by the National Influenza Centres of the countries shown.",
+   "accessed": "2026-12-04"
+  },
+  {
+   "id": "who_don",
+   "name": "WHO Disease Outbreak News",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news",
+   "licence": "CC BY-NC-SA 3.0 IGO",
+   "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/",
+   "attribution": "Disease Outbreak News. Geneva: World Health Organization; 2026. Licence: CC BY-NC-SA 3.0 IGO. Headlines and links only.",
+   "accessed": "2026-12-04"
+  }
+ ],
+ "records": [
+  {
+   "date": "2026-08-31",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 61,
+   "tested": 263,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 6,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 105,
+   "tested": 391,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 9,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 121,
+   "tested": 458,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 13,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 166,
+   "tested": 455,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 14,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 176,
+   "tested": 439,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 15,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 180,
+   "tested": 460,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 28,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 155,
+   "tested": 425,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 55,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 101,
+   "tested": 392,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 61,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 92,
+   "tested": 342,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 36,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 90,
+   "tested": 443,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 102,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-09",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 74,
+   "tested": 497,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-09",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 127,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-16",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "Influenza (all types)",
+   "count": 55,
+   "tested": 350,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-16",
+   "location": "United Arab Emirates",
+   "location_code": "ARE",
+   "disease": "RSV",
+   "count": 80,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 68,
+   "tested": 1010,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 3,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 75,
+   "tested": 975,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 76,
+   "tested": 844,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 1,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 108,
+   "tested": 977,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 3,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 144,
+   "tested": 1099,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 162,
+   "tested": 1020,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 3,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 194,
+   "tested": 1090,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 4,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 146,
+   "tested": 913,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 4,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 126,
+   "tested": 869,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 7,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "Influenza (all types)",
+   "count": 115,
+   "tested": 830,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Saudi Arabia",
+   "location_code": "SAU",
+   "disease": "RSV",
+   "count": 5,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 220,
+   "tested": 939,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 10,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 222,
+   "tested": 953,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 11,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 222,
+   "tested": 965,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 19,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 282,
+   "tested": 994,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 20,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 343,
+   "tested": 1099,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 49,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 390,
+   "tested": 1073,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 62,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 418,
+   "tested": 1254,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 91,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 323,
+   "tested": 1092,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 109,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 248,
+   "tested": 1068,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 111,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 230,
+   "tested": 985,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 136,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-09",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 201,
+   "tested": 1089,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-09",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 161,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-16",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "Influenza (all types)",
+   "count": 256,
+   "tested": 1298,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-16",
+   "location": "Qatar",
+   "location_code": "QAT",
+   "disease": "RSV",
+   "count": 260,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 112,
+   "tested": 226,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 10,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 115,
+   "tested": 273,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 9,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 111,
+   "tested": 287,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 15,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 126,
+   "tested": 278,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 14,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 132,
+   "tested": 266,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 18,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 145,
+   "tested": 286,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 32,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 166,
+   "tested": 344,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 37,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 132,
+   "tested": 277,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 56,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 153,
+   "tested": 271,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 55,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "Influenza (all types)",
+   "count": 58,
+   "tested": 178,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Oman",
+   "location_code": "OMN",
+   "disease": "RSV",
+   "count": 34,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 24,
+   "tested": 80,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 28,
+   "tested": 83,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 28,
+   "tested": 86,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 2,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 70,
+   "tested": 155,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 1,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 115,
+   "tested": 218,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 3,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 117,
+   "tested": 162,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 1,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 136,
+   "tested": 164,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 1,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 122,
+   "tested": 152,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 5,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 65,
+   "tested": 105,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 2,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "Influenza (all types)",
+   "count": 18,
+   "tested": 45,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Kuwait",
+   "location_code": "KWT",
+   "disease": "RSV",
+   "count": 2,
+   "tested": null,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-08-31",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 15,
+   "tested": 56,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-07",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 13,
+   "tested": 33,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-14",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 24,
+   "tested": 69,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-21",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 23,
+   "tested": 55,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-09-28",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 51,
+   "tested": 91,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-05",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 70,
+   "tested": 103,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-12",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 103,
+   "tested": 148,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-19",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 112,
+   "tested": 187,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-10-26",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 100,
+   "tested": 150,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-02",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 162,
+   "tested": 238,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-09",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 100,
+   "tested": 145,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-16",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 28,
+   "tested": 69,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-11-23",
+   "location": "Bahrain",
+   "location_code": "BHR",
+   "disease": "Influenza (all types)",
+   "count": 51,
+   "tested": 97,
+   "source": "flunet",
+   "licence": "WHO dataset terms: use for public health purposes, attribution required, no commercial promotion"
+  },
+  {
+   "date": "2026-12-03",
+   "location": "Global",
+   "location_code": null,
+   "disease": "Arboviral diseases (chikungunya, dengue, Zika)",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  },
+  {
+   "date": "2026-11-24",
+   "location": "United States of America",
+   "location_code": null,
+   "disease": "Influenza A(H5N1)",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  },
+  {
+   "date": "2026-11-23",
+   "location": "Syrian Arab Republic",
+   "location_code": null,
+   "disease": "Circulating vaccine-derived poliovirus type 1",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  },
+  {
+   "date": "2026-11-20",
+   "location": "Democratic Republic of the Congo, Kenya and Nigeria",
+   "location_code": null,
+   "disease": "Ebola disease caused by Bundibugyo virus",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  },
+  {
+   "date": "2026-11-17",
+   "location": "Switzerland",
+   "location_code": null,
+   "disease": "Chikungunya virus disease",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  },
+  {
+   "date": "2026-11-13",
+   "location": "Qatar",
+   "location_code": null,
+   "disease": "Middle East respiratory syndrome (MERS)",
+   "count": null,
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626",
+   "source": "who_don",
+   "licence": "CC BY-NC-SA 3.0 IGO"
+  }
+ ],
+ "flunet": {
+  "countries": [
+   {
+    "code": "ARE",
+    "name": "United Arab Emirates",
+    "series": "sentinel",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 263,
+      "flu": 61,
+      "rsv": 6,
+      "flu_pct": 23.2
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 391,
+      "flu": 105,
+      "rsv": 9,
+      "flu_pct": 26.9
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 458,
+      "flu": 121,
+      "rsv": 13,
+      "flu_pct": 26.4
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 455,
+      "flu": 166,
+      "rsv": 14,
+      "flu_pct": 36.5
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 439,
+      "flu": 176,
+      "rsv": 15,
+      "flu_pct": 40.1
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 460,
+      "flu": 180,
+      "rsv": 28,
+      "flu_pct": 39.1
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 425,
+      "flu": 155,
+      "rsv": 55,
+      "flu_pct": 36.5
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 392,
+      "flu": 101,
+      "rsv": 61,
+      "flu_pct": 25.8
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 342,
+      "flu": 92,
+      "rsv": 36,
+      "flu_pct": 26.9
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 443,
+      "flu": 90,
+      "rsv": 102,
+      "flu_pct": 20.3
+     },
+     {
+      "week_start": "2026-11-09",
+      "iso_year": 2026,
+      "iso_week": 46,
+      "tested": 497,
+      "flu": 74,
+      "rsv": 127,
+      "flu_pct": 14.9
+     },
+     {
+      "week_start": "2026-11-16",
+      "iso_year": 2026,
+      "iso_week": 47,
+      "tested": 350,
+      "flu": 55,
+      "rsv": 80,
+      "flu_pct": 15.7
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-16",
+     "iso_year": 2026,
+     "iso_week": 47,
+     "tested": 350,
+     "flu": 55,
+     "rsv": 80,
+     "flu_pct": 15.7
+    }
+   },
+   {
+    "code": "SAU",
+    "name": "Saudi Arabia",
+    "series": "sentinel",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 1010,
+      "flu": 68,
+      "rsv": 3,
+      "flu_pct": 6.7
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 975,
+      "flu": 75,
+      "rsv": null,
+      "flu_pct": 7.7
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 844,
+      "flu": 76,
+      "rsv": 1,
+      "flu_pct": 9
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 977,
+      "flu": 108,
+      "rsv": 3,
+      "flu_pct": 11.1
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 1099,
+      "flu": 144,
+      "rsv": null,
+      "flu_pct": 13.1
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 1020,
+      "flu": 162,
+      "rsv": 3,
+      "flu_pct": 15.9
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 1090,
+      "flu": 194,
+      "rsv": 4,
+      "flu_pct": 17.8
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 913,
+      "flu": 146,
+      "rsv": 4,
+      "flu_pct": 16
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 869,
+      "flu": 126,
+      "rsv": 7,
+      "flu_pct": 14.5
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 830,
+      "flu": 115,
+      "rsv": 5,
+      "flu_pct": 13.9
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-02",
+     "iso_year": 2026,
+     "iso_week": 45,
+     "tested": 830,
+     "flu": 115,
+     "rsv": 5,
+     "flu_pct": 13.9
+    }
+   },
+   {
+    "code": "QAT",
+    "name": "Qatar",
+    "series": "all",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 939,
+      "flu": 220,
+      "rsv": 10,
+      "flu_pct": 23.4
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 953,
+      "flu": 222,
+      "rsv": 11,
+      "flu_pct": 23.3
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 965,
+      "flu": 222,
+      "rsv": 19,
+      "flu_pct": 23
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 994,
+      "flu": 282,
+      "rsv": 20,
+      "flu_pct": 28.4
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 1099,
+      "flu": 343,
+      "rsv": 49,
+      "flu_pct": 31.2
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 1073,
+      "flu": 390,
+      "rsv": 62,
+      "flu_pct": 36.3
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 1254,
+      "flu": 418,
+      "rsv": 91,
+      "flu_pct": 33.3
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 1092,
+      "flu": 323,
+      "rsv": 109,
+      "flu_pct": 29.6
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 1068,
+      "flu": 248,
+      "rsv": 111,
+      "flu_pct": 23.2
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 985,
+      "flu": 230,
+      "rsv": 136,
+      "flu_pct": 23.4
+     },
+     {
+      "week_start": "2026-11-09",
+      "iso_year": 2026,
+      "iso_week": 46,
+      "tested": 1089,
+      "flu": 201,
+      "rsv": 161,
+      "flu_pct": 18.5
+     },
+     {
+      "week_start": "2026-11-16",
+      "iso_year": 2026,
+      "iso_week": 47,
+      "tested": 1298,
+      "flu": 256,
+      "rsv": 260,
+      "flu_pct": 19.7
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-16",
+     "iso_year": 2026,
+     "iso_week": 47,
+     "tested": 1298,
+     "flu": 256,
+     "rsv": 260,
+     "flu_pct": 19.7
+    }
+   },
+   {
+    "code": "OMN",
+    "name": "Oman",
+    "series": "all",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 226,
+      "flu": 112,
+      "rsv": 10,
+      "flu_pct": 49.6
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 273,
+      "flu": 115,
+      "rsv": 9,
+      "flu_pct": 42.1
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 287,
+      "flu": 111,
+      "rsv": 15,
+      "flu_pct": 38.7
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 278,
+      "flu": 126,
+      "rsv": 14,
+      "flu_pct": 45.3
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 266,
+      "flu": 132,
+      "rsv": 18,
+      "flu_pct": 49.6
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 286,
+      "flu": 145,
+      "rsv": 32,
+      "flu_pct": 50.7
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 344,
+      "flu": 166,
+      "rsv": 37,
+      "flu_pct": 48.3
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 277,
+      "flu": 132,
+      "rsv": 56,
+      "flu_pct": 47.7
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 271,
+      "flu": 153,
+      "rsv": 55,
+      "flu_pct": 56.5
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 178,
+      "flu": 58,
+      "rsv": 34,
+      "flu_pct": 32.6
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-02",
+     "iso_year": 2026,
+     "iso_week": 45,
+     "tested": 178,
+     "flu": 58,
+     "rsv": 34,
+     "flu_pct": 32.6
+    }
+   },
+   {
+    "code": "KWT",
+    "name": "Kuwait",
+    "series": "sentinel",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 80,
+      "flu": 24,
+      "rsv": null,
+      "flu_pct": 30
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 83,
+      "flu": 28,
+      "rsv": null,
+      "flu_pct": 33.7
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 86,
+      "flu": 28,
+      "rsv": 2,
+      "flu_pct": 32.6
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 155,
+      "flu": 70,
+      "rsv": 1,
+      "flu_pct": 45.2
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 218,
+      "flu": 115,
+      "rsv": 3,
+      "flu_pct": 52.8
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 162,
+      "flu": 117,
+      "rsv": 1,
+      "flu_pct": 72.2
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 164,
+      "flu": 136,
+      "rsv": 1,
+      "flu_pct": 82.9
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 152,
+      "flu": 122,
+      "rsv": 5,
+      "flu_pct": 80.3
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 105,
+      "flu": 65,
+      "rsv": 2,
+      "flu_pct": 61.9
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 45,
+      "flu": 18,
+      "rsv": 2,
+      "flu_pct": 40
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-02",
+     "iso_year": 2026,
+     "iso_week": 45,
+     "tested": 45,
+     "flu": 18,
+     "rsv": 2,
+     "flu_pct": 40
+    }
+   },
+   {
+    "code": "BHR",
+    "name": "Bahrain",
+    "series": "sentinel",
+    "weeks": [
+     {
+      "week_start": "2026-08-31",
+      "iso_year": 2026,
+      "iso_week": 36,
+      "tested": 56,
+      "flu": 15,
+      "rsv": null,
+      "flu_pct": 26.8
+     },
+     {
+      "week_start": "2026-09-07",
+      "iso_year": 2026,
+      "iso_week": 37,
+      "tested": 33,
+      "flu": 13,
+      "rsv": null,
+      "flu_pct": 39.4
+     },
+     {
+      "week_start": "2026-09-14",
+      "iso_year": 2026,
+      "iso_week": 38,
+      "tested": 69,
+      "flu": 24,
+      "rsv": null,
+      "flu_pct": 34.8
+     },
+     {
+      "week_start": "2026-09-21",
+      "iso_year": 2026,
+      "iso_week": 39,
+      "tested": 55,
+      "flu": 23,
+      "rsv": null,
+      "flu_pct": 41.8
+     },
+     {
+      "week_start": "2026-09-28",
+      "iso_year": 2026,
+      "iso_week": 40,
+      "tested": 91,
+      "flu": 51,
+      "rsv": null,
+      "flu_pct": 56
+     },
+     {
+      "week_start": "2026-10-05",
+      "iso_year": 2026,
+      "iso_week": 41,
+      "tested": 103,
+      "flu": 70,
+      "rsv": null,
+      "flu_pct": 68
+     },
+     {
+      "week_start": "2026-10-12",
+      "iso_year": 2026,
+      "iso_week": 42,
+      "tested": 148,
+      "flu": 103,
+      "rsv": null,
+      "flu_pct": 69.6
+     },
+     {
+      "week_start": "2026-10-19",
+      "iso_year": 2026,
+      "iso_week": 43,
+      "tested": 187,
+      "flu": 112,
+      "rsv": null,
+      "flu_pct": 59.9
+     },
+     {
+      "week_start": "2026-10-26",
+      "iso_year": 2026,
+      "iso_week": 44,
+      "tested": 150,
+      "flu": 100,
+      "rsv": null,
+      "flu_pct": 66.7
+     },
+     {
+      "week_start": "2026-11-02",
+      "iso_year": 2026,
+      "iso_week": 45,
+      "tested": 238,
+      "flu": 162,
+      "rsv": null,
+      "flu_pct": 68.1
+     },
+     {
+      "week_start": "2026-11-09",
+      "iso_year": 2026,
+      "iso_week": 46,
+      "tested": 145,
+      "flu": 100,
+      "rsv": null,
+      "flu_pct": 69
+     },
+     {
+      "week_start": "2026-11-16",
+      "iso_year": 2026,
+      "iso_week": 47,
+      "tested": 69,
+      "flu": 28,
+      "rsv": null,
+      "flu_pct": 40.6
+     },
+     {
+      "week_start": "2026-11-23",
+      "iso_year": 2026,
+      "iso_week": 48,
+      "tested": 97,
+      "flu": 51,
+      "rsv": null,
+      "flu_pct": 52.6
+     }
+    ],
+    "latest": {
+     "week_start": "2026-11-23",
+     "iso_year": 2026,
+     "iso_week": 48,
+     "tested": 97,
+     "flu": 51,
+     "rsv": null,
+     "flu_pct": 52.6
+    }
+   }
+  ],
+  "note": "Sentinel surveillance where reported, otherwise all specimens. Influenza positivity = influenza-positive specimens / specimens tested."
+ },
+ "don": [
+  {
+   "date": "2026-12-03",
+   "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "disease": "Arboviral diseases (chikungunya, dengue, Zika)",
+   "location": "Global",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Influenza A(H5N1) - United States of America",
+   "disease": "Influenza A(H5N1)",
+   "location": "United States of America",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+   "disease": "Circulating vaccine-derived poliovirus type 1",
+   "location": "Syrian Arab Republic",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
+   "disease": "Ebola disease caused by Bundibugyo virus",
+   "location": "Democratic Republic of the Congo, Kenya and Nigeria",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Chikungunya virus disease - Switzerland",
+   "disease": "Chikungunya virus disease",
+   "location": "Switzerland",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Middle East respiratory syndrome (MERS) – Qatar",
+   "disease": "Middle East respiratory syndrome (MERS)",
+   "location": "Qatar",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"
+  }
+ ],
+ "errors": []
+}
