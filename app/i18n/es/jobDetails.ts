@@ -27,9 +27,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '2': {
     title: 'Ingeniero de Aprendizaje Automático',
@@ -59,9 +57,7 @@ const jobDetails: JobDetails = {
       'Conocimiento de tuberías ETL eficientes y escalables.',
       'Actitud de liderazgo (autodidacta).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '3': {
     title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
@@ -90,9 +86,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '4': {
     title: 'Ingeniero/a de Procesamiento de Señal de Audio',
@@ -118,9 +112,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '5': {
     title: 'Ingeniero/a DevOps',
@@ -150,9 +142,7 @@ const jobDetails: JobDetails = {
       '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '6': {
     title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
@@ -182,9 +172,7 @@ const jobDetails: JobDetails = {
       'Experiencia trabajando con Figma, Trello, Slack.',
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '7': {
     title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
@@ -209,9 +197,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
       'Fluidez en español y portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '8': {
     title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
@@ -238,9 +224,7 @@ const jobDetails: JobDetails = {
       'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '9': {
     title: 'Gerente de Negocios (Business Manager)',
@@ -268,9 +252,7 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
       'Experiencia viviendo y trabajando en varios países y continentes.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '10': {
     title: 'Gerente de Proyecto (Project Manager)',
@@ -300,9 +282,7 @@ const jobDetails: JobDetails = {
       'Persona organizada y ordenada.',
       'Actitud de liderazgo (proactivo/a).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '11': {
     title: 'Gerente de Producto (Product Manager)',
@@ -332,9 +312,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño (deseable).',
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '12': {
     title: 'Socio de Recursos Humanos',
@@ -367,9 +345,7 @@ const jobDetails: JobDetails = {
       'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '13': {
     title: 'Asistente Administrativo de Recursos Humanos',
@@ -399,9 +375,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '14': {
     title: 'Reclutador Técnico',
@@ -427,9 +401,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '15': {
     title: 'Abogado Corporativo (Enfocado en TI)',
@@ -457,9 +429,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda de términos legales como "esfuerzos razonables".',
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '16': {
     title: 'Asistente Legal (Paralegal)',
@@ -490,9 +460,7 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
       'Fluidez en español y/o portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '17': {
     title: 'Analista de Negocios',
@@ -529,9 +497,7 @@ const jobDetails: JobDetails = {
       'Amplia experiencia en visualización de datos.',
       'Alta competencia en redacción técnica.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '18': {
     title: 'Programador Python',
@@ -551,9 +517,7 @@ const jobDetails: JobDetails = {
       'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '19': {
     title: 'Redactor Técnico',
@@ -591,9 +555,7 @@ const jobDetails: JobDetails = {
       'Certificación profesional (ej: Society for Technical Communication).',
       'Experiencia usando herramientas XML para crear documentación.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '20': {
     title: 'Ingeniero de Aseguramiento de Calidad',
@@ -627,9 +589,7 @@ const jobDetails: JobDetails = {
       'Habilidades eficaces de comunicación e interpersonales.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '21': {
     title: 'Desarrollador/a de AWS',
@@ -670,9 +630,7 @@ const jobDetails: JobDetails = {
       'Habilidades sólidas de comunicación y colaboración.',
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '22': {
     title: 'Arquitecto de AWS',
@@ -721,9 +679,7 @@ const jobDetails: JobDetails = {
       'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '23': {
     title: 'Ingeniero de AWS',
@@ -753,9 +709,7 @@ const jobDetails: JobDetails = {
       'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '24': {
     title: 'Ingeniero de Nube',
@@ -793,9 +747,7 @@ const jobDetails: JobDetails = {
       'Habilidades en Java.',
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '25': {
     title: 'Administrador de Unix',
@@ -833,9 +785,7 @@ const jobDetails: JobDetails = {
       'Habilidades de comunicación excepcionales.',
       'Fuerte sentido de responsabilidad.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '27': {
     title: 'Redactor/a de Subvenciones',
@@ -858,7 +808,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Por favor, envía tu currículum a sheeba.alam@virufy.org. ¡Esperamos saber de ti!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
   'us-executive-intern': {
@@ -909,6 +859,108 @@ const jobDetails: JobDetails = {
     ],
     questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
   },
+  'us-web-developer': {
+    title: 'Web Developer (React / PWA)',
+    description:
+      'Build the web and progressive web apps people use to record coughs and see results. You will work with designers, back-end developers and QA to ship features that are easy to use on any phone.',
+    region: 'US',
+    hours: [
+      '5+ hours per week, ideally over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build and fix progressive web app features for data collection and results',
+      'Turn designs into consistent, accessible user interfaces',
+      'Connect front-end screens to back-end APIs',
+      'Write unit and UI tests and fix bugs',
+      'Review code and give constructive feedback',
+      'Support each release from design through testing and launch',
+    ],
+    minQualifications: [
+      'Proven experience building web apps or PWAs',
+      'Solid HTML, CSS, JavaScript or TypeScript and Git',
+      'Experience with third-party libraries and APIs',
+      'Good problem-solving and teamwork',
+    ],
+    desiredSkills: [
+      'React, react-router-dom, styled-components',
+      'Node.js, PostgreSQL, AWS (Lambda, aws-sdk)',
+      'English and/or Japanese',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-ux-designer': {
+    title: 'UX Researcher and Designer',
+    description:
+      'Shape how people around the world use Virufy on web and mobile. You will research users, design flows and work closely with developers so our tools are simple for people with very different levels of digital literacy.',
+    region: 'US',
+    hours: [
+      '15+ hours per week, over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build a consistent, mobile-first UI and UX across our web and app platforms with the developers',
+      'Run user interviews and usability tests',
+      'Use A/B tests and analytics to guide design decisions',
+      'Create wireframes, user flows and interactive prototypes',
+    ],
+    minQualifications: [
+      'A portfolio of live web or mobile work',
+      'Strong UI skills with a focus on accessibility',
+      'Experience designing for diverse users',
+    ],
+    desiredSkills: [
+      'Figma, plus tools like Trello and Slack',
+      'Familiarity with React or similar front-end frameworks',
+      'Interest in health access in developing regions',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-web-team-project-manager': {
+    title: 'Web Team Project Manager',
+    description:
+      'Keep the web team on track. You will run sprints with developers, designers and QA, keep the backlog clear and make sure releases reach users on time.',
+    region: 'US',
+    hours: ['10-15 hours per week for 6 months, on a part-time volunteer basis.'],
+    responsibilities: [
+      'Run sprint planning, stand-ups and reviews for the web team',
+      'Keep Jira tickets and priorities up to date',
+      'Track milestones and flag risks early to the engineering lead',
+      'Coordinate developers, UX and QA across time zones',
+      'Document decisions and release notes',
+    ],
+    minQualifications: [
+      'Experience managing software or web projects',
+      'Clear written and spoken English',
+      'Organized and self-starting',
+    ],
+    desiredSkills: [
+      'Jira and agile/Scrum experience',
+      'PMP or Scrum certification (not required)',
+      'Basic understanding of web development',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-marketing-associate': {
+    title: 'Marketing Associate',
+    description:
+      'Seeking an individual to help grow Virufy\'s reach through social media and content, in support of our global health mission.',
+    region: 'US',
+    hours: ['10+ horas por semana en modalidad voluntaria a tiempo parcial.'],
+    responsibilities: [
+      'Create and schedule social media posts.',
+      'Draft short articles and newsletters.',
+      'Help design simple graphics and campaign material.',
+      'Track engagement and report what works.',
+    ],
+    minQualifications: [
+      'Strong written communication.',
+      'Interest in digital health or non-profit work.',
+    ],
+    desiredSkills: [
+      'Experience with social media tools such as Canva.',
+      'Previous volunteer or non-profit marketing experience.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
   'uae-general-job-application': {
     title: 'Solicitud general de voluntariado',
     description:
@@ -935,9 +987,7 @@ const jobDetails: JobDetails = {
       'Habilidades de comunicación excepcionales.',
       'Fuerte sentido de responsabilidad.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-software-engineer': {
     title: 'Ingeniero de Software',
@@ -965,9 +1015,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-machine-learning-engineer': {
     title: 'Ingeniero de Aprendizaje Automático',
@@ -997,9 +1045,7 @@ const jobDetails: JobDetails = {
       'Conocimiento de tuberías ETL eficientes y escalables.',
       'Actitud de liderazgo (autodidacta).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-machine-learning-engineer-modeling': {
     title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
@@ -1028,9 +1074,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-audio-signal-processing-engineer': {
     title: 'Ingeniero/a de Procesamiento de Señal de Audio',
@@ -1056,9 +1100,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-devops-engineer': {
     title: 'Ingeniero/a DevOps',
@@ -1088,9 +1130,7 @@ const jobDetails: JobDetails = {
       '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-infosec-engineer': {
     title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
@@ -1120,9 +1160,7 @@ const jobDetails: JobDetails = {
       'Experiencia trabajando con Figma, Trello, Slack.',
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-data-privacy-intern': {
     title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
@@ -1147,9 +1185,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
       'Fluidez en español y portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-associate-data-scientist': {
     title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
@@ -1176,9 +1212,7 @@ const jobDetails: JobDetails = {
       'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-project-manager': {
     title: 'Gerente de Proyecto (Project Manager)',
@@ -1208,41 +1242,7 @@ const jobDetails: JobDetails = {
       'Persona organizada y ordenada.',
       'Actitud de liderazgo (proactivo/a).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
-  },
-  'uae-product-manager': {
-    title: 'Gerente de Producto (Product Manager)',
-    description:
-      'Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.',
-    region: 'UAE',
-    hours: ['15+ horas por semana en modalidad voluntaria a tiempo parcial.'],
-    responsibilities: [
-      'Definir el roadmap del producto y gestionar el backlog.',
-      'Analizar las necesidades de los usuarios y condiciones del mercado.',
-      'Comunicar los requisitos del producto al equipo de desarrollo.',
-      'Priorizar tareas y asegurar su cumplimiento.',
-      'Desarrollar, implementar y mantener los cronogramas de producción.',
-      'Comunicarse con el equipo de marketing y con partes interesadas externas.',
-    ],
-    minQualifications: [
-      'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
-      'Graduado/a de secundaria o título universitario.',
-      'Documento de identidad válido (licencia de conducir o pasaporte).',
-    ],
-    desiredSkills: [
-      'Experiencia previa en gestión de producto (incluyendo prácticas o investigación).',
-      'Estudios en informática (deseable).',
-      'Organizado/a, colaborativo/a y detallista.',
-      'Excelentes habilidades de comunicación.',
-      'Fuerte sentido de responsabilidad.',
-      'Fluidez en español y/o portugués brasileño (deseable).',
-      'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
-    ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-executive-intern': {
     title: 'Pasante de Dirección Ejecutiva',
@@ -1323,9 +1323,7 @@ const jobDetails: JobDetails = {
       'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-hr-administrative-assistant': {
     title: 'Asistente Administrativo de Recursos Humanos',
@@ -1355,9 +1353,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-technical-recruiter': {
     title: 'Reclutador Técnico',
@@ -1383,9 +1379,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-corporate-attorney-it-oriented': {
     title: 'Abogado Corporativo (Enfocado en TI)',
@@ -1413,9 +1407,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda de términos legales como "esfuerzos razonables".',
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-paralegal': {
     title: 'Asistente Legal (Paralegal)',
@@ -1446,9 +1438,7 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
       'Fluidez en español y/o portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-business-analyst': {
     title: 'Analista de Negocios',
@@ -1485,9 +1475,7 @@ const jobDetails: JobDetails = {
       'Amplia experiencia en visualización de datos.',
       'Alta competencia en redacción técnica.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-python-programmer': {
     title: 'Programador Python',
@@ -1507,9 +1495,7 @@ const jobDetails: JobDetails = {
       'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-technical-writer': {
     title: 'Redactor Técnico',
@@ -1547,9 +1533,7 @@ const jobDetails: JobDetails = {
       'Certificación profesional (ej: Society for Technical Communication).',
       'Experiencia usando herramientas XML para crear documentación.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-quality-assurance-engineer': {
     title: 'Ingeniero de Aseguramiento de Calidad',
@@ -1583,9 +1567,7 @@ const jobDetails: JobDetails = {
       'Habilidades eficaces de comunicación e interpersonales.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-aws-developer': {
     title: 'Desarrollador/a de AWS',
@@ -1626,9 +1608,7 @@ const jobDetails: JobDetails = {
       'Habilidades sólidas de comunicación y colaboración.',
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-aws-architect': {
     title: 'Arquitecto de AWS',
@@ -1677,9 +1657,7 @@ const jobDetails: JobDetails = {
       'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-aws-engineer': {
     title: 'Ingeniero de AWS',
@@ -1709,9 +1687,7 @@ const jobDetails: JobDetails = {
       'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-cloud-engineer': {
     title: 'Ingeniero de Nube',
@@ -1749,9 +1725,7 @@ const jobDetails: JobDetails = {
       'Habilidades en Java.',
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-unix-administrator': {
     title: 'Administrador de Unix',
@@ -1784,7 +1758,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Por favor, envía tu currículum a sheeba.alam@virufy.org. ¡Esperamos saber de ti!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
   'jp-general-job-application': {
@@ -1813,9 +1787,7 @@ const jobDetails: JobDetails = {
       'Habilidades de comunicación excepcionales.',
       'Fuerte sentido de responsabilidad.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-software-engineer': {
     title: 'Ingeniero de Software',
@@ -1843,9 +1815,7 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-machine-learning-engineer': {
     title: 'Ingeniero de Aprendizaje Automático',
@@ -1875,9 +1845,7 @@ const jobDetails: JobDetails = {
       'Conocimiento de tuberías ETL eficientes y escalables.',
       'Actitud de liderazgo (autodidacta).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-machine-learning-engineer-modeling': {
     title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
@@ -1906,9 +1874,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-audio-signal-processing-engineer': {
     title: 'Ingeniero/a de Procesamiento de Señal de Audio',
@@ -1934,9 +1900,7 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-devops-engineer': {
     title: 'Ingeniero/a DevOps',
@@ -1966,9 +1930,7 @@ const jobDetails: JobDetails = {
       '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-infosec-engineer': {
     title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
@@ -1998,9 +1960,7 @@ const jobDetails: JobDetails = {
       'Experiencia trabajando con Figma, Trello, Slack.',
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-data-privacy-intern': {
     title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
@@ -2025,9 +1985,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
       'Fluidez en español y portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-associate-data-scientist': {
     title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
@@ -2054,9 +2012,7 @@ const jobDetails: JobDetails = {
       'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-project-manager': {
     title: 'Gerente de Proyecto (Project Manager)',
@@ -2086,9 +2042,7 @@ const jobDetails: JobDetails = {
       'Persona organizada y ordenada.',
       'Actitud de liderazgo (proactivo/a).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-product-manager': {
     title: 'Gerente de Producto (Product Manager)',
@@ -2118,9 +2072,7 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño (deseable).',
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-executive-intern': {
     title: 'Pasante de Dirección Ejecutiva',
@@ -2201,9 +2153,7 @@ const jobDetails: JobDetails = {
       'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-hr-administrative-assistant': {
     title: 'Asistente Administrativo de Recursos Humanos',
@@ -2233,9 +2183,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-technical-recruiter': {
     title: 'Reclutador Técnico',
@@ -2261,9 +2209,7 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-corporate-attorney-it-oriented': {
     title: 'Abogado Corporativo (Enfocado en TI)',
@@ -2291,9 +2237,7 @@ const jobDetails: JobDetails = {
       'Comprensión profunda de términos legales como "esfuerzos razonables".',
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-paralegal': {
     title: 'Asistente Legal (Paralegal)',
@@ -2324,9 +2268,7 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
       'Fluidez en español y/o portugués brasileño.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-business-analyst': {
     title: 'Analista de Negocios',
@@ -2363,9 +2305,7 @@ const jobDetails: JobDetails = {
       'Amplia experiencia en visualización de datos.',
       'Alta competencia en redacción técnica.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-python-programmer': {
     title: 'Programador Python',
@@ -2385,9 +2325,7 @@ const jobDetails: JobDetails = {
       'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-technical-writer': {
     title: 'Redactor Técnico',
@@ -2425,9 +2363,7 @@ const jobDetails: JobDetails = {
       'Certificación profesional (ej: Society for Technical Communication).',
       'Experiencia usando herramientas XML para crear documentación.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-quality-assurance-engineer': {
     title: 'Ingeniero de Aseguramiento de Calidad',
@@ -2461,9 +2397,7 @@ const jobDetails: JobDetails = {
       'Habilidades eficaces de comunicación e interpersonales.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-aws-developer': {
     title: 'Desarrollador/a de AWS',
@@ -2504,9 +2438,7 @@ const jobDetails: JobDetails = {
       'Habilidades sólidas de comunicación y colaboración.',
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-aws-architect': {
     title: 'Arquitecto de AWS',
@@ -2555,9 +2487,7 @@ const jobDetails: JobDetails = {
       'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-aws-engineer': {
     title: 'Ingeniero de AWS',
@@ -2587,9 +2517,7 @@ const jobDetails: JobDetails = {
       'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
     ],
     desiredSkills: [],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-cloud-engineer': {
     title: 'Ingeniero de Nube',
@@ -2627,9 +2555,7 @@ const jobDetails: JobDetails = {
       'Habilidades en Java.',
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
-    questions: [
-      'Comunícate con hr@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-unix-administrator': {
     title: 'Administrador de Unix',
@@ -2662,7 +2588,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'Por favor, envía tu currículum a sheeba.alam@virufy.org. ¡Esperamos saber de ti!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
 };

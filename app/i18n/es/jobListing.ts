@@ -103,6 +103,18 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Developer',
+          remote: 'Remoto',
+          id: 'us-web-developer',
+          region: 'US',
+        },
+        {
+          title: 'UX Designer',
+          remote: 'Remoto',
+          id: 'us-ux-designer',
+          region: 'US',
+        },
+        {
           title: 'Ingeniero de Software',
           remote: 'Remoto o Dubái, EAU',
           id: 'uae-software-engineer',
@@ -251,15 +263,15 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Team Project Manager',
+          remote: 'Remoto',
+          id: 'us-web-team-project-manager',
+          region: 'US',
+        },
+        {
           title: 'Gerente de Proyectos',
           remote: 'Remoto o Dubái, EAU',
           id: 'uae-project-manager',
-          region: 'UAE',
-        },
-        {
-          title: 'Gerente de Producto',
-          remote: 'Remoto o Dubái, EAU',
-          id: 'uae-product-manager',
           region: 'UAE',
         },
         {
@@ -587,6 +599,17 @@ const jobListing: JobListing = {
           remote: 'Remoto o Japón',
           id: 'jp-grant-writer',
           region: 'JP',
+        },
+      ],
+    },
+    {
+      category: 'Marketing',
+      positions: [
+        {
+          title: 'Marketing Associate',
+          remote: 'Remoto',
+          id: 'us-marketing-associate',
+          region: 'US',
         },
       ],
     },

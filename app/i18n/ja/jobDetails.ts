@@ -767,7 +767,9 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: ['履歴書を sheeba.alam@virufy.org 宛にご提出ください。ご連絡をお待ちしております！'],
+    questions: [
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
+    ],
   },
   'us-executive-intern': {
     title: 'エグゼクティブ・インターン',
@@ -806,6 +808,108 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: ['チームへの新しいツールの導入を支援し、有用性を評価した経験。'],
     questions: ['ご質問がある場合は、以下までお問い合わせください。', 'hr@virufy.org'],
+  },
+  'us-web-developer': {
+    title: 'Web Developer (React / PWA)',
+    description:
+      'Build the web and progressive web apps people use to record coughs and see results. You will work with designers, back-end developers and QA to ship features that are easy to use on any phone.',
+    region: 'US',
+    hours: [
+      '5+ hours per week, ideally over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build and fix progressive web app features for data collection and results',
+      'Turn designs into consistent, accessible user interfaces',
+      'Connect front-end screens to back-end APIs',
+      'Write unit and UI tests and fix bugs',
+      'Review code and give constructive feedback',
+      'Support each release from design through testing and launch',
+    ],
+    minQualifications: [
+      'Proven experience building web apps or PWAs',
+      'Solid HTML, CSS, JavaScript or TypeScript and Git',
+      'Experience with third-party libraries and APIs',
+      'Good problem-solving and teamwork',
+    ],
+    desiredSkills: [
+      'React, react-router-dom, styled-components',
+      'Node.js, PostgreSQL, AWS (Lambda, aws-sdk)',
+      'English and/or Japanese',
+    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+  },
+  'us-ux-designer': {
+    title: 'UX Researcher and Designer',
+    description:
+      'Shape how people around the world use Virufy on web and mobile. You will research users, design flows and work closely with developers so our tools are simple for people with very different levels of digital literacy.',
+    region: 'US',
+    hours: [
+      '15+ hours per week, over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build a consistent, mobile-first UI and UX across our web and app platforms with the developers',
+      'Run user interviews and usability tests',
+      'Use A/B tests and analytics to guide design decisions',
+      'Create wireframes, user flows and interactive prototypes',
+    ],
+    minQualifications: [
+      'A portfolio of live web or mobile work',
+      'Strong UI skills with a focus on accessibility',
+      'Experience designing for diverse users',
+    ],
+    desiredSkills: [
+      'Figma, plus tools like Trello and Slack',
+      'Familiarity with React or similar front-end frameworks',
+      'Interest in health access in developing regions',
+    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+  },
+  'us-web-team-project-manager': {
+    title: 'Web Team Project Manager',
+    description:
+      'Keep the web team on track. You will run sprints with developers, designers and QA, keep the backlog clear and make sure releases reach users on time.',
+    region: 'US',
+    hours: ['10-15 hours per week for 6 months, on a part-time volunteer basis.'],
+    responsibilities: [
+      'Run sprint planning, stand-ups and reviews for the web team',
+      'Keep Jira tickets and priorities up to date',
+      'Track milestones and flag risks early to the engineering lead',
+      'Coordinate developers, UX and QA across time zones',
+      'Document decisions and release notes',
+    ],
+    minQualifications: [
+      'Experience managing software or web projects',
+      'Clear written and spoken English',
+      'Organized and self-starting',
+    ],
+    desiredSkills: [
+      'Jira and agile/Scrum experience',
+      'PMP or Scrum certification (not required)',
+      'Basic understanding of web development',
+    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+  },
+  'us-marketing-associate': {
+    title: 'Marketing Associate',
+    description:
+      'Seeking an individual to help grow Virufy\'s reach through social media and content, in support of our global health mission.',
+    region: 'US',
+    hours: ['パートタイムボランティアとして、毎週10時間以上。'],
+    responsibilities: [
+      'Create and schedule social media posts.',
+      'Draft short articles and newsletters.',
+      'Help design simple graphics and campaign material.',
+      'Track engagement and report what works.',
+    ],
+    minQualifications: [
+      'Strong written communication.',
+      'Interest in digital health or non-profit work.',
+    ],
+    desiredSkills: [
+      'Experience with social media tools such as Canva.',
+      'Previous volunteer or non-profit marketing experience.',
+    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'uae-general-job-application': {
     title: '一般ボランティアの申し込み',
@@ -1072,36 +1176,6 @@ const jobDetails: JobDetails = {
       '優れた口頭および書面でのコミュニケーションスキル。',
       '整理整頓が得意。',
       'リーダーシップの姿勢（セルフスターター）。',
-    ],
-    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
-  },
-  'uae-product-manager': {
-    title: 'プロダクトマネージャー',
-    description:
-      'このポジションは、パートタイムボランティアとして開発チームと密接に協力し、プロダクトロードマップを定義し、開発の進行状況を管理し、ステークホルダーと連携します。',
-    region: 'UAE',
-    hours: ['週に15時間以上、パートタイムボランティアとして。'],
-    responsibilities: [
-      'プロダクトロードマップを定義し、プロダクトバックログを管理する。',
-      'ユーザーのニーズや市場の状況を分析する。',
-      '製品の要件を開発チームに伝える。',
-      'タスクに優先順位を付け、成功裏に達成されるようにする。',
-      '生産タイムラインを開発し、実装、維持する。',
-      'マーケティングチームおよび外部ステークホルダーとコミュニケーションを取る。',
-    ],
-    minQualifications: [
-      '米国での合法的な就労資格（ビザのスポンサーはありません）。',
-      '高校卒業または大学の学位。',
-      '有効な写真付き身分証明書（運転免許証またはパスポート）。',
-    ],
-    desiredSkills: [
-      'プロダクトマネジメントの経験（研究またはインターンシップを含む）。',
-      'コンピュータサイエンスの学問的研究があると尚良い。',
-      '組織的で協力的、細部に注意を払うことができる。',
-      '優れたコミュニケーションスキル。',
-      '強い責任感を持つこと。',
-      'スペイン語またはブラジルポルトガル語に堪能であると尚良い。',
-      'ラテンアメリカの文化に関する知識や経験があると尚良い。',
     ],
     questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
@@ -1586,7 +1660,9 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: ['履歴書を sheeba.alam@virufy.org 宛にご提出ください。ご連絡をお待ちしております！'],
+    questions: [
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
+    ],
   },
   'jp-general-job-application': {
     title: '一般ボランティアの申し込み',
@@ -2367,7 +2443,9 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: ['履歴書を sheeba.alam@virufy.org 宛にご提出ください。ご連絡をお待ちしております！'],
+    questions: [
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
+    ],
   },
 };
 

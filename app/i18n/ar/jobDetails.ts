@@ -27,9 +27,7 @@ const jobDetails: JobDetails = {
       'ميزة إضافية: خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات المؤسسات على وجه التحديد).',
       'ميزة إضافية: خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '2': {
     title: 'مهندس تعلم آلي',
@@ -59,9 +57,7 @@ const jobDetails: JobDetails = {
       'معرفة خطوط أنابيب ETL الفعالة والقابلة للتطوير',
       'موقف قيادي (مبادر)',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '3': {
     title: 'مهندس تعلم آلي (النمذجة)',
@@ -90,9 +86,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '4': {
     title: 'مهندس معالجة إشارات الصوت',
@@ -118,9 +112,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'شغف واهتمام برسالة Virufy، والقدرة على التواصل الفعّال، ومشاركة الدروس مع الفريق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '5': {
     title: 'مهندس DevOps',
@@ -150,9 +142,7 @@ const jobDetails: JobDetails = {
       'سنة واحدة من الخبرة في بناء واجهات برمجة التطبيقات باستخدام أطر Flask وBottle أو Django.',
       'خبرة عملية في البرمجة للعمل على قواعد بيانات الصوت.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '6': {
     title: 'مهندس أمن المعلومات',
@@ -182,9 +172,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية مع Figma وTrello وSlack.',
       'استجابة عالية، مرونة في ساعات العمل، والانتباه للتفاصيل.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '7': {
     title: 'متدرب خصوصية البيانات',
@@ -209,9 +197,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إتقان اللغة الإسبانية والبرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '8': {
     title: 'عالم بيانات مساعد',
@@ -238,9 +224,7 @@ const jobDetails: JobDetails = {
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '9': {
     title: 'مدير أعمال',
@@ -268,9 +252,7 @@ const jobDetails: JobDetails = {
       'خبرة سابقة في المنظمات غير الربحية (بما في ذلك البحث أو التدريب).',
       'خبرة في العيش والعمل في دول وقارات مختلفة.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '10': {
     title: 'مدير مشروع',
@@ -300,9 +282,7 @@ const jobDetails: JobDetails = {
       'منظم ومرتب.',
       'توجه قيادي (مبادر).',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '11': {
     title: 'مدير منتج',
@@ -332,9 +312,7 @@ const jobDetails: JobDetails = {
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية (يفضل).',
       'معرفة أو خبرة مع الثقافة اللاتينية الأمريكية (يفضل).',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '12': {
     title: 'شريك أعمال الموارد البشرية',
@@ -367,9 +345,7 @@ const jobDetails: JobDetails = {
       'متاح خلال عدة ساعات من مناطق أمريكا الشمالية/الجنوبية (من الساعة 6 صباحًا حتى 9 مساءً بتوقيت المحيط الهادئ).',
       'استجابة سريعة خلال أيام الأسبوع وعطلات نهاية الأسبوع للمهام السريعة، مثل التدريب.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '13': {
     title: 'مساعد إداري للموارد البشرية',
@@ -396,9 +372,7 @@ const jobDetails: JobDetails = {
       'الخبرة في استخدام الأدوات المعتمدة على الإنترنت مثل Gsuite و Slack وغيرها.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '14': {
     title: 'موظف توظيف تقني',
@@ -421,9 +395,7 @@ const jobDetails: JobDetails = {
       'مهارات تفاوض ممتازة.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '15': {
     title: 'محامي شركي (متعلق بتكنولوجيا المعلومات)',
@@ -449,9 +421,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية يعد ميزة.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '16': {
     title: 'مساعد قانوني',
@@ -480,9 +450,7 @@ const jobDetails: JobDetails = {
       'خبرة سابقة في المنظمات غير الربحية (بما في ذلك البحث أو التدريب).',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '17': {
     title: 'محلل أعمال',
@@ -519,9 +487,7 @@ const jobDetails: JobDetails = {
       'خبرة واسعة في تصورات البيانات.',
       'إجادة عالية في الكتابة التقنية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '18': {
     title: 'مطور بايثون',
@@ -541,9 +507,7 @@ const jobDetails: JobDetails = {
       'قادر على تحمل المسؤولية عن مشروع وتنفيذه وحل المشكلات بشكل مستقل حتى إتمامه وتسليمه للعميل.',
       'السعي النشط لاكتساب معارف وتقنيات جديدة. إذا كنت خبيرًا في تطوير واجهات المستخدم، هل تبني مهاراتك في تطوير الخلفية؟ إذا كنت مطورًا مدمجًا، هل تقوم بتطوير التطبيقات لنظامي Android أو iOS؟',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '19': {
     title: 'كاتب تقني',
@@ -581,9 +545,7 @@ const jobDetails: JobDetails = {
       'شهادة مهنية (مثل: جمعية الكتاب التقنيين).',
       'خبرة في استخدام أدوات XML لإنشاء الوثائق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '20': {
     title: 'مهندس ضمان الجودة',
@@ -617,9 +579,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل شخصية وفعّالة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '21': {
     title: 'مطور AWS',
@@ -660,9 +620,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل وتعاون قوية.',
       'اهتمام حاد بالبقاء على اطلاع بأحدث الاتجاهات والتحديثات في الحوسبة السحابية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '22': {
     title: 'مهندس AWS',
@@ -711,9 +669,7 @@ const jobDetails: JobDetails = {
       'القدرة على التنسيق والعمل مع فرق متعددة لتنفيذ الحل بنجاح، بما في ذلك، على سبيل المثال لا الحصر، فرق التكامل، فريق هندسة البيانات، البائعين و/أو فرق تطوير الحلول.',
       'القدرة على تحديد وتوثيق وتواصل وحل/تخفيف المخاطر والقضايا المرتبطة بتصميم النظام وتطويره.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '23': {
     title: 'مهندس AWS',
@@ -743,9 +699,7 @@ const jobDetails: JobDetails = {
       'شغف بالتعلم المستمر، والتكيف، واحتضان التحديات الجديدة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '24': {
     title: 'مهندس سحابي',
@@ -781,9 +735,7 @@ const jobDetails: JobDetails = {
       'مهارات في Java.',
       'إلمام بمكتبات وأطر التعلم الآلي.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '25': {
     title: 'مدير نظام يونكس',
@@ -821,9 +773,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل استثنائية.',
       'شعور قوي بالمسؤولية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   '27': {
     title: 'كاتب منح',
@@ -846,7 +796,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'يرجى إرسال سيرتك الذاتية إلى sheeba.alam@virufy.org. نتطلع لسماع أخبارك!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
   'us-executive-intern': {
@@ -887,6 +837,108 @@ const jobDetails: JobDetails = {
     desiredSkills: ['خبرة في مساعدة فريق على اعتماد أداة جديدة وتقييم فائدتها.'],
     questions: ['إذا كانت لديك أي أسئلة، يرجى التواصل عبر', 'hr@virufy.org'],
   },
+  'us-web-developer': {
+    title: 'Web Developer (React / PWA)',
+    description:
+      'Build the web and progressive web apps people use to record coughs and see results. You will work with designers, back-end developers and QA to ship features that are easy to use on any phone.',
+    region: 'US',
+    hours: [
+      '5+ hours per week, ideally over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build and fix progressive web app features for data collection and results',
+      'Turn designs into consistent, accessible user interfaces',
+      'Connect front-end screens to back-end APIs',
+      'Write unit and UI tests and fix bugs',
+      'Review code and give constructive feedback',
+      'Support each release from design through testing and launch',
+    ],
+    minQualifications: [
+      'Proven experience building web apps or PWAs',
+      'Solid HTML, CSS, JavaScript or TypeScript and Git',
+      'Experience with third-party libraries and APIs',
+      'Good problem-solving and teamwork',
+    ],
+    desiredSkills: [
+      'React, react-router-dom, styled-components',
+      'Node.js, PostgreSQL, AWS (Lambda, aws-sdk)',
+      'English and/or Japanese',
+    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
+  },
+  'us-ux-designer': {
+    title: 'UX Researcher and Designer',
+    description:
+      'Shape how people around the world use Virufy on web and mobile. You will research users, design flows and work closely with developers so our tools are simple for people with very different levels of digital literacy.',
+    region: 'US',
+    hours: [
+      '15+ hours per week, over the next 3 months, on a part-time volunteer basis.',
+    ],
+    responsibilities: [
+      'Build a consistent, mobile-first UI and UX across our web and app platforms with the developers',
+      'Run user interviews and usability tests',
+      'Use A/B tests and analytics to guide design decisions',
+      'Create wireframes, user flows and interactive prototypes',
+    ],
+    minQualifications: [
+      'A portfolio of live web or mobile work',
+      'Strong UI skills with a focus on accessibility',
+      'Experience designing for diverse users',
+    ],
+    desiredSkills: [
+      'Figma, plus tools like Trello and Slack',
+      'Familiarity with React or similar front-end frameworks',
+      'Interest in health access in developing regions',
+    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
+  },
+  'us-web-team-project-manager': {
+    title: 'Web Team Project Manager',
+    description:
+      'Keep the web team on track. You will run sprints with developers, designers and QA, keep the backlog clear and make sure releases reach users on time.',
+    region: 'US',
+    hours: ['10-15 hours per week for 6 months, on a part-time volunteer basis.'],
+    responsibilities: [
+      'Run sprint planning, stand-ups and reviews for the web team',
+      'Keep Jira tickets and priorities up to date',
+      'Track milestones and flag risks early to the engineering lead',
+      'Coordinate developers, UX and QA across time zones',
+      'Document decisions and release notes',
+    ],
+    minQualifications: [
+      'Experience managing software or web projects',
+      'Clear written and spoken English',
+      'Organized and self-starting',
+    ],
+    desiredSkills: [
+      'Jira and agile/Scrum experience',
+      'PMP or Scrum certification (not required)',
+      'Basic understanding of web development',
+    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
+  },
+  'us-marketing-associate': {
+    title: 'Marketing Associate',
+    description:
+      'Seeking an individual to help grow Virufy\'s reach through social media and content, in support of our global health mission.',
+    region: 'US',
+    hours: ['أكثر من 10 ساعات في الأسبوع على أساس التطوع بدوام جزئي.'],
+    responsibilities: [
+      'Create and schedule social media posts.',
+      'Draft short articles and newsletters.',
+      'Help design simple graphics and campaign material.',
+      'Track engagement and report what works.',
+    ],
+    minQualifications: [
+      'Strong written communication.',
+      'Interest in digital health or non-profit work.',
+    ],
+    desiredSkills: [
+      'Experience with social media tools such as Canva.',
+      'Previous volunteer or non-profit marketing experience.',
+    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
+  },
   'uae-general-job-application': {
     title: 'طلب التطوع العام',
     description:
@@ -913,9 +965,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل استثنائية.',
       'شعور قوي بالمسؤولية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-software-engineer': {
     title: 'مهندس برمجيات',
@@ -943,9 +993,7 @@ const jobDetails: JobDetails = {
       'ميزة إضافية: خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات المؤسسات على وجه التحديد).',
       'ميزة إضافية: خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-machine-learning-engineer': {
     title: 'مهندس تعلم آلي',
@@ -975,9 +1023,7 @@ const jobDetails: JobDetails = {
       'معرفة خطوط أنابيب ETL الفعالة والقابلة للتطوير',
       'موقف قيادي (مبادر)',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-machine-learning-engineer-modeling': {
     title: 'مهندس تعلم آلي (النمذجة)',
@@ -1006,9 +1052,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-audio-signal-processing-engineer': {
     title: 'مهندس معالجة إشارات الصوت',
@@ -1034,9 +1078,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'شغف واهتمام برسالة Virufy، والقدرة على التواصل الفعّال، ومشاركة الدروس مع الفريق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-devops-engineer': {
     title: 'مهندس DevOps',
@@ -1066,9 +1108,7 @@ const jobDetails: JobDetails = {
       'سنة واحدة من الخبرة في بناء واجهات برمجة التطبيقات باستخدام أطر Flask وBottle أو Django.',
       'خبرة عملية في البرمجة للعمل على قواعد بيانات الصوت.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-infosec-engineer': {
     title: 'مهندس أمن المعلومات',
@@ -1098,9 +1138,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية مع Figma وTrello وSlack.',
       'استجابة عالية، مرونة في ساعات العمل، والانتباه للتفاصيل.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-data-privacy-intern': {
     title: 'متدرب خصوصية البيانات',
@@ -1125,9 +1163,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إتقان اللغة الإسبانية والبرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-associate-data-scientist': {
     title: 'عالم بيانات مساعد',
@@ -1154,9 +1190,7 @@ const jobDetails: JobDetails = {
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-project-manager': {
     title: 'مدير مشروع',
@@ -1186,41 +1220,7 @@ const jobDetails: JobDetails = {
       'منظم ومرتب.',
       'توجه قيادي (مبادر).',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
-  },
-  'uae-product-manager': {
-    title: 'مدير منتج',
-    description:
-      'سيعمل هذا الشخص كمتطوع بدوام جزئي ويتعاون عن كثب مع فريق التطوير، ويحدد خارطة الطريق للمنتج، ويدير تقدم التطوير ويتوافق مع الأطراف المعنية.',
-    region: 'UAE',
-    hours: ['أكثر من 15 ساعة في الأسبوع على أساس التطوع بدوام جزئي.'],
-    responsibilities: [
-      'تحديد خارطة الطريق للمنتج وإدارة قائمة المهام الخاصة بالمنتج.',
-      'تحليل احتياجات المستخدم وظروف السوق.',
-      'التواصل مع فريق التطوير حول متطلبات المنتج.',
-      'تحديد أولويات المهام وضمان تحقيقها بنجاح.',
-      'تطوير وتنفيذ وصيانة جداول الإنتاج الزمنية.',
-      'التواصل مع فريق التسويق والأطراف المعنية الخارجية.',
-    ],
-    minQualifications: [
-      'مصرح قانونياً للعمل في الولايات المتحدة (نحن لا نرعى تأشيرات).',
-      'خريج مدرسة ثانوية أو حائز على شهادة جامعية.',
-      'هوية صالحة (رخصة قيادة أو جواز سفر).',
-    ],
-    desiredSkills: [
-      'خبرة سابقة في إدارة المنتجات (بما في ذلك البحث أو التدريب).',
-      'الدراسات الأكاديمية في علوم الكمبيوتر تعتبر ميزة.',
-      'منظم، متعاون، ودقيق.',
-      'مهارات تواصل استثنائية.',
-      'شعور قوي بالمسؤولية.',
-      'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية (يفضل).',
-      'معرفة أو خبرة مع الثقافة اللاتينية الأمريكية (يفضل).',
-    ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-executive-intern': {
     title: 'متدرب تنفيذي',
@@ -1291,9 +1291,7 @@ const jobDetails: JobDetails = {
       'متاح خلال عدة ساعات من مناطق أمريكا الشمالية/الجنوبية (من الساعة 6 صباحًا حتى 9 مساءً بتوقيت المحيط الهادئ).',
       'استجابة سريعة خلال أيام الأسبوع وعطلات نهاية الأسبوع للمهام السريعة، مثل التدريب.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-hr-administrative-assistant': {
     title: 'مساعد إداري للموارد البشرية',
@@ -1320,9 +1318,7 @@ const jobDetails: JobDetails = {
       'الخبرة في استخدام الأدوات المعتمدة على الإنترنت مثل Gsuite و Slack وغيرها.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-technical-recruiter': {
     title: 'موظف توظيف تقني',
@@ -1345,9 +1341,7 @@ const jobDetails: JobDetails = {
       'مهارات تفاوض ممتازة.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-corporate-attorney-it-oriented': {
     title: 'محامي شركي (متعلق بتكنولوجيا المعلومات)',
@@ -1373,9 +1367,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية يعد ميزة.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-paralegal': {
     title: 'مساعد قانوني',
@@ -1404,9 +1396,7 @@ const jobDetails: JobDetails = {
       'خبرة سابقة في المنظمات غير الربحية (بما في ذلك البحث أو التدريب).',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-business-analyst': {
     title: 'محلل أعمال',
@@ -1443,9 +1433,7 @@ const jobDetails: JobDetails = {
       'خبرة واسعة في تصورات البيانات.',
       'إجادة عالية في الكتابة التقنية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-python-programmer': {
     title: 'مطور بايثون',
@@ -1465,9 +1453,7 @@ const jobDetails: JobDetails = {
       'قادر على تحمل المسؤولية عن مشروع وتنفيذه وحل المشكلات بشكل مستقل حتى إتمامه وتسليمه للعميل.',
       'السعي النشط لاكتساب معارف وتقنيات جديدة. إذا كنت خبيرًا في تطوير واجهات المستخدم، هل تبني مهاراتك في تطوير الخلفية؟ إذا كنت مطورًا مدمجًا، هل تقوم بتطوير التطبيقات لنظامي Android أو iOS؟',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-technical-writer': {
     title: 'كاتب تقني',
@@ -1505,9 +1491,7 @@ const jobDetails: JobDetails = {
       'شهادة مهنية (مثل: جمعية الكتاب التقنيين).',
       'خبرة في استخدام أدوات XML لإنشاء الوثائق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-quality-assurance-engineer': {
     title: 'مهندس ضمان الجودة',
@@ -1541,9 +1525,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل شخصية وفعّالة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-aws-developer': {
     title: 'مطور AWS',
@@ -1584,9 +1566,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل وتعاون قوية.',
       'اهتمام حاد بالبقاء على اطلاع بأحدث الاتجاهات والتحديثات في الحوسبة السحابية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-aws-architect': {
     title: 'مهندس AWS',
@@ -1635,9 +1615,7 @@ const jobDetails: JobDetails = {
       'القدرة على التنسيق والعمل مع فرق متعددة لتنفيذ الحل بنجاح، بما في ذلك، على سبيل المثال لا الحصر، فرق التكامل، فريق هندسة البيانات، البائعين و/أو فرق تطوير الحلول.',
       'القدرة على تحديد وتوثيق وتواصل وحل/تخفيف المخاطر والقضايا المرتبطة بتصميم النظام وتطويره.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-aws-engineer': {
     title: 'مهندس AWS',
@@ -1667,9 +1645,7 @@ const jobDetails: JobDetails = {
       'شغف بالتعلم المستمر، والتكيف، واحتضان التحديات الجديدة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-cloud-engineer': {
     title: 'مهندس سحابي',
@@ -1705,9 +1681,7 @@ const jobDetails: JobDetails = {
       'مهارات في Java.',
       'إلمام بمكتبات وأطر التعلم الآلي.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'uae-unix-administrator': {
     title: 'مدير نظام يونكس',
@@ -1740,7 +1714,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'يرجى إرسال سيرتك الذاتية إلى sheeba.alam@virufy.org. نتطلع لسماع أخبارك!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
   'jp-general-job-application': {
@@ -1769,9 +1743,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل استثنائية.',
       'شعور قوي بالمسؤولية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-software-engineer': {
     title: 'مهندس برمجيات',
@@ -1799,9 +1771,7 @@ const jobDetails: JobDetails = {
       'ميزة إضافية: خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات المؤسسات على وجه التحديد).',
       'ميزة إضافية: خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-machine-learning-engineer': {
     title: 'مهندس تعلم آلي',
@@ -1831,9 +1801,7 @@ const jobDetails: JobDetails = {
       'معرفة خطوط أنابيب ETL الفعالة والقابلة للتطوير',
       'موقف قيادي (مبادر)',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-machine-learning-engineer-modeling': {
     title: 'مهندس تعلم آلي (النمذجة)',
@@ -1862,9 +1830,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-audio-signal-processing-engineer': {
     title: 'مهندس معالجة إشارات الصوت',
@@ -1890,9 +1856,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية في برمجة الذكاء الاصطناعي في (منتجات مؤسسية) مثالية.',
       'شغف واهتمام برسالة Virufy، والقدرة على التواصل الفعّال، ومشاركة الدروس مع الفريق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-devops-engineer': {
     title: 'مهندس DevOps',
@@ -1922,9 +1886,7 @@ const jobDetails: JobDetails = {
       'سنة واحدة من الخبرة في بناء واجهات برمجة التطبيقات باستخدام أطر Flask وBottle أو Django.',
       'خبرة عملية في البرمجة للعمل على قواعد بيانات الصوت.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-infosec-engineer': {
     title: 'مهندس أمن المعلومات',
@@ -1954,9 +1916,7 @@ const jobDetails: JobDetails = {
       'خبرة عملية مع Figma وTrello وSlack.',
       'استجابة عالية، مرونة في ساعات العمل، والانتباه للتفاصيل.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-data-privacy-intern': {
     title: 'متدرب خصوصية البيانات',
@@ -1981,9 +1941,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إتقان اللغة الإسبانية والبرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-associate-data-scientist': {
     title: 'عالم بيانات مساعد',
@@ -2010,9 +1968,7 @@ const jobDetails: JobDetails = {
       'خبرة في استخدام الذكاء الاصطناعي في الرعاية الصحية في الدراسات البحثية السريرية وحل المشكلات الواقعية.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-project-manager': {
     title: 'مدير مشروع',
@@ -2042,9 +1998,7 @@ const jobDetails: JobDetails = {
       'منظم ومرتب.',
       'توجه قيادي (مبادر).',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-product-manager': {
     title: 'مدير منتج',
@@ -2074,9 +2028,7 @@ const jobDetails: JobDetails = {
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية (يفضل).',
       'معرفة أو خبرة مع الثقافة اللاتينية الأمريكية (يفضل).',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-executive-intern': {
     title: 'متدرب تنفيذي',
@@ -2147,9 +2099,7 @@ const jobDetails: JobDetails = {
       'متاح خلال عدة ساعات من مناطق أمريكا الشمالية/الجنوبية (من الساعة 6 صباحًا حتى 9 مساءً بتوقيت المحيط الهادئ).',
       'استجابة سريعة خلال أيام الأسبوع وعطلات نهاية الأسبوع للمهام السريعة، مثل التدريب.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-hr-administrative-assistant': {
     title: 'مساعد إداري للموارد البشرية',
@@ -2176,9 +2126,7 @@ const jobDetails: JobDetails = {
       'الخبرة في استخدام الأدوات المعتمدة على الإنترنت مثل Gsuite و Slack وغيرها.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-technical-recruiter': {
     title: 'موظف توظيف تقني',
@@ -2201,9 +2149,7 @@ const jobDetails: JobDetails = {
       'مهارات تفاوض ممتازة.',
     ],
     desiredSkills: ['استجابة عالية، مرونة في الساعات.', 'التحفيز الذاتي مع إحساس بالعجلة.'],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-corporate-attorney-it-oriented': {
     title: 'محامي شركي (متعلق بتكنولوجيا المعلومات)',
@@ -2229,9 +2175,7 @@ const jobDetails: JobDetails = {
       'فهم المعاني العميقة للمصطلحات القانونية مثل "الجهود المعقولة".',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية يعد ميزة.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-paralegal': {
     title: 'مساعد قانوني',
@@ -2260,9 +2204,7 @@ const jobDetails: JobDetails = {
       'خبرة سابقة في المنظمات غير الربحية (بما في ذلك البحث أو التدريب).',
       'إجادة اللغة الإسبانية و/أو البرتغالية البرازيلية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-business-analyst': {
     title: 'محلل أعمال',
@@ -2299,9 +2241,7 @@ const jobDetails: JobDetails = {
       'خبرة واسعة في تصورات البيانات.',
       'إجادة عالية في الكتابة التقنية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-python-programmer': {
     title: 'مطور بايثون',
@@ -2321,9 +2261,7 @@ const jobDetails: JobDetails = {
       'قادر على تحمل المسؤولية عن مشروع وتنفيذه وحل المشكلات بشكل مستقل حتى إتمامه وتسليمه للعميل.',
       'السعي النشط لاكتساب معارف وتقنيات جديدة. إذا كنت خبيرًا في تطوير واجهات المستخدم، هل تبني مهاراتك في تطوير الخلفية؟ إذا كنت مطورًا مدمجًا، هل تقوم بتطوير التطبيقات لنظامي Android أو iOS؟',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-technical-writer': {
     title: 'كاتب تقني',
@@ -2361,9 +2299,7 @@ const jobDetails: JobDetails = {
       'شهادة مهنية (مثل: جمعية الكتاب التقنيين).',
       'خبرة في استخدام أدوات XML لإنشاء الوثائق.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-quality-assurance-engineer': {
     title: 'مهندس ضمان الجودة',
@@ -2397,9 +2333,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل شخصية وفعّالة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-aws-developer': {
     title: 'مطور AWS',
@@ -2440,9 +2374,7 @@ const jobDetails: JobDetails = {
       'مهارات تواصل وتعاون قوية.',
       'اهتمام حاد بالبقاء على اطلاع بأحدث الاتجاهات والتحديثات في الحوسبة السحابية.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-aws-architect': {
     title: 'مهندس AWS',
@@ -2491,9 +2423,7 @@ const jobDetails: JobDetails = {
       'القدرة على التنسيق والعمل مع فرق متعددة لتنفيذ الحل بنجاح، بما في ذلك، على سبيل المثال لا الحصر، فرق التكامل، فريق هندسة البيانات، البائعين و/أو فرق تطوير الحلول.',
       'القدرة على تحديد وتوثيق وتواصل وحل/تخفيف المخاطر والقضايا المرتبطة بتصميم النظام وتطويره.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-aws-engineer': {
     title: 'مهندس AWS',
@@ -2523,9 +2453,7 @@ const jobDetails: JobDetails = {
       'شغف بالتعلم المستمر، والتكيف، واحتضان التحديات الجديدة.',
     ],
     desiredSkills: [],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-cloud-engineer': {
     title: 'مهندس سحابي',
@@ -2561,9 +2489,7 @@ const jobDetails: JobDetails = {
       'مهارات في Java.',
       'إلمام بمكتبات وأطر التعلم الآلي.',
     ],
-    questions: [
-      'يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-unix-administrator': {
     title: 'مدير نظام يونكس',
@@ -2596,7 +2522,7 @@ const jobDetails: JobDetails = {
     ],
     desiredSkills: [],
     questions: [
-      'يرجى إرسال سيرتك الذاتية إلى sheeba.alam@virufy.org. نتطلع لسماع أخبارك!',
+      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
     ],
   },
 };
