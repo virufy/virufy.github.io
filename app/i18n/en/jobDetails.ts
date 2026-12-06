@@ -27,7 +27,7 @@ const jobDetails: JobDetails = {
       'Minimum 15-20 hours per week, including stand-up, sprint review, and other meetings',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -42,7 +42,6 @@ const jobDetails: JobDetails = {
       'Perform any other administrative duties as needed for the Machine Learning team.',
     ],
     minQualifications: [
-      'Age 18 or over',
       'Legally authorized to work in the United States (We do not sponsor Visas)',
       'High School Graduate or College Degree',
       'Valid Photo ID (Drivers License or Passport)',
@@ -60,7 +59,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -91,7 +90,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15-20 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -119,7 +118,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10-15 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -151,7 +150,7 @@ const jobDetails: JobDetails = {
       '10-20 hours per week, including stand-up, sprint review, and other meetings.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -183,7 +182,7 @@ const jobDetails: JobDetails = {
       '5-15 hours per week on a part-time volunteer basis over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -210,7 +209,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -239,7 +238,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: ['5-15 hours per week.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -269,7 +268,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -285,7 +284,6 @@ const jobDetails: JobDetails = {
       'Must be able to risk mitigate issues that stem with projects & come up with efficient solutions to solve problems on the go.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -302,7 +300,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -319,7 +317,6 @@ const jobDetails: JobDetails = {
       'Communicate with marketing team and external stakeholders.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -335,7 +332,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15+ hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -370,7 +367,7 @@ const jobDetails: JobDetails = {
       'Minimum 10 hours per week on a part-time volunteer basis, ideally over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -402,7 +399,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -430,7 +427,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -458,7 +455,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -489,7 +486,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -505,7 +502,6 @@ const jobDetails: JobDetails = {
       'Develop meaningful and lasting relationships with partners for optimized systems integration, and respond to questions and concerns from managers and executives with supporting research and recommendations.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -529,7 +525,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -551,7 +547,7 @@ const jobDetails: JobDetails = {
     ],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -567,7 +563,6 @@ const jobDetails: JobDetails = {
       'Evaluate current content and develop innovative methods for improvement.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -592,7 +587,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -628,7 +623,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -671,7 +666,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -688,7 +683,6 @@ const jobDetails: JobDetails = {
       'Minimum of 2+ years within specific technology domain areas (software development, cloud computing, systems engineering, infrastructure, security, networking, data & analytics).',
       'Minimum of 2+ years of experience in Linux OS, Windows OS, AWS, Azure, SQL Programming, Python.',
       'Communication skills to interact with and understand technical subjects and emerging technologies and their relevance to the marketplace.',
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -723,7 +717,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -755,7 +749,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -793,7 +787,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum commitment of 15+ hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -820,7 +814,6 @@ const jobDetails: JobDetails = {
       'Work collaboratively with development team, UI/UX, and partner companies.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Driver\'s License or Passport).',
@@ -834,7 +827,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'US',
   },
@@ -917,7 +910,6 @@ const jobDetails: JobDetails = {
       'Work collaboratively with development team, UI/UX, and partner companies.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Driver\'s License or Passport).',
@@ -931,7 +923,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -961,7 +953,7 @@ const jobDetails: JobDetails = {
       'Minimum 15-20 hours per week, including stand-up, sprint review, and other meetings',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -976,7 +968,6 @@ const jobDetails: JobDetails = {
       'Perform any other administrative duties as needed for the Machine Learning team.',
     ],
     minQualifications: [
-      'Age 18 or over',
       'Legally authorized to work in the United States (We do not sponsor Visas)',
       'High School Graduate or College Degree',
       'Valid Photo ID (Drivers License or Passport)',
@@ -994,7 +985,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1025,7 +1016,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15-20 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1053,7 +1044,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10-15 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1085,7 +1076,7 @@ const jobDetails: JobDetails = {
       '10-20 hours per week, including stand-up, sprint review, and other meetings.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1117,7 +1108,7 @@ const jobDetails: JobDetails = {
       '5-15 hours per week on a part-time volunteer basis over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1144,7 +1135,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1173,7 +1164,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: ['5-15 hours per week.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1189,7 +1180,6 @@ const jobDetails: JobDetails = {
       'Must be able to risk mitigate issues that stem with projects & come up with efficient solutions to solve problems on the go.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -1206,7 +1196,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1223,7 +1213,6 @@ const jobDetails: JobDetails = {
       'Communicate with marketing team and external stakeholders.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -1239,7 +1228,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15+ hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1274,7 +1263,7 @@ const jobDetails: JobDetails = {
       'Minimum 10 hours per week on a part-time volunteer basis, ideally over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1306,7 +1295,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1334,7 +1323,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1362,7 +1351,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1393,7 +1382,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1409,7 +1398,6 @@ const jobDetails: JobDetails = {
       'Develop meaningful and lasting relationships with partners for optimized systems integration, and respond to questions and concerns from managers and executives with supporting research and recommendations.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -1433,7 +1421,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1455,7 +1443,7 @@ const jobDetails: JobDetails = {
     ],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1471,7 +1459,6 @@ const jobDetails: JobDetails = {
       'Evaluate current content and develop innovative methods for improvement.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -1496,7 +1483,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1532,7 +1519,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1575,7 +1562,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1592,7 +1579,6 @@ const jobDetails: JobDetails = {
       'Minimum of 2+ years within specific technology domain areas (software development, cloud computing, systems engineering, infrastructure, security, networking, data & analytics).',
       'Minimum of 2+ years of experience in Linux OS, Windows OS, AWS, Azure, SQL Programming, Python.',
       'Communication skills to interact with and understand technical subjects and emerging technologies and their relevance to the marketplace.',
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -1627,7 +1613,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1659,7 +1645,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1697,7 +1683,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum commitment of 15+ hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'UAE',
   },
@@ -1790,7 +1776,6 @@ const jobDetails: JobDetails = {
       'Work collaboratively with development team, UI/UX, and partner companies.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Driver\'s License or Passport).',
@@ -1804,7 +1789,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1834,7 +1819,7 @@ const jobDetails: JobDetails = {
       'Minimum 15-20 hours per week, including stand-up, sprint review, and other meetings',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1849,7 +1834,6 @@ const jobDetails: JobDetails = {
       'Perform any other administrative duties as needed for the Machine Learning team.',
     ],
     minQualifications: [
-      'Age 18 or over',
       'Legally authorized to work in the United States (We do not sponsor Visas)',
       'High School Graduate or College Degree',
       'Valid Photo ID (Drivers License or Passport)',
@@ -1867,7 +1851,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1898,7 +1882,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15-20 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1926,7 +1910,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10-15 hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1958,7 +1942,7 @@ const jobDetails: JobDetails = {
       '10-20 hours per week, including stand-up, sprint review, and other meetings.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -1990,7 +1974,7 @@ const jobDetails: JobDetails = {
       '5-15 hours per week on a part-time volunteer basis over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2017,7 +2001,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2046,7 +2030,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: ['5-15 hours per week.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2062,7 +2046,6 @@ const jobDetails: JobDetails = {
       'Must be able to risk mitigate issues that stem with projects & come up with efficient solutions to solve problems on the go.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -2079,7 +2062,7 @@ const jobDetails: JobDetails = {
       'The position lasts for 6 months. You are requested to invest between 10-15 hours per week in your development of your role within this organization.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2096,7 +2079,6 @@ const jobDetails: JobDetails = {
       'Communicate with marketing team and external stakeholders.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -2112,7 +2094,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['15+ hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2147,7 +2129,7 @@ const jobDetails: JobDetails = {
       'Minimum 10 hours per week on a part-time volunteer basis, ideally over the next 3 months.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2179,7 +2161,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2207,7 +2189,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10 hours per week on a part-time volunteer basis.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2235,7 +2217,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2266,7 +2248,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum 10+ hours per week while actively localizing policies.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2282,7 +2264,6 @@ const jobDetails: JobDetails = {
       'Develop meaningful and lasting relationships with partners for optimized systems integration, and respond to questions and concerns from managers and executives with supporting research and recommendations.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -2306,7 +2287,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2328,7 +2309,7 @@ const jobDetails: JobDetails = {
     ],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2344,7 +2325,6 @@ const jobDetails: JobDetails = {
       'Evaluate current content and develop innovative methods for improvement.',
     ],
     minQualifications: [
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -2369,7 +2349,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2405,7 +2385,7 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     hours: [],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2448,7 +2428,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2465,7 +2445,6 @@ const jobDetails: JobDetails = {
       'Minimum of 2+ years within specific technology domain areas (software development, cloud computing, systems engineering, infrastructure, security, networking, data & analytics).',
       'Minimum of 2+ years of experience in Linux OS, Windows OS, AWS, Azure, SQL Programming, Python.',
       'Communication skills to interact with and understand technical subjects and emerging technologies and their relevance to the marketplace.',
-      'Age 18 or over.',
       'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
       'High School Graduate or College Degree.',
       'Valid Photo ID (Drivers License or Passport).',
@@ -2500,7 +2479,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2532,7 +2511,7 @@ const jobDetails: JobDetails = {
       'Review and respond to Slack and Email messages daily.',
     ],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },
@@ -2570,7 +2549,7 @@ const jobDetails: JobDetails = {
     ],
     hours: ['Minimum commitment of 15+ hours per week for a 6 month period.'],
     questions: [
-      'Reach out to frederick.cosper@virufy.org and we will get back to you promptly.',
+      'Reach out to hr@virufy.org and we will get back to you promptly.',
     ],
     region: 'JP',
   },

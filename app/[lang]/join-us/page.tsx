@@ -12,7 +12,7 @@ import JobList from './JobList';
 import ActionBanner from '../components/ActionBanner';
 import { ColorProps, TextSizeProps } from '../themes';
 
-const CONTACT_EMAIL = 'frederick.cosper@virufy.org';
+const CONTACT_EMAIL = 'hr@virufy.org';
 
 const JobListingPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {
