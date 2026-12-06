@@ -102,6 +102,18 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Developer',
+          remote: 'リモート勤務',
+          id: 'us-web-developer',
+          region: 'US',
+        },
+        {
+          title: 'UX Designer',
+          remote: 'リモート勤務',
+          id: 'us-ux-designer',
+          region: 'US',
+        },
+        {
           title: 'ソフトウェアエンジニア',
           remote: 'リモートまたはUAE・ドバイ',
           id: 'uae-software-engineer',
@@ -250,15 +262,15 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Team Project Manager',
+          remote: 'リモート勤務',
+          id: 'us-web-team-project-manager',
+          region: 'US',
+        },
+        {
           title: 'プロジェクトマネージャー',
           remote: 'リモートまたはUAE・ドバイ',
           id: 'uae-project-manager',
-          region: 'UAE',
-        },
-        {
-          title: 'プロダクトマネージャー',
-          remote: 'リモートまたはUAE・ドバイ',
-          id: 'uae-product-manager',
           region: 'UAE',
         },
         {
@@ -586,6 +598,17 @@ const jobListing: JobListing = {
           remote: 'リモートまたは日本',
           id: 'jp-grant-writer',
           region: 'JP',
+        },
+      ],
+    },
+    {
+      category: 'Marketing',
+      positions: [
+        {
+          title: 'Marketing Associate',
+          remote: 'リモート勤務',
+          id: 'us-marketing-associate',
+          region: 'US',
         },
       ],
     },

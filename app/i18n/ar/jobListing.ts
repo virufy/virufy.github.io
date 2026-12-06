@@ -102,6 +102,18 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Developer',
+          remote: 'بعيد',
+          id: 'us-web-developer',
+          region: 'US',
+        },
+        {
+          title: 'UX Designer',
+          remote: 'بعيد',
+          id: 'us-ux-designer',
+          region: 'US',
+        },
+        {
           title: 'مهندس برمجيات',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-software-engineer',
@@ -250,15 +262,15 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'Web Team Project Manager',
+          remote: 'بعيد',
+          id: 'us-web-team-project-manager',
+          region: 'US',
+        },
+        {
           title: 'مدير مشروع',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-project-manager',
-          region: 'UAE',
-        },
-        {
-          title: 'مدير منتج',
-          remote: 'عن بُعد أو دبي، الإمارات',
-          id: 'uae-product-manager',
           region: 'UAE',
         },
         {
@@ -586,6 +598,17 @@ const jobListing: JobListing = {
           remote: 'عن بُعد أو اليابان',
           id: 'jp-grant-writer',
           region: 'JP',
+        },
+      ],
+    },
+    {
+      category: 'Marketing',
+      positions: [
+        {
+          title: 'Marketing Associate',
+          remote: 'بعيد',
+          id: 'us-marketing-associate',
+          region: 'US',
         },
       ],
     },
