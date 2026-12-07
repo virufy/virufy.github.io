@@ -767,9 +767,7 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'us-executive-intern': {
     title: 'エグゼクティブ・インターン',
@@ -1660,9 +1658,7 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
   'jp-general-job-application': {
     title: '一般ボランティアの申し込み',
@@ -2443,9 +2439,7 @@ const jobDetails: JobDetails = {
       '経験は不要ですが、意欲と学ぶ姿勢がある方を歓迎します。',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },
 };
 

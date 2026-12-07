@@ -801,9 +801,7 @@ const jobDetails: JobDetails = {
       'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
   'us-executive-intern': {
     title: 'Executive Intern',
@@ -1733,9 +1731,7 @@ const jobDetails: JobDetails = {
       'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
   'jp-general-job-application': {
     title: 'General Volunteer Application',
@@ -2551,9 +2547,7 @@ const jobDetails: JobDetails = {
       'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
 };
 
