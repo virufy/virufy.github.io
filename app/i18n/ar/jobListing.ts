@@ -102,13 +102,13 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Developer',
+          title: 'مطوّر ويب',
           remote: 'بعيد',
           id: 'us-web-developer',
           region: 'US',
         },
         {
-          title: 'UX Designer',
+          title: 'مصمّم تجربة المستخدم',
           remote: 'بعيد',
           id: 'us-ux-designer',
           region: 'US',
@@ -262,7 +262,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Team Project Manager',
+          title: 'مدير مشاريع فريق الويب',
           remote: 'بعيد',
           id: 'us-web-team-project-manager',
           region: 'US',
@@ -602,10 +602,10 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Marketing',
+      category: 'التسويق',
       positions: [
         {
-          title: 'Marketing Associate',
+          title: 'مساعد تسويق',
           remote: 'بعيد',
           id: 'us-marketing-associate',
           region: 'US',

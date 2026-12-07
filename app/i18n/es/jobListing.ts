@@ -103,13 +103,13 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Developer',
+          title: 'Desarrollador web',
           remote: 'Remoto',
           id: 'us-web-developer',
           region: 'US',
         },
         {
-          title: 'UX Designer',
+          title: 'Diseñador de UX',
           remote: 'Remoto',
           id: 'us-ux-designer',
           region: 'US',
@@ -263,7 +263,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Team Project Manager',
+          title: 'Gestor de proyectos del equipo web',
           remote: 'Remoto',
           id: 'us-web-team-project-manager',
           region: 'US',
@@ -606,7 +606,7 @@ const jobListing: JobListing = {
       category: 'Marketing',
       positions: [
         {
-          title: 'Marketing Associate',
+          title: 'Asistente de marketing',
           remote: 'Remoto',
           id: 'us-marketing-associate',
           region: 'US',
