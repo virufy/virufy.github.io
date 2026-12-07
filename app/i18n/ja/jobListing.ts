@@ -102,13 +102,13 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Developer',
+          title: 'ウェブ開発者',
           remote: 'リモート勤務',
           id: 'us-web-developer',
           region: 'US',
         },
         {
-          title: 'UX Designer',
+          title: 'UXデザイナー',
           remote: 'リモート勤務',
           id: 'us-ux-designer',
           region: 'US',
@@ -262,7 +262,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Web Team Project Manager',
+          title: 'ウェブチーム・プロジェクトマネージャー',
           remote: 'リモート勤務',
           id: 'us-web-team-project-manager',
           region: 'US',
@@ -602,10 +602,10 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Marketing',
+      category: 'マーケティング',
       positions: [
         {
-          title: 'Marketing Associate',
+          title: 'マーケティング担当者',
           remote: 'リモート勤務',
           id: 'us-marketing-associate',
           region: 'US',
