@@ -795,9 +795,7 @@ const jobDetails: JobDetails = {
       'لا يشترط وجود خبرة؛ الحماس والرغبة في التعلم مشجعان.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'us-executive-intern': {
     title: 'متدرب تنفيذي',
@@ -1713,9 +1711,7 @@ const jobDetails: JobDetails = {
       'لا يشترط وجود خبرة؛ الحماس والرغبة في التعلم مشجعان.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
   'jp-general-job-application': {
     title: 'طلب التطوع العام',
@@ -2521,9 +2517,7 @@ const jobDetails: JobDetails = {
       'لا يشترط وجود خبرة؛ الحماس والرغبة في التعلم مشجعان.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
 };
 

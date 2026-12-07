@@ -807,9 +807,7 @@ const jobDetails: JobDetails = {
       'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'us-executive-intern': {
     title: 'Pasante de Dirección Ejecutiva',
@@ -1757,9 +1755,7 @@ const jobDetails: JobDetails = {
       'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-general-job-application': {
     title: 'Solicitud general de voluntariado',
@@ -2587,9 +2583,7 @@ const jobDetails: JobDetails = {
       'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
     ],
     desiredSkills: [],
-    questions: [
-      'Please submit your resume to hr@virufy.org. We look forward to hearing from you!',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
 };
 
