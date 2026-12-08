@@ -6,6 +6,7 @@ import { ColorProps } from './[lang]/themes';
 
 export const metadata = {
   title: '404: Page Not Found | Virufy',
+  description: 'This Virufy page could not be found. Return to the home page to explore our respiratory health research.',
 };
 
 export default function NotFound() {

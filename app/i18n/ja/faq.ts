@@ -38,7 +38,7 @@ const faq: FAQ = {
     ],
   },
   topicsSection: {
-    title: 'FAQトピック',
+    title: 'よくある質問のカテゴリー',
     cards: [
       {
         title: 'Virufyアプリ',

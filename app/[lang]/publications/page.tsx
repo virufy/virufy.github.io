@@ -1,4 +1,13 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'publications');
+}
+
 import { type Locale } from '@/i18n-config';
 import SevenPublicationsClient from './SevenPublicationsClient';
 import enPublicationsContent from '@/app/i18n/en/publications';
@@ -13,10 +22,6 @@ const publicationsContentMap: Record<Locale, typeof enPublicationsContent> = {
   ar: arPublicationsContent,
 };
 
-export const metadata: Metadata = {
-  title: 'Virufy Publications | Global Experts Supporting AI in Healthcare',
-  description: '',
-};
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (

@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'fukuoka');
+}
+
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import {
