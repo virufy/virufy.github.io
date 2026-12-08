@@ -937,6 +937,36 @@ const jobDetails: JobDetails = {
     ],
     questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
   },
+  'us-hr-lead': {
+    title: 'HR Lead (Volunteer)',
+    description:
+      'Lead Virufy\'s volunteer HR team across the US, UAE and Japan, and own hiring, onboarding and member care end to end.',
+    region: 'US',
+    hours: [
+      '10-15 hours per week on a part-time volunteer basis, for at least 6 months.',
+    ],
+    responsibilities: [
+      'Run the HR team: set weekly priorities and give each HR volunteer clear tasks.',
+      'Own recruiting: screen applicants, run first-round interviews and hand strong candidates to hiring managers.',
+      'Make sure every new joiner is welcomed, has a lead and gets work in their first two weeks.',
+      'Check in each month with members who have gone quiet and keep the Team List current.',
+      'Keep volunteer agreements, onboarding and offboarding complete and on time.',
+      'Improve HR processes, including the automated tools the team already uses.',
+    ],
+    minQualifications: [
+      '3+ years of HR, recruiting or people-operations experience.',
+      'Experience leading a team, ideally of volunteers or in a remote organization.',
+      'Organized, reliable and quick to follow through.',
+      'Trustworthy with confidential information.',
+      'Comfortable with Google Workspace and Slack.',
+    ],
+    desiredSkills: [
+      'Non-profit or early-stage start-up experience.',
+      'Experience across countries or time zones.',
+      'Interest in health technology or AI.',
+    ],
+    questions: ['يرجى التواصل عبر البريد الإلكتروني hr@virufy.org وسنرد عليك بسرعة.'],
+  },
   'uae-general-job-application': {
     title: 'طلب التطوع العام',
     description:
