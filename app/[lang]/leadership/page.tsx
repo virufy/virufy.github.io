@@ -35,7 +35,7 @@ const leadershipTeam = [
   },
   {
     name: 'Steven Hunt',
-    role: 'IT',
+    role: 'IT Director',
     image: '/images/leadership/Steven Hunt.jpeg',
     position: 'center',
     linkedin: 'https://www.linkedin.com/in/sghuntz/',
