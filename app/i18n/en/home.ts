@@ -2,8 +2,8 @@ import type { homepage } from '../types/home';
 const HomePage: homepage = {
   introSection: {
     title: 'AI-Powered Respiratory Health Screening',
-    subtitle: 'Your Digital Health Companion',
-    text: "With a simple cough into your phone, Virufy's AI screens for sound patterns linked to respiratory illnesses like COVID-19, RSV, Pneumonia, Asthma, and COPD",
+    subtitle: 'Turning the Sound of a Cough into Respiratory Health Insights',
+    text: "Virufy is a nonprofit research organization developing AI acoustic screening: cough and breathing sounds, analyzed on any smartphone, as a scalable, noninvasive complement to standard respiratory diagnostics. Our technology is at the research stage and is not a medical test.",
     missionbutton: 'Our Mission',
     supportbutton: 'Support Us',
   },
