@@ -4,7 +4,7 @@ test('has title', async ({ page }) => {
   await page.goto('http://localhost:3000/en/');
 
   // Expect a title "to contain" a substring.
-  await expect(page).toHaveTitle(/Virufy: Developing Cutting Edge AI Technology in Healthcare/);
+  await expect(page).toHaveTitle(/AI-powered respiratory health screening \| Virufy/);
 });
 
 test('redirect to the Cough Data Coleection form', async ({ page }) => {
