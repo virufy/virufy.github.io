@@ -231,7 +231,7 @@ const people: People = {
       },
       les: {
         img: '/images/advisors/les-atlas.webp',
-        name: 'レス・アトラス博士',
+        name: '故 レス・アトラス博士',
         role: '主任研究者',
         texts: [
           'ワシントン大学 教授（電気・コンピュータ工学）',

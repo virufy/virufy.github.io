@@ -45,7 +45,6 @@ const advisorOrder = [
   'okazaki',
   'junpei',
   'peter',
-  'yasuko',
   'richardMontauk',
 ];
 

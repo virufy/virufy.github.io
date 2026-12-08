@@ -54,8 +54,16 @@ const redirects = [
   { from: 'map-medina', to: 'map-madinah' },
   { from: 'map-jeddah', to: 'map-madinah' },
   { from: 'map-uae', to: 'dubai-map' },
+  // old-site paths, K52 8 Dec 2026
+  { from: 'about', to: 'en/story' },
+  { from: 'about-us', to: 'en/story' },
+  { from: 'press-kit', to: 'en/press' },
   // add more here
 ];
+
+// bare paths (no language) go to the English page, K52 8 Dec 2026
+const barePaths = ['advisors', 'leadership', 'join-us', 'faq', 'blog', 'story', 'news', 'publications', 'privacy-policy', 'cookie-policy', 'covid19', 'copd', 'flu', 'rsv', 'supporters', 'founder', 'bio', 'ai', 'amils-story', 'one-young-world'];
+barePaths.forEach((p) => redirects.push({ from: p, to: `en/${p}` }));
 
 const outDir = path.resolve(process.cwd(), 'out');
 
