@@ -2,7 +2,7 @@ import type { I18nData } from '../types';
 import {
   competitiveMedicalTechnologyBlogPost,
   earlyRespiratoryScreeningForSeniorsBlogPost,
-} from '../en/blogPosts';
+} from '../en/blogPosts.ts';
 
 export const blogPageContent = {
   hero: {
@@ -10,8 +10,8 @@ export const blogPageContent = {
     subtitle:
       'AIを用いた呼吸器の健康向上への挑戦、そのストーリー、研究インサイト、最新情報',
     bgImage: '/images/icons/icon-news-bg.png',
-    tag: 'Insights & Updates',
-    tagIcon: '/images/icons/Blog-icon.png',
+    tag: 'インサイトと最新情報',
+    tagIcon: '/images/icons/Blog-Icon.png',
   },
   pillSelector: {
     options: [

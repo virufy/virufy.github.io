@@ -103,7 +103,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   </Link>
                   <Link
                     href={`/${lang}/donate`}
-                    className="rounded-full border border-blue-500 bg-white px-8 py-4 font-semibold text-blue-500 shadow-sm transition hover:bg-gray-100 md:text-lg"
+                    className="rounded-full border border-blue-500 bg-white px-8 py-4 font-semibold text-blue-700 shadow-sm transition hover:bg-gray-100 md:text-lg"
                   >
                     {introSection.supportbutton}
                   </Link>
@@ -155,7 +155,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             </div>
             <button
               onClick={() => setOpen(!open)}
-              className="rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-500 shadow-sm transition hover:bg-gray-100 md:hidden"
+              className="rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-700 shadow-sm transition hover:bg-gray-100 md:hidden"
             >
               {open ? 'See Less ▲' : 'Read More ▼'}
             </button>

@@ -7,7 +7,7 @@ export const blogPageContent = {
       'Stories, research insights, and updates on advancing AI-powered respiratory health.',
     bgImage: '/images/icons/icon-news-bg.png',
     tag: 'Insights & Updates',
-    tagIcon: '/images/icons/Blog-icon.png',
+    tagIcon: '/images/icons/Blog-Icon.png',
   },
   pillSelector: {
     options: [

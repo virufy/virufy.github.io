@@ -162,7 +162,7 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start list-disc">
                   {responsibilities.map((element, index) => (
                     <li
                       key={index}
@@ -175,7 +175,7 @@ const JobDetailPage = ({
                       {element}
                     </li>
                   ))}
-                </div>
+                </ul>
               </>
             )}
             {minQualifications && minQualifications.length > 0 && (
@@ -189,7 +189,7 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start list-disc">
                   {minQualifications.map((element, index) => (
                     <li
                       key={index}
@@ -202,7 +202,7 @@ const JobDetailPage = ({
                       {element}
                     </li>
                   ))}
-                </div>
+                </ul>
               </>
             )}
             {desiredSkills && desiredSkills.length > 0 && (
@@ -216,7 +216,7 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start list-disc">
                   {desiredSkills.map((element, index) => (
                     <li
                       key={index}
@@ -229,7 +229,7 @@ const JobDetailPage = ({
                       {element}
                     </li>
                   ))}
-                </div>
+                </ul>
               </>
             )}
             {hours && hours.length > 0 && (
@@ -243,7 +243,7 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start list-disc">
                   {hours.map((element, index) => (
                     <li
                       key={index}
@@ -256,7 +256,7 @@ const JobDetailPage = ({
                       {element}
                     </li>
                   ))}
-                </div>
+                </ul>
               </>
             )}
             {questions && questions.length > 0 && (

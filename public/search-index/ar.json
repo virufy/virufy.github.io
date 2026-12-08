@@ -51,72 +51,72 @@
   {
     "id": "ar-publications-1",
     "lang": "ar",
+    "title": "الدعم التنظيمي والقيادي وعلاقته بدافعية المتطوعين في مؤسسة ناشئة غير ربحية تعتمد نهج العمل عن بُعد كأولوية",
+    "content": "سبتمبر 2026",
+    "url": "https://link.springer.com/article/10.1186/s43093-026-00914-6"
+  },
+  {
+    "id": "ar-publications-2",
+    "lang": "ar",
+    "title": "تحويل دروس الشركات الناشئة إلى علم: تجربتنا في برنامج NSF I-Corps أصبحت الآن بحثاً منشوراً ومُحكَّماً. إن عملية \"استكشاف العملاء\" لا تقتصر على مجرد التحقق من الفرضيات، بل يمكنها إحداث تحول جذري في المشروع بأكمله.",
+    "content": "يوليو 2026",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107"
+  },
+  {
+    "id": "ar-publications-3",
+    "lang": "ar",
     "title": "التشخيص الصوتي المدعوم بالذكاء الاصطناعي من أجل صحة الجهاز التنفسي العالمية",
     "content": "يونيو 2026",
     "url": "/en/publications/virufy-white-paper-2026"
   },
   {
-    "id": "ar-publications-2",
+    "id": "ar-publications-4",
     "lang": "ar",
     "title": "تحليل السعال بكفاءة في استخدام البيانات من خلال التعلم النشط والتجزئة",
     "content": "مارس 2026",
     "url": "https://virufy.org/en/publications/data-efficient-cough-ai/"
   },
   {
-    "id": "ar-publications-3",
+    "id": "ar-publications-5",
     "lang": "ar",
     "title": "تحسين التسجيل في التجارب السريرية لجمع البيانات بالذكاء الاصطناعي المعتمد على الهواتف الذكية: تحليل منهجي للتدخلات القائمة على التوجيه السلوكي (Nudge)",
     "content": "ديسمبر 2025",
     "url": "https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
   },
   {
-    "id": "ar-publications-4",
+    "id": "ar-publications-6",
     "lang": "ar",
     "title": "محول متعدد النماذج الهرمي للكشف التلقائي عن COVID-19",
     "content": "أكتوبر 2022",
     "url": "https://dl.acm.org/doi/10.1145/3556384.3556414"
   },
   {
-    "id": "ar-publications-5",
+    "id": "ar-publications-7",
     "lang": "ar",
     "title": "آلة حساب COVID-19 -- التأثير الإيجابي على الاقتصاد والمجتمع في الولايات المتحدة",
     "content": "يناير 2022",
     "url": "https://arxiv.org/abs/2201.11109"
   },
   {
-    "id": "ar-publications-6",
+    "id": "ar-publications-8",
     "lang": "ar",
     "title": "استخدام التعلم العميق مع مجموعات بيانات كبيرة مجمعة لتصنيف COVID-19 من السعال",
     "content": "يناير 2022",
     "url": "https://arxiv.org/abs/2201.01669"
   },
   {
-    "id": "ar-publications-7",
+    "id": "ar-publications-9",
     "lang": "ar",
     "title": "التحديات والفرص في نشر أنظمة الذكاء الاصطناعي للكشف عن COVID-19 من السعال",
     "content": "سبتمبر 2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/"
   },
   {
-    "id": "ar-publications-8",
+    "id": "ar-publications-10",
     "lang": "ar",
     "title": "Virufy: إمكانية التطبيق العالمي لمجموعات البيانات السريرية والجمعية من أجل اكتشاف الذكاء الاصطناعي لكوفيد-19 من خلال السعال",
     "content": "نوفمبر 2020",
     "url": "https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract"
-  },
-  {
-    "id": "ar-publications-9",
-    "lang": "ar",
-    "title": "الدعم التنظيمي والقيادي وعلاقته بدافعية المتطوعين في مؤسسة ناشئة غير ربحية تعتمد نهج العمل عن بُعد كأولوية",
-    "content": "2026 سبتمبر",
-    "url": "https://link.springer.com/article/10.1186/s43093-026-00914-6"
-  },
-  {
-    "id": "ar-publications-10",
-    "lang": "ar",
-    "title": "تحويل دروس الشركات الناشئة إلى علم: تجربتنا في برنامج NSF I-Corps أصبحت الآن بحثاً منشوراً ومُحكَّماً. إن عملية \"استكشاف العملاء\" لا تقتصر على مجرد التحقق من الفرضيات، بل يمكنها إحداث تحول جذري في المشروع بأكمله.",
-    "content": "يوليو 2026",
-    "url": "https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107"
   },
   {
     "id": "ar-faq-1",
@@ -1356,5 +1356,75 @@
     "title": "الشفافية التي يمكنك الوثوق بها.",
     "content": "Virufy هي منظمة غير ربحية بموجب المادة 501(c)(3). تبرعاتك معفاة من الضرائب حيثما ينطبق ذلك. نحن ملتزمون بالشفافية والمساءلة، مما يضمن أن هديتك تدعم بشكل مباشر البحث والابتكار ووصول المرضى.",
     "url": "/ar/donate"
+  },
+  {
+    "id": "ar-blog-hero",
+    "lang": "ar",
+    "title": "مدونتنا",
+    "content": "مدونتنا Blog رؤى ومستجدات قصص ورؤى بحثية وآخر المستجدات حول تطوير صحة الجهاز التنفسي باستخدام الذكاء الاصطناعي.",
+    "url": "/ar/blog"
+  },
+  {
+    "id": "ar-blog-01",
+    "lang": "ar",
+    "title": "Silent Smog: The Hidden Impact on Your Lungs",
+    "content": "مدونتنا Blog April 2026 How everyday air pollution silently damages lung health and why standard AQI apps fall short.",
+    "url": "/ar/blog/silent-smog-hidden-impact"
+  },
+  {
+    "id": "ar-blog-02",
+    "lang": "ar",
+    "title": "Screen Early, Live Better",
+    "content": "مدونتنا Blog April 2026 Why catching respiratory disease early matters, and why making screening more accessible is one of the most important problems in global health right now.",
+    "url": "/ar/blog/screen-early-live-better"
+  },
+  {
+    "id": "ar-blog-03",
+    "lang": "ar",
+    "title": "World No Tobacco Day",
+    "content": "مدونتنا Blog May 2026 A global health awareness initiative highlighting the dangers of tobacco use and the importance of lung health and prevention.",
+    "url": "/ar/blog/world-no-tobacco-day"
+  },
+  {
+    "id": "ar-blog-04",
+    "lang": "ar",
+    "title": "The Next Step in Respiratory Public Health",
+    "content": "مدونتنا Blog June 15th, 2026 How community-centered screening initiatives are expanding what early detection looks like, and where AI fits into that work.",
+    "url": "/ar/blog/the-next-step-in-respiratory-public-health"
+  },
+  {
+    "id": "ar-blog-05",
+    "lang": "ar",
+    "title": "The Future of Digital Solutions",
+    "content": "مدونتنا Blog June 2026 How digital technology is making early health detection accessible to more people, and where AI-powered respiratory screening fits into that shift.",
+    "url": "/ar/blog/the-future-of-digital-solutions"
+  },
+  {
+    "id": "ar-blog-06",
+    "lang": "ar",
+    "title": "Bringing Respiratory Screening to the Communities That Need It Most",
+    "content": "مدونتنا Blog July 2026 How AI-powered cough analysis could change what early detection looks like for low-income communities worldwide.",
+    "url": "/ar/blog/bringing-respiratory-screening-to-the-communities-that-need-it-most"
+  },
+  {
+    "id": "ar-blog-07",
+    "lang": "ar",
+    "title": "The Science of Sound and Health",
+    "content": "مدونتنا Blog July 2026 What cough acoustics reveal about respiratory function, and how AI is learning to read those signals at scale.",
+    "url": "/ar/blog/the-science-of-sound-and-health"
+  },
+  {
+    "id": "ar-blog-08",
+    "lang": "ar",
+    "title": "How to Stay Competitive in the Booming Era of Medical Technology",
+    "content": "مدونتنا Blog October 2026 Why innovation, trust, and patient-centered design will define the next generation of healthcare leaders",
+    "url": "/ar/blog/how-to-stay-competitive-in-the-booming-era-of-medical-technology"
+  },
+  {
+    "id": "ar-blog-09",
+    "lang": "ar",
+    "title": "Why Early Respiratory Screening Is Important for Senior Citizens",
+    "content": "مدونتنا Blog November 2026 How older adults and their care teams can recognize respiratory changes, understand appropriate testing, and act promptly when symptoms arise.",
+    "url": "/ar/blog/early-respiratory-screening-senior-citizens"
   }
 ]

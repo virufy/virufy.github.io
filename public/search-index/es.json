@@ -1356,5 +1356,75 @@
     "title": "Transparencia en la que puedes confiar.",
     "content": "Virufy es una organización sin fines de lucro 501(c)(3). Sus donaciones son deducibles de impuestos cuando corresponda. Estamos comprometidos con la transparencia y la responsabilidad, garantizando que su donación apoye directamente la investigación, la innovación y el acceso de los pacientes.",
     "url": "/es/donate"
+  },
+  {
+    "id": "es-blog-hero",
+    "lang": "es",
+    "title": "Nuestro blog",
+    "content": "Nuestro blog Ideas y novedades Historias, hallazgos de investigación y novedades sobre el avance de la salud respiratoria impulsada por IA.",
+    "url": "/es/blog"
+  },
+  {
+    "id": "es-blog-01",
+    "lang": "es",
+    "title": "Silent Smog: The Hidden Impact on Your Lungs",
+    "content": "Nuestro blog April 2026 How everyday air pollution silently damages lung health and why standard AQI apps fall short.",
+    "url": "/es/blog/silent-smog-hidden-impact"
+  },
+  {
+    "id": "es-blog-02",
+    "lang": "es",
+    "title": "Screen Early, Live Better",
+    "content": "Nuestro blog April 2026 Why catching respiratory disease early matters, and why making screening more accessible is one of the most important problems in global health right now.",
+    "url": "/es/blog/screen-early-live-better"
+  },
+  {
+    "id": "es-blog-03",
+    "lang": "es",
+    "title": "World No Tobacco Day",
+    "content": "Nuestro blog May 2026 A global health awareness initiative highlighting the dangers of tobacco use and the importance of lung health and prevention.",
+    "url": "/es/blog/world-no-tobacco-day"
+  },
+  {
+    "id": "es-blog-04",
+    "lang": "es",
+    "title": "The Next Step in Respiratory Public Health",
+    "content": "Nuestro blog June 15th, 2026 How community-centered screening initiatives are expanding what early detection looks like, and where AI fits into that work.",
+    "url": "/es/blog/the-next-step-in-respiratory-public-health"
+  },
+  {
+    "id": "es-blog-05",
+    "lang": "es",
+    "title": "The Future of Digital Solutions",
+    "content": "Nuestro blog June 2026 How digital technology is making early health detection accessible to more people, and where AI-powered respiratory screening fits into that shift.",
+    "url": "/es/blog/the-future-of-digital-solutions"
+  },
+  {
+    "id": "es-blog-06",
+    "lang": "es",
+    "title": "Bringing Respiratory Screening to the Communities That Need It Most",
+    "content": "Nuestro blog July 2026 How AI-powered cough analysis could change what early detection looks like for low-income communities worldwide.",
+    "url": "/es/blog/bringing-respiratory-screening-to-the-communities-that-need-it-most"
+  },
+  {
+    "id": "es-blog-07",
+    "lang": "es",
+    "title": "The Science of Sound and Health",
+    "content": "Nuestro blog July 2026 What cough acoustics reveal about respiratory function, and how AI is learning to read those signals at scale.",
+    "url": "/es/blog/the-science-of-sound-and-health"
+  },
+  {
+    "id": "es-blog-08",
+    "lang": "es",
+    "title": "How to Stay Competitive in the Booming Era of Medical Technology",
+    "content": "Nuestro blog October 2026 Why innovation, trust, and patient-centered design will define the next generation of healthcare leaders",
+    "url": "/es/blog/how-to-stay-competitive-in-the-booming-era-of-medical-technology"
+  },
+  {
+    "id": "es-blog-09",
+    "lang": "es",
+    "title": "Why Early Respiratory Screening Is Important for Senior Citizens",
+    "content": "Nuestro blog November 2026 How older adults and their care teams can recognize respiratory changes, understand appropriate testing, and act promptly when symptoms arise.",
+    "url": "/es/blog/early-respiratory-screening-senior-citizens"
   }
 ]

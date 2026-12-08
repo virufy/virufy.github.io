@@ -35,9 +35,16 @@ walk(outDir, (filePath) => {
   if (!locale) return;
 
   const html = fs.readFileSync(filePath, 'utf8');
-  const updated = html.replace(
+  const withLang = html.replace(
     /(<html[^>]*\blang=")[^"]*(")/,
     `$1${locale}$2`,
+  );
+
+  const direction = locale === 'ar' ? 'rtl' : 'ltr';
+  const updated = withLang.replace(/<html\b[^>]*>/, (tag) =>
+    /\bdir="[^"]*"/.test(tag)
+      ? tag.replace(/\bdir="[^"]*"/, `dir="${direction}"`)
+      : tag.replace(/>$/, ` dir="${direction}">`)
   );
 
   if (updated !== html) {
@@ -46,4 +53,4 @@ walk(outDir, (filePath) => {
   }
 });
 
-console.log(`Fixed <html lang> on ${fixedCount} exported page(s).`);
+console.log(`Fixed <html lang/dir> on ${fixedCount} exported page(s).`);
