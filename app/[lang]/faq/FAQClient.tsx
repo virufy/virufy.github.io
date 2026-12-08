@@ -227,7 +227,7 @@ const FAQPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             title={banner.title}
             text={banner.text}
             buttonText={banner.buttonText}
-            page="mailto:frederick.cosper@virufy.org"
+            page="mailto:hr@virufy.org"
             onButtonClick={() => setIsContactModalOpen(true)}
           />
           {isContactModalOpen && (
@@ -251,10 +251,10 @@ const FAQPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 <p className={`mb-6 ${TextSizeProps.p} ${ColorProps.textGray}`}>
                   {banner.emailText}{' '}
                   <a
-                    href="mailto:frederick.cosper@virufy.org"
+                    href="mailto:hr@virufy.org"
                     className="text-[#0E72C9] underline"
                   >
-                    frederick.cosper@virufy.org
+                    hr@virufy.org
                   </a>
                 </p>
                 <button
