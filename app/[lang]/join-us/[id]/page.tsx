@@ -5,6 +5,37 @@ import Title from '../../components/Title';
 
 const NUM_JOB_OPENINGS = 27; // Update this when a new job is added
 
+// Regional Join Virufy forms (the button above opens the US and global form)
+const UAE_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSfuKhMOcFKcj0g_x4r3EsPd0d1lKNShRfri_xPbdKGfuieovg/viewform';
+const JAPAN_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSd415hte3wAIjzlHcqZGBGkst5-v3-2CIzUryc7YmjokRg9ow/viewform';
+const REGION_FORM_TEXT: Record<
+  string,
+  { uae: string; japan: string; link: string }
+> = {
+  en: {
+    uae: 'Based in the UAE?',
+    japan: 'Based in Japan?',
+    link: 'Apply here',
+  },
+  ja: {
+    uae: 'UAE在住の方:',
+    japan: '日本在住の方:',
+    link: 'こちらから応募',
+  },
+  es: {
+    uae: '¿Vive en los EAU?',
+    japan: '¿Vive en Japón?',
+    link: 'Postúlese aquí',
+  },
+  ar: {
+    uae: 'هل تقيم في الإمارات؟',
+    japan: 'هل تقيم في اليابان؟',
+    link: 'قدّم هنا',
+  },
+};
+
 export function generateStaticParams() {
   const staticParams: { lang: Locale; id: string }[] = [];
   // loop locales
@@ -238,7 +269,7 @@ const JobDetailPage = ({
                 </ul>
               </>
             )}
-            <div className="mb-16 flex w-full px-12">
+            <div className="mb-4 flex w-full px-12">
               <Link
                 className="rounded-full px-10 py-4 text-white transition hover:bg-[#0f1b2e] sm:px-14"
                 style={{
@@ -251,6 +282,17 @@ const JobDetailPage = ({
                 {jobDetailSectionTitles.applyButtonText}
               </Link>
             </div>
+            <p className="mb-16 w-full px-12 text-start text-sm text-[#16223A]">
+              {REGION_FORM_TEXT[lang]?.uae ?? REGION_FORM_TEXT.en.uae}{' '}
+              <Link className="underline" target="_blank" href={UAE_FORM_URL}>
+                {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+              </Link>
+              {' · '}
+              {REGION_FORM_TEXT[lang]?.japan ?? REGION_FORM_TEXT.en.japan}{' '}
+              <Link className="underline" target="_blank" href={JAPAN_FORM_URL}>
+                {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+              </Link>
+            </p>
           </div>
         </div>
       )}
