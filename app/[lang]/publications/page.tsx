@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { type Locale } from '@/i18n-config';
-import SevenPublicationsClient from './SevenPublicationsClient';
+import ArticlesClient from '../components/articles/ArticlesClient';
 import enPublicationsContent from '@/app/i18n/en/publications';
 import esPublicationsContent from '@/app/i18n/es/publications';
 import jaPublicationsContent from '@/app/i18n/ja/publications';
@@ -20,7 +20,8 @@ export const metadata: Metadata = {
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (
-    <SevenPublicationsClient
+    <ArticlesClient
+      section="publications"
       params={params}
       content={publicationsContentMap[params.lang]}
     />

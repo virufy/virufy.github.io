@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import SevenNewsClient from './SevenNewsClient';
+import ArticlesClient from '../components/articles/ArticlesClient';
 import { type Locale } from '@/i18n-config';
 import enNewsContent from '@/app/i18n/en/news';
 import esNewsContent from '@/app/i18n/es/news';
@@ -21,6 +21,10 @@ export const metadata: Metadata = {
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (
-    <SevenNewsClient params={params} content={newsContentMap[params.lang]} />
+    <ArticlesClient
+      section="news"
+      params={params}
+      content={newsContentMap[params.lang]}
+    />
   );
 }
