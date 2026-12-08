@@ -233,7 +233,7 @@ const people: People = {
       les: {
         img: '/images/advisors/les-atlas.webp',
         name: 'Dr. Les Atlas',
-        role: 'Chief Scientist',
+        role: 'Chief Scientist (In Memoriam)',
         texts: [
           'Professor of Electrical and Computer Engineering - University of Washington',
           'Ph.D. Electrical Engineering, Stanford',

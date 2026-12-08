@@ -242,7 +242,7 @@ const people: People = {
       les: {
         img: '/images/advisors/les-atlas.webp',
         name: 'Dr. Les Atlas',
-        role: 'Asesor de Audio e Inteligencia Artificial',
+        role: 'Científico Jefe (In Memoriam)',
         texts: [
           'Profesor de Ingeniería Eléctrica y de Computación - Universidad de Washington',
           'Ph.D. en Ingeniería Eléctrica, Stanford',
@@ -315,7 +315,7 @@ const people: People = {
       },
       maurino: {
         img: '/images/advisors/Maurino-Flora.webp',
-        name: 'Flora Maurino',
+        name: 'Maurino Flora',
         role: 'Asesor del Programa de Dispositivos Médicos',
         texts: [
           'Director General, Apomed Consultants',

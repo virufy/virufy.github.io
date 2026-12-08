@@ -62,7 +62,7 @@ const BetaAppRelease2023 = () => {
           <div>
             <h4 className="font-bold">Contact:</h4>
             <div>Gabriela Sonsino</div>
-            <div>Virufy Marketing Director</div>
+            <div>Global Marketing Director</div>
             <a
               className="text-red-500"
               href="mailto:gabriela.sonsino@virufy.org"
