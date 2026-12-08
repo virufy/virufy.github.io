@@ -54,32 +54,16 @@ const redirects = [
   { from: 'map-medina', to: 'map-madinah' },
   { from: 'map-jeddah', to: 'map-madinah' },
   { from: 'map-uae', to: 'dubai-map' },
-  // bare paths (no language) and old-site paths, K52 8 Dec 2026
+  // old-site paths, K52 8 Dec 2026
   { from: 'about', to: 'en/story' },
   { from: 'about-us', to: 'en/story' },
-  { from: 'advisors', to: 'en/advisors' },
-  { from: 'leadership', to: 'en/leadership' },
-  { from: 'join-us', to: 'en/join-us' },
-  { from: 'faq', to: 'en/faq' },
-  { from: 'blog', to: 'en/blog' },
-  { from: 'story', to: 'en/story' },
-  { from: 'news', to: 'en/news' },
-  { from: 'publications', to: 'en/publications' },
-  { from: 'privacy-policy', to: 'en/privacy-policy' },
-  { from: 'cookie-policy', to: 'en/cookie-policy' },
-  { from: 'covid19', to: 'en/covid19' },
-  { from: 'copd', to: 'en/copd' },
-  { from: 'flu', to: 'en/flu' },
-  { from: 'rsv', to: 'en/rsv' },
-  { from: 'supporters', to: 'en/supporters' },
-  { from: 'founder', to: 'en/founder' },
-  { from: 'bio', to: 'en/bio' },
-  { from: 'ai', to: 'en/ai' },
-  { from: 'amils-story', to: 'en/amils-story' },
-  { from: 'one-young-world', to: 'en/one-young-world' },
   { from: 'press-kit', to: 'en/press' },
   // add more here
 ];
+
+// bare paths (no language) go to the English page, K52 8 Dec 2026
+const barePaths = ['advisors', 'leadership', 'join-us', 'faq', 'blog', 'story', 'news', 'publications', 'privacy-policy', 'cookie-policy', 'covid19', 'copd', 'flu', 'rsv', 'supporters', 'founder', 'bio', 'ai', 'amils-story', 'one-young-world'];
+barePaths.forEach((p) => redirects.push({ from: p, to: `en/${p}` }));
 
 const outDir = path.resolve(process.cwd(), 'out');
 

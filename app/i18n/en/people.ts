@@ -138,7 +138,7 @@ const people: People = {
       },
       faisal: {
         img: '/images/advisors/faisal-cheema.webp',
-        name: 'Faisal Cheema',
+        name: 'Faisal H. Cheema',
         role: 'Executive Clinical Advisor',
         texts: [
           'Associate Professor of Biomedical & Clinical Sciences, Tilman J. Fertitta College of Medicine, University of Houston',
