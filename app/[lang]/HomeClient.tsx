@@ -34,9 +34,9 @@ interface CardProps {
   last?: boolean;
 }
 
-const Card: React.FC<CardProps> = ({ title, text, icon, first, last }) => (
+const Card: React.FC<CardProps> = ({ title, text, icon, first }) => (
   <div
-    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} ${last ? 'md:border-b-4 md:border-blue-300' : 'md:border-b-4 md:border-blue-300'} md:gap-6 md:px-6 md:py-4`}
+    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} md:border-b-4 md:border-blue-300 md:gap-6 md:px-6 md:py-4`}
   >
     {/* Icon */}
     {icon && (
