@@ -1,6 +1,9 @@
 import type { Story } from '../types/story';
 
 const sevenwhoweare: Story = {
+  awardAlt: 'Amil Khanzada estrecha la mano de un hombre al recibir una medalla',
+  labAlt: 'Amil Khanzada en un laboratorio',
+
   introSection: {
     title: [
       'Redefiniendo',

@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'halfmydaf');
+}
+
 const HalfmyDAF2025Letter = () => {
   return (
     <div className="relative space-y-6 bg-[#3468b2] py-[20px] text-white lg:py-[200px]">

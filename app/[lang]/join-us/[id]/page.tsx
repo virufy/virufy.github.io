@@ -1,3 +1,13 @@
+import { roleMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale; id: string };
+}) {
+  return roleMetadata(params.lang, params.id);
+}
+
 import { i18n, type Locale } from '@/i18n-config';
 import Link from 'next/link';
 import { usei18n } from '../../../i18n';
