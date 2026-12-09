@@ -25,7 +25,8 @@ function checkGoogleRules(posting, label) {
   // A remote job needs a country: applicantLocationRequirements, or a jobLocation country.
   if (posting.jobLocationType) {
     assert.equal(posting.jobLocationType, 'TELECOMMUTE');
-    assert.ok(posting.applicantLocationRequirements?.name, `${label}: remote job without a country`);
+    const countries = [posting.applicantLocationRequirements].flat();
+    assert.ok(countries.length && countries.every((c) => c?.['@type'] === 'Country' && c.name), `${label}: remote job without a country`);
   } else {
     assert.match(posting.jobLocation.address.addressCountry, /^[A-Z]{2}$/, `${label}: jobLocation country`);
   }
@@ -36,7 +37,9 @@ function checkGoogleRules(posting, label) {
 test('location parsing follows the Sheet text and region', () => {
   assert.deepEqual(locationFields('Remote', 'US'), {
     jobLocationType: 'TELECOMMUTE',
-    applicantLocationRequirements: { '@type': 'Country', name: 'USA' },
+    applicantLocationRequirements: ['United States', 'United Kingdom', 'Canada', 'Singapore', 'Indonesia'].map(
+      (name) => ({ '@type': 'Country', name })
+    ),
   });
   assert.deepEqual(locationFields('Remote or Dubai, UAE', 'UAE').jobLocation.address, {
     '@type': 'PostalAddress',

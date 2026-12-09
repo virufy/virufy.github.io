@@ -12,11 +12,18 @@ export const ORGANIZATION = {
   logo: 'https://virufy.org/icon.png',
 };
 
-// Region tab of the Sheet -> country applicants may work from.
-export const REGION_COUNTRY = {
-  US: { code: 'US', name: 'USA' },
-  UAE: { code: 'AE', name: 'United Arab Emirates' },
-  JP: { code: 'JP', name: 'Japan' },
+// Region tab of the Sheet -> countries applicants may work from. The first is the worksite
+// country. "US and Global" roles follow Virufy's volunteer country list.
+export const REGION_COUNTRIES = {
+  US: [
+    { code: 'US', name: 'United States' },
+    { code: 'GB', name: 'United Kingdom' },
+    { code: 'CA', name: 'Canada' },
+    { code: 'SG', name: 'Singapore' },
+    { code: 'ID', name: 'Indonesia' },
+  ],
+  UAE: [{ code: 'AE', name: 'United Arab Emirates' }],
+  JP: [{ code: 'JP', name: 'Japan' }],
 };
 
 const SECTIONS = [
@@ -35,8 +42,9 @@ const escape = (text) =>
 
 // English location from the Sheet, e.g. 'Remote', 'Remote or Dubai, UAE', 'Remote or Japan'.
 export function locationFields(englishLocation, region) {
-  const country = REGION_COUNTRY[region];
-  if (!country) return null;
+  const countries = REGION_COUNTRIES[region];
+  if (!countries) return null;
+  const country = countries[0];
   const text = String(englishLocation ?? '').trim();
   const remote = /^remote\b/i.test(text);
   const rest = text.replace(/^remote\b(?:\s+or\b)?/i, '').trim();
@@ -45,10 +53,8 @@ export function locationFields(englishLocation, region) {
   const fields = {};
   if (remote) {
     fields.jobLocationType = 'TELECOMMUTE';
-    fields.applicantLocationRequirements = {
-      '@type': 'Country',
-      name: country.name,
-    };
+    const list = countries.map(({ name }) => ({ '@type': 'Country', name }));
+    fields.applicantLocationRequirements = list.length === 1 ? list[0] : list;
   }
   if (locality || !remote) {
     fields.jobLocation = {
