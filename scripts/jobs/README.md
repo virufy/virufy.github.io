@@ -30,6 +30,17 @@ Other fields allow 20,000 characters, list items 4,000. Each CSV allows up to
 1,000 rows and 2 MB. Existing punctuation can use the literal escape `\u2014`.
 The Unix Administrator placeholder is preserved.
 
+## Google for Jobs
+
+Each role page carries schema.org `JobPosting` JSON-LD built by
+`scripts/jobs/job-posting.mjs` from the same synced data the page shows.
+`datePosted` comes from `app/i18n/jobPostingDates.json`, which the sync keeps:
+a role keeps its first-published date while open, a new role gets the sync
+date, and a closed role drops out (its page and markup go with it). There is
+no salary or closing date in the Sheet, so neither is emitted. Placeholder
+("Coming soon") roles, general applications and untranslated English
+fallbacks outside `/en` carry no markup.
+
 ## Repository configuration
 
 Publish a separate CSV feed for each region using Sheets' Publish to web option.

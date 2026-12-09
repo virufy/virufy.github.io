@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { usei18n } from '../../../i18n';
 import Title from '../../components/Title';
 import englishJobDetails from '@/app/i18n/en/jobDetails';
+import englishJobListing from '@/app/i18n/en/jobListing';
+import jobPostingDates from '@/app/i18n/jobPostingDates.json';
+import { jobPosting } from '@/scripts/jobs/job-posting.mjs';
 
 // Regional Join Virufy application forms.
 const UAE_FORM_URL =
@@ -69,6 +72,20 @@ const JobDetailPage = ({
   const position = jobList
     .flatMap((group) => group.positions)
     .find((item) => String(item.id) === id);
+  // Google for Jobs: JobPosting JSON-LD built from the same synced role data the page shows.
+  const postingSchema = jobPosting({
+    id,
+    lang,
+    detail: jobDetails[id],
+    englishDetail: englishJobDetails[id],
+    location: position?.remote,
+    englishLocation: englishJobListing.jobList
+      .flatMap((group) => group.positions)
+      .find((item) => String(item.id) === id)?.remote,
+    regionLabel: region ? regions[region] : '',
+    sectionTitles: jobDetailSectionTitles,
+    datePosted: (jobPostingDates as Record<string, string>)[id],
+  });
 
   const renderQuestions = (questions: string[]) => {
     return questions.map((element, index) => {
@@ -134,6 +151,14 @@ const JobDetailPage = ({
         </div>
       ) : (
         <div className="mx-auto flex max-w-[1440px] justify-center pt-10 md:pt-16">
+          {postingSchema && (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify(postingSchema).replace(/</g, '\\u003c'),
+              }}
+            />
+          )}
           <div className="flex w-full max-w-[1100px] flex-col items-center lg:ml-[10rem]">
             <div className="mt-10 flex w-full flex-1 items-center px-2 lg:mt-20">
               <div className="flex w-full flex-col gap-5 px-10 text-start lg:items-start">

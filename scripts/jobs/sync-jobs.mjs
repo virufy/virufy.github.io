@@ -355,7 +355,27 @@ function render(module, name, data) {
   );
 }
 
-export async function syncJobs(inputs, root = ROOT) {
+// First date each open role was published, for the JobPosting datePosted field. Kept while the
+// role stays open, dropped when it closes, so a reopened role counts as a new posting.
+export const POSTING_DATES = 'app/i18n/jobPostingDates.json';
+
+export function postingDates(rows, previous, today) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error('Invalid sync date');
+  return Object.fromEntries(
+    rows.map((row) => [
+      row.id,
+      /^\d{4}-\d{2}-\d{2}$/.test(previous?.[row.id] ?? '')
+        ? previous[row.id]
+        : today,
+    ])
+  );
+}
+
+export async function syncJobs(
+  inputs,
+  root = ROOT,
+  { today = new Date().toISOString().slice(0, 10) } = {}
+) {
   if (!inputs || REGIONS.some((region) => typeof inputs[region] !== 'string')) {
     throw new Error('All three regional CSVs are required');
   }
@@ -492,6 +512,17 @@ export async function syncJobs(inputs, root = ROOT) {
         '\n'
       : 'No roles need translation.\n');
   changes.push([todoPath, todo]);
+  const datesPath = resolve(root, POSTING_DATES);
+  let previousDates = {};
+  try {
+    previousDates = JSON.parse(await readFile(datesPath, 'utf8'));
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  changes.push([
+    datesPath,
+    JSON.stringify(postingDates(rows, previousDates, today), null, 2) + '\n',
+  ]);
   // All parsing, validation and rendering finish before any file is changed.
   for (const [path, content] of changes) {
     let current;

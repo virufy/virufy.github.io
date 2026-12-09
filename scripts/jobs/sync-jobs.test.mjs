@@ -12,6 +12,7 @@ import {
   syncJobs,
   readData,
   parseLiteral,
+  POSTING_DATES,
 } from './sync-jobs.mjs';
 
 const csv = (rows) =>
@@ -210,6 +211,42 @@ test('closed roles disappear; changed/new roles fall back; sync is deterministic
       (role) => role.region !== 'US'
     )
   );
+});
+
+test('posting dates: kept while open, new roles dated today, closed roles dropped', async (t) => {
+  const root = await fixture(t);
+  const dates = async () =>
+    JSON.parse(await readFile(resolve(root, POSTING_DATES), 'utf8'));
+  await writeFile(
+    resolve(root, POSTING_DATES),
+    JSON.stringify({ 1: '2025-01-13', 2: '2025-06-19', gone: '2024-01-01' })
+  );
+  const rows = validateCSV(seed);
+  rows.find((row) => row.id === '1').status = 'closed';
+  rows.push({ ...rows[0], id: '99', status: 'open', title: 'New role', detail_title: 'New role' });
+  await syncJobs({ ...seeds, US: csv(rows) }, root, { today: '2026-12-09' });
+  const first = await dates();
+  assert.equal(first['1'], undefined);
+  assert.equal(first.gone, undefined);
+  assert.equal(first['2'], '2025-06-19');
+  assert.equal(first['3'], '2026-12-09');
+  assert.equal(first['99'], '2026-12-09');
+  assert.equal(first['uae-role-1'], '2026-12-09');
+  const text = await readFile(resolve(root, POSTING_DATES), 'utf8');
+  await syncJobs({ ...seeds, US: csv(rows) }, root, { today: '2026-12-10' });
+  assert.equal(await readFile(resolve(root, POSTING_DATES), 'utf8'), text);
+  rows.find((row) => row.id === '1').status = 'open';
+  await syncJobs({ ...seeds, US: csv(rows) }, root, { today: '2026-12-11' });
+  assert.equal((await dates())['1'], '2026-12-11');
+  await assert.rejects(syncJobs({ ...seeds, US: csv(rows) }, root, { today: 'Dec 9' }));
+});
+
+test('every published role has a first-posted date', async () => {
+  const english = (await readData(ROOT, 'en', 'jobDetails')).data;
+  const dates = JSON.parse(await readFile(resolve(ROOT, POSTING_DATES), 'utf8'));
+  for (const id of Object.keys(english)) {
+    assert.match(dates[id] ?? '', /^\d{4}-\d{2}-\d{2}$/, `${id}: datePosted`);
+  }
 });
 
 test('static routes use actual IDs, including gaps and no open roles', async () => {
