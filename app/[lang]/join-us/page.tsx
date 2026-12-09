@@ -83,6 +83,7 @@ const JobListingPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         {' '}
         <Title
           H="h4"
+          as="h2"
           Text={positiontitle}
           TitleClassProps="text-[#1B6E64] md:max-w-3xl text-[1.75rem]"
         />

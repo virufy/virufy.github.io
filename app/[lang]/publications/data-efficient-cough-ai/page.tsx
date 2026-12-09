@@ -17,11 +17,11 @@ export default function DataEfficientCoughAI() {
         <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
           {/* Header */}
           <div>
-            <h2 className="uppercase">Whitepaper</h2>
-            <h3>
+            <p className="uppercase">Whitepaper</p>
+            <h1>
               Data-Efficient Cough Analysis Through Active Learning and
               Segmentation
-            </h3>
+            </h1>
             <p className="mt-2 text-sm opacity-80">
               Virufy’s Approach to Robust, Trustworthy, and Actionable Cough
               Analysis
@@ -30,7 +30,7 @@ export default function DataEfficientCoughAI() {
 
           {/* Executive Summary */}
           <div>
-            <h4 className="font-bold">Executive Summary</h4>
+            <h2 className="font-bold">Executive Summary</h2>
 
             <p>
               Virufy’s approach to cough-based disease screening is
@@ -60,9 +60,9 @@ export default function DataEfficientCoughAI() {
 
           {/* Segmentation */}
           <div>
-            <h4 className="font-bold">
+            <h2 className="font-bold">
               Cough Segmentation as a First-Class Problem
-            </h4>
+            </h2>
 
             <p>
               Accurate cough segmentation is a prerequisite for reliable
@@ -95,9 +95,9 @@ export default function DataEfficientCoughAI() {
 
           {/* Active Learning */}
           <div>
-            <h4 className="font-bold">
+            <h2 className="font-bold">
               Active Learning for Clinical Robustness
-            </h4>
+            </h2>
 
             <p>
               Clinical audio datasets exhibit substantial heterogeneity arising
@@ -147,7 +147,7 @@ export default function DataEfficientCoughAI() {
 
           {/* Feature Learning */}
           <div>
-            <h4 className="font-bold">Disease-Relevant Feature Learning</h4>
+            <h2 className="font-bold">Disease-Relevant Feature Learning</h2>
 
             <p>
               Once cough events are reliably segmented, a second sliding
@@ -170,7 +170,7 @@ export default function DataEfficientCoughAI() {
 
           {/* Performance */}
           <div>
-            <h4 className="font-bold">Internal Performance Highlights</h4>
+            <h2 className="font-bold">Internal Performance Highlights</h2>
 
             <p>
               While dataset sizes remain intentionally modest and clinically
@@ -216,7 +216,7 @@ export default function DataEfficientCoughAI() {
 
           {/* Why This Matters */}
           <div>
-            <h4 className="font-bold">Why This Matters</h4>
+            <h2 className="font-bold">Why This Matters</h2>
 
             <p>
               Our development philosophy emphasizes trustworthiness and clinical
@@ -239,7 +239,7 @@ export default function DataEfficientCoughAI() {
 
           {/* References */}
           <div>
-            <h4 className="font-bold">References</h4>
+            <h2 className="font-bold">References</h2>
             <ol className="list-decimal space-y-2 pl-6">
               <li>
                 Q. Zhou, J. Yan, Y. Zhang, and Y. Wang, “Cough recognition based

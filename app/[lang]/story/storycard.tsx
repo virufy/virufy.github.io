@@ -15,7 +15,7 @@ const StoryCard = ({ title, text, icon }: StoryCard) => {
         alt={title + ' icon'}
       />
       <div>
-        <h2 className="mb-2 text-xl font-medium text-black">{title}</h2>
+        <h3 className="mb-2 text-xl font-medium text-black">{title}</h3>
         <p className={`${ColorProps.textGray}`}>{text}</p>
       </div>
     </div>

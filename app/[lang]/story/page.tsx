@@ -45,7 +45,7 @@ const SevenSupporters = ({
               &nbsp;
               {introSection.tag}
             </div>
-            <div className="pb-[100px] text-center text-black md:pb-2 md:text-left">
+            <h1 className="pb-[100px] text-center text-black md:pb-2 md:text-left">
               {introSection.title.map((p, i) => (
                 <span
                   key={i}
@@ -58,7 +58,7 @@ const SevenSupporters = ({
                   {p + ' '}
                 </span>
               ))}
-            </div>
+            </h1>
             <div className="pb-[100px] text-center text-lg text-gray-700 md:pb-2 md:text-left">
               {introSection.text}
             </div>
@@ -89,9 +89,9 @@ const SevenSupporters = ({
             <div className="flex flex-col items-start gap-10 py-2 md:flex-row">
               {/* LEFT: Title + Text */}
               <div className="w-full md:w-1/2">
-                <div className="mb-4 text-center text-3xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
+                <h2 className="mb-4 text-center text-3xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
                   {section2.title}
-                </div>
+                </h2>
 
                 <div className="relative">
                   <div
@@ -138,9 +138,9 @@ const SevenSupporters = ({
       <div className="relative w-full overflow-hidden bg-gradient-to-t from-[#FBFEFF] to-[#EEF8FD]">
         <div className="mx-auto w-full px-5 md:max-w-7xl lg:max-w-[1500px] lg:px-16 xl:px-20">
           <section className="my-10 md:mt-24">
-            <div className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
+            <h2 className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
               {section3.title}
-            </div>
+            </h2>
             <div className="text-left text-center text-lg font-normal text-gray-700 md:py-2 md:text-left md:text-2xl">
               {section3.subtitle}
             </div>
@@ -165,9 +165,9 @@ const SevenSupporters = ({
       <div className="relative w-full overflow-hidden bg-gradient-to-t from-[#FBFEFF] to-[#EEF8FD]">
         <div className="mx-auto w-full max-w-7xl px-5 md:px-10 lg:px-16 xl:px-20">
           <section className="my-10 mt-24">
-            <div className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
+            <h2 className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
               {section4.title}
-            </div>
+            </h2>
             <div className="py-2 text-left text-center text-lg font-normal text-gray-700 md:my-5 md:text-left md:text-2xl">
               {section4.subtitle}
             </div>
@@ -177,9 +177,9 @@ const SevenSupporters = ({
                   key={i}
                   className="flex flex-col rounded-2xl border border-[#bcc7d4] p-2 text-center shadow-sm shadow-xl md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
                 >
-                  <h1 className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
+                  <p className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
                     {title}
-                  </h1>
+                  </p>
                   <p className="text-black">{section4.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
                     {section4.cardsubtext[i]}

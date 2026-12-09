@@ -14,9 +14,9 @@ const GitexGlobal2025Dubai = () => {
       <div className="relative flex justify-center bg-gradient-to-b from-black to-[#4064AD] pt-24 text-white">
         <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
           <div>
-            <h2>
+            <p>
               <strong>Dubai, UAE, October 20th, 2025</strong>
-            </h2>
+            </p>
           </div>
           <div>
             <p>

@@ -74,6 +74,7 @@ const PapersPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
 
                 <Title
                   H="h2"
+                  as="h2"
                   Text={section.title}
                   TitleClassProps="mb-4 text-xl font-bold text-gray-600"
                 />

@@ -18,13 +18,13 @@ const WHXDubai2026 = () => {
       <div className="relative flex justify-center bg-white pt-24 text-[#111827]">
         <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
           <div>
-            <h2>
+            <p>
               <strong>Dubai, United Arab Emirates</strong> 2026
-            </h2>
-            <h3 className="font-bold">
+            </p>
+            <h1 className="font-bold">
               Advancing Pediatric Care with AI: Virufy x Emirates Health
               Services (EHS) at WHX Dubai 2026!
-            </h3>
+            </h1>
             <div>
               <a
                 className="underline"
@@ -55,7 +55,7 @@ const WHXDubai2026 = () => {
           </div>
 
           <div>
-            <h1 className="font-bold">✨ Innovation in Action:</h1>
+            <h2 className="font-bold">✨ Innovation in Action:</h2>
             <p>
               Our dedicated team on the ground, Fuyuto Miyake, MD, Vijay Ullas,
               MD, and Mohammed Sohail Al Mohaideen, led the charge. Over four
@@ -72,7 +72,7 @@ const WHXDubai2026 = () => {
           </div>
 
           <div>
-            <h1 className="font-bold">🌍 A Proud Partnership:</h1>
+            <h2 className="font-bold">🌍 A Proud Partnership:</h2>
 
             <p>
               Special thanks to Emirates Health Services (EHSUAE | مؤسسة
