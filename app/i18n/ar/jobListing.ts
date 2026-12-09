@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: 'استكشف الفرص',
   tag: 'انضم إلى فريقنا',
   modal: {
+    closeLabel: 'إغلاق النافذة',
     text: 'هل تفهم أن هذه كلها وظائف غير مدفوعة، وظائف تطوعية؟',
     yes: 'نعم',
     no: 'لا',

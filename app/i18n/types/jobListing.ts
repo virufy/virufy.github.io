@@ -27,6 +27,7 @@ export interface Job {
 }
 
 export interface JobModal {
+  closeLabel: string;
   text: string;
   yes: string;
   no: string;

@@ -1,6 +1,9 @@
 import { type NavbarType } from '../types/navbar';
 
 export const navbar: NavbarType = {
+  openMenu: 'メニューを開く',
+  closeMenu: 'メニューを閉じる',
+  closeSearch: '検索を閉じる',
   toggleNavigation: 'メニューを開閉',
   search: '検索',
   openSearch: '検索を開く',

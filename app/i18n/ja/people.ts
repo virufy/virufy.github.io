@@ -20,6 +20,7 @@ const people: People = {
     },
   },
   sectionAdvisors: {
+    openProfile: '{name}のプロフィールを開く',
     title: 'アドバイザー',
     advisors: {
       kara: {

@@ -18,6 +18,7 @@ const faq: FAQ = {
       },
     ],
     input: {
+      searchLabel: '検索',
       placeholder: '検索ワードを入力...',
       img: '/images/icons/icon-search.png',
       altText: '検索アイコン',

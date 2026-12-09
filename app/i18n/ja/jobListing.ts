@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: '募集職種を見る',
   tag: 'チームに参加する',
   modal: {
+    closeLabel: 'ダイアログを閉じる',
     text: 'これらがすべて無給のボランティアポジションであることをご理解いただけますか？',
     yes: 'はい',
     no: 'いいえ',

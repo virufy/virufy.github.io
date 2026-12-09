@@ -21,6 +21,7 @@ const people: People = {
     },
   },
   sectionAdvisors: {
+    openProfile: 'فتح الملف الشخصي لـ {name}',
     title: 'المستشارين',
     advisors: {
       kara: {
