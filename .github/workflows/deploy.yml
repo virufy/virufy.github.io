@@ -45,10 +45,11 @@ jobs:
           node-version: '20'
           cache: ${{ steps.detect-package-manager.outputs.manager }}
 
+      # No static_site_generator here: with "next" this action injects
+      # images.unoptimized=true into next.config.js, so the deployed site served the
+      # original PNGs instead of the WebP sizes built by next-image-export-optimizer.
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          static_site_generator: next
 
       - name: Restore cache
         uses: actions/cache@v4
