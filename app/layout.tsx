@@ -15,6 +15,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://virufy.org'),
   title: 'Virufy | Choose your language',
   description:
     'Visit Virufy in English, Japanese, Spanish or Arabic to explore our research into AI-powered respiratory health screening.',
