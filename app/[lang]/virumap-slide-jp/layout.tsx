@@ -5,7 +5,11 @@ export function generateMetadata({
 }: {
   params: { lang: import('@/i18n-config').Locale };
 }) {
-  return pageMetadata(params.lang, 'virumap-slide-jp');
+  // Client-side redirect to an external document: keep it out of search results and the sitemap.
+  return {
+    ...pageMetadata(params.lang, 'virumap-slide-jp'),
+    robots: { index: false, follow: true },
+  };
 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {
