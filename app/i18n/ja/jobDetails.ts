@@ -812,9 +812,7 @@ const jobDetails: JobDetails = {
     description:
       '咳の録音や結果の確認に使うウェブアプリとプログレッシブウェブアプリを開発します。デザイナー、バックエンド開発者、QA担当者と連携し、どのスマートフォンでも使いやすい機能を届けます。',
     region: 'US',
-    hours: [
-      'パートタイムのボランティアとして週5時間以上。今後3か月間活動できる方が望ましいです。',
-    ],
+    hours: ['パートタイムのボランティアとして週5時間以上。今後3か月間活動できる方が望ましいです。'],
     responsibilities: [
       'データ収集と結果表示のためのプログレッシブウェブアプリの機能を開発・修正する',
       'デザインをもとに、一貫性がありアクセシビリティに配慮したユーザーインターフェースを実装する',
@@ -841,9 +839,7 @@ const jobDetails: JobDetails = {
     description:
       '世界中の人々がウェブやモバイルでVirufyを利用する際の体験を設計します。ユーザー調査や操作フローの設計を行い、開発者と密に連携して、デジタル機器の習熟度が大きく異なる人々にも使いやすいツールを実現します。',
     region: 'US',
-    hours: [
-      'パートタイムのボランティアとして、今後3か月間、週15時間以上。',
-    ],
+    hours: ['パートタイムのボランティアとして、今後3か月間、週15時間以上。'],
     responsibilities: [
       '開発者と協力し、ウェブとアプリの各プラットフォームで一貫したモバイルファーストのUIとUXを構築する',
       'ユーザーインタビューとユーザビリティテストを実施する',
@@ -899,13 +895,37 @@ const jobDetails: JobDetails = {
       'シンプルなグラフィックやキャンペーン資料のデザインを支援する。',
       'エンゲージメントを追跡し、効果のあった取り組みを報告する。',
     ],
+    minQualifications: ['文章による優れたコミュニケーション能力。', 'デジタルヘルスまたは非営利活動への関心。'],
+    desiredSkills: ['Canvaなど、ソーシャルメディア向けツールの利用経験。', 'ボランティアとして、または非営利団体でマーケティングに携わった経験。'],
+    questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
+  },
+  'us-hr-lead': {
+    title: 'HR Lead (Volunteer)',
+    description:
+      'Lead Virufy\'s volunteer HR team across the US, UAE and Japan, and own hiring, onboarding and member care end to end.',
+    region: 'US',
+    hours: [
+      '10-15 hours per week on a part-time volunteer basis, for at least 6 months.',
+    ],
+    responsibilities: [
+      'Run the HR team: set weekly priorities and give each HR volunteer clear tasks.',
+      'Own recruiting: screen applicants, run first-round interviews and hand strong candidates to hiring managers.',
+      'Make sure every new joiner is welcomed, has a lead and gets work in their first two weeks.',
+      'Check in each month with members who have gone quiet and keep the Team List current.',
+      'Keep volunteer agreements, onboarding and offboarding complete and on time.',
+      'Improve HR processes, including the automated tools the team already uses.',
+    ],
     minQualifications: [
-      '文章による優れたコミュニケーション能力。',
-      'デジタルヘルスまたは非営利活動への関心。',
+      '3+ years of HR, recruiting or people-operations experience.',
+      'Experience leading a team, ideally of volunteers or in a remote organization.',
+      'Organized, reliable and quick to follow through.',
+      'Trustworthy with confidential information.',
+      'Comfortable with Google Workspace and Slack.',
     ],
     desiredSkills: [
-      'Canvaなど、ソーシャルメディア向けツールの利用経験。',
-      'ボランティアとして、または非営利団体でマーケティングに携わった経験。',
+      'Non-profit or early-stage start-up experience.',
+      'Experience across countries or time zones.',
+      'Interest in health technology or AI.',
     ],
     questions: ['hr@virufy.orgまでご連絡いただければ、迅速に対応いたします。'],
   },

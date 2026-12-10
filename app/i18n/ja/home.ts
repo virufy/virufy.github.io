@@ -1,5 +1,8 @@
 import type { homepage } from '../types/home';
 const HomePage: homepage = {
+  phoneAlt: 'Virufyの呼吸器健康アプリを表示したスマートフォン',
+  heartAlt: 'ハートを包み込む両手',
+
   introSection: {
     title: 'AIを活用した呼吸器ヘルススクリーニング',
     subtitle: '咳の音を、呼吸器の健康に関する手がかりへ',

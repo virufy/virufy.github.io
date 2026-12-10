@@ -15,9 +15,10 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: 'Virufy: Developing Cutting Edge AI Technology in Healthcare',
+  metadataBase: new URL('https://virufy.org'),
+  title: 'Virufy | Choose your language',
   description:
-    'Virufy is building an App for early detection symptoms analyzing vocal patterns in minutes. Our goal is a healthier world at your fingertips.',
+    'Visit Virufy in English, Japanese, Spanish or Arabic to explore our research into AI-powered respiratory health screening.',
 };
 
 export async function generateStaticParams() {

@@ -1,12 +1,16 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'ai');
+}
+
 import AiClient from './AiClient';
 import { type Locale } from '@/i18n-config';
 
-export const metadata: Metadata = {
-  title: 'Virufy | The Science Behind AI Disease Detection',
-  description:
-    'Explore how Virufy’s advanced AI analyzes cough and breathing patterns using deep learning to identify early signs of respiratory diseases.',
-};
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return <AiClient params={params} />;

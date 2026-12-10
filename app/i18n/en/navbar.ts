@@ -1,6 +1,11 @@
 import { type NavbarType } from '../types/navbar';
 
 export const navbar: NavbarType = {
+  toggleNavigation: 'Toggle navigation',
+  search: 'Search',
+  openSearch: 'Open search',
+  clearSearch: 'Clear search',
+
   home: 'Home',
   ourTechnology: {
     section: 'What We Do',
