@@ -12,7 +12,7 @@ import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../i18n';
 import ExportedImage from 'next-image-export-optimizer';
 import { basePath } from '@/next.config.mjs';
-import Link from 'next/link';
+import TrackedLink from '../components/TrackedLink';
 import ActionBanner from '../components/ActionBanner';
 import { ColorProps, TextSizeProps } from '../themes';
 import SevenInfoCard from '../components/SevenInfoCard';
@@ -118,7 +118,9 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
                     text={option.description}
                   >
                     <div className="flex items-center gap-3">
-                      <Link
+                      <TrackedLink
+                        conversion="donate"
+                        conversionParams={{ method: option.name, lang }}
                         href={option.url}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -137,7 +139,7 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
                             unoptimized={unoptimized}
                           />
                         )}
-                      </Link>
+                      </TrackedLink>
                     </div>
                   </SevenInfoCard>
                 ))}
