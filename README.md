@@ -4,6 +4,13 @@
 
 Virufy is a nonprofit research organization developing artificial intelligence (AI) technology to screen for COVID-19 from cough patterns, rapidly and at no cost through use of a smartphone. To learn more or get involved, visit our [website](https://gevuong.github.io/minimal-i18n-with-app-route).
 
+## Quick start (dev container)
+
+1. Open the repo in GitHub Codespaces, or in VS Code with the Dev Containers extension ("Reopen in Container").
+2. Dependencies install automatically (Node 20, as in CI).
+3. No secrets are needed for this step; if you add any, keep them in a local `.env` (never committed).
+4. Run: `npm run dev` (opens on forwarded port 3000)
+
 ## Technologies
 
 - Next.js 14.2.4
