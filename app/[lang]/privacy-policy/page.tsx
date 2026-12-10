@@ -12,7 +12,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <br></br>Privacy Policy
           </h1>
           <p>
-            <i>Last updated: November 12, 2026</i>
+            <i>Last updated: December 10, 2026</i>
           </p>
           <p>
             The Covid Detection Foundation d.b.a. Virufy (“Virufy”, “we”, “us”
@@ -507,6 +507,15 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                     <a href="https://policies.google.com/privacy?hl=en">
                       Google’s Privacy Policy
                     </a>.
+                  </li>
+                  <li className="my-2">
+                    - <strong>Cloudflare Web Analytics.</strong> Our website
+                    host adds a small script that reports page load performance
+                    and visit counts to Cloudflare. It sets no cookies and is
+                    not used for advertising. You can see everything this
+                    website stores in your browser, and change your cookie
+                    choice at any time, on our Cookie Policy page and with the
+                    “Cookie settings” link in the footer.
                   </li>
                 </ul>
 

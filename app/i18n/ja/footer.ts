@@ -3,10 +3,47 @@ import { type Footer } from '../types/footer';
 const footer: Footer = {
   cookiePolicy: {
     title: 'Cookie設定',
-    lastUpdated: '最終更新日：2026年11月12日',
+    lastUpdated: '最終更新日：2026年12月10日',
     analyticsNotice:
-      'Google Analytics 4 は Cookie に同意した場合にのみ使用します。Google Signals と広告のパーソナライズは無効です。Global Privacy Control（GPC）は拒否として扱います。Hotjar、Meta Pixel、X Pixel、Google Ads タグは使用していません。',
+      'Google Analytics 4 は Cookie に同意した場合にのみ使用します。Google Signals と広告のパーソナライズは無効です。Global Privacy Control（GPC）は、お客様が選択するまでは拒否として扱い、選択はページ下部の「Cookie 設定」からいつでも変更できます。Hotjar はデモページでのみ、同意した場合に限り使用します。Meta Pixel、X Pixel、Google Ads タグは使用していません。',
     body: [
+      {
+        question: 'このウェブサイトが使用するもの',
+        answer: [
+          {
+            type: 'paragraph',
+            content: [{ type: 'text', text: '以下の一覧は、何も選択していない状態のブラウザで全ページを読み込んで確認したものです。サイトの変更に合わせて更新します。' }],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: '必須（常に有効）' },
+              { type: 'text', text: '：「CookieConsent」（ブラウザのストレージ、ファーストパーティ、消去するまで保持）は Cookie の選択を記憶します。「lang-redirected」と「lang-redirect-code」（ブラウザのストレージ、ファーストパーティ、消去するまで保持）は言語設定を記憶します。デモページは同じ目的で「i18nextLng」と「predictionDisease」（ブラウザのストレージ、ファーストパーティ）を使用します。お知らせのポップアップを表示した場合は、「world_lung_day_modal_closed」などのファーストパーティ Cookie が、閉じたことを 30 日間記憶します。' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: '分析（同意した場合のみ）' },
+              { type: 'text', text: '：Google Analytics 4（Google LLC）が、ファーストパーティ Cookie「_ga」と「_ga_ZV5G86ZDRG」（いずれも最長 2 年間）を設定し、ページビューを Google に送信します。Google Signals と広告のパーソナライズは無効です。デモページ（/demo）に限り、Hotjar（Hotjar Ltd.）も読み込まれ、ファーストパーティ Cookie「_hjSessionUser_1878866」（1 年）と「_hjSession_1878866」（30 分）を設定します。「拒否する」を選ぶか、後で同意を撤回すると、送信は止まりこれらの Cookie は削除されます。' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'ホスティングの統計（Cookie なし）' },
+              { type: 'text', text: '：ウェブサイトのホスティング事業者である Cloudflare が小さなスクリプト（Cloudflare Web Analytics）を追加し、ページの読み込み性能と訪問数を Cloudflare に報告します。Cookie は設定せず、広告や他サイトでの追跡には使用されません。' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: '使用していないもの' },
+              { type: 'text', text: '：広告・マーケティング用 Cookie、ソーシャルメディアのピクセル、セッション録画ツール、Cookie を設定する埋め込み動画。フォントは本サイトから配信しています（デモページのみ Google から Google Fonts を読み込みます）。' },
+            ],
+          },
+        ],
+      },
       {
         question: '概要',
         answer: [

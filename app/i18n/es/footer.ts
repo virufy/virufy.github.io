@@ -3,10 +3,47 @@ import { type Footer } from '../types/footer';
 const footer: Footer = {
   cookiePolicy: {
     title: 'Política de Cookies',
-    lastUpdated: 'Última actualización: 12 de noviembre de 2026',
+    lastUpdated: 'Última actualización: 10 de diciembre de 2026',
     analyticsNotice:
-      'Usamos Google Analytics 4 solo después de que aceptes las cookies. Google Signals y la personalización de anuncios están desactivados. Respetamos Global Privacy Control (GPC) como una denegación. No usamos Hotjar, Meta Pixel, X Pixel ni etiquetas de Google Ads.',
+      'Usamos Google Analytics 4 solo después de que aceptes las cookies. Google Signals y la personalización de anuncios están desactivados. Respetamos Global Privacy Control (GPC) como una denegación hasta que hagas una elección, y puedes cambiarla en cualquier momento con el enlace «Configuración de cookies» del pie de página. Usamos Hotjar solo en la página de demostración y solo si aceptas. No usamos Meta Pixel, X Pixel ni etiquetas de Google Ads.',
     body: [
+      {
+        question: 'Qué utiliza este sitio web',
+        answer: [
+          {
+            type: 'paragraph',
+            content: [{ type: 'text', text: 'Esta lista se comprobó cargando todas las páginas del sitio en un navegador sin ninguna elección previa. Se actualiza cuando el sitio cambia.' }],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Estrictamente necesarias (siempre activas)' },
+              { type: 'text', text: ': «CookieConsent» (almacenamiento del navegador, propia, se conserva hasta que lo borres) recuerda tu elección sobre cookies. «lang-redirected» y «lang-redirect-code» (almacenamiento del navegador, propias, se conservan hasta que las borres) recuerdan tu idioma. La página de demostración guarda «i18nextLng» y «predictionDisease» (almacenamiento del navegador, propias) con el mismo fin. Cuando se muestra una ventana de anuncio, una cookie propia como «world_lung_day_modal_closed» recuerda durante 30 días que la cerraste.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Analíticas, solo si aceptas' },
+              { type: 'text', text: ': Google Analytics 4 (Google LLC) establece las cookies propias «_ga» y «_ga_ZV5G86ZDRG», cada una durante un máximo de 2 años, y envía las visitas a las páginas a Google. Google Signals y la personalización de anuncios están desactivados. Solo en la página de demostración (/demo) también se carga Hotjar (Hotjar Ltd.), que establece las cookies propias «_hjSessionUser_1878866» (1 año) y «_hjSession_1878866» (30 minutos). Si eliges Rechazar, o retiras el consentimiento más tarde, esto se detiene y se eliminan estas cookies.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Estadísticas del alojamiento, sin cookies' },
+              { type: 'text', text: ': nuestro proveedor de alojamiento, Cloudflare, añade un pequeño script (Cloudflare Web Analytics) que informa a Cloudflare del rendimiento de carga de las páginas y del número de visitas. No establece cookies y no se usa para publicidad ni para seguirte entre sitios web.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Lo que no usamos' },
+              { type: 'text', text: ': cookies de publicidad o marketing, píxeles de redes sociales, herramientas de grabación de sesiones y vídeos incrustados que establezcan cookies. Las fuentes se sirven desde este sitio web, salvo en la página de demostración, que aún carga Google Fonts desde Google.' },
+            ],
+          },
+        ],
+      },
       {
         question: 'Preguntas generales',
         answer: [
