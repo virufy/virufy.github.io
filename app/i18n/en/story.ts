@@ -1,6 +1,9 @@
 import type { Story } from '../types/story';
 
 const story: Story = {
+  awardAlt: 'Amil Khanzada shaking hands while receiving a medal',
+  labAlt: 'Amil Khanzada in a laboratory',
+
   introSection: {
     title: ['Redefining', 'Early Detection', 'Through AI and Sound'],
     text: 'Our AI technology listens for subtle patterns in the sound of your cough — helping screen for potential respiratory illnesses early and non-invasively.',

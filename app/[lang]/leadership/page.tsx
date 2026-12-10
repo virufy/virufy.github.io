@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'leadership');
+}
+
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import ExportedImage from 'next-image-export-optimizer';
@@ -42,11 +52,6 @@ const leadershipTeam = [
   },
 ];
 
-export const metadata = {
-  title: 'Leadership Team | Virufy',
-  description:
-    "Meet Virufy's leadership team and the department heads helping advance our mission.",
-};
 
 const LeadershipPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {

@@ -333,6 +333,12 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'HR Lead',
+          remote: 'بعيد',
+          id: 'us-hr-lead',
+          region: 'US',
+        },
+        {
           title: 'شريك أعمال الموارد البشرية',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-hr-business-partner',

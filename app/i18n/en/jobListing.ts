@@ -333,6 +333,12 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
+          title: 'HR Lead',
+          remote: 'Remote',
+          id: 'us-hr-lead',
+          region: 'US',
+        },
+        {
           title: 'HR Business Partner',
           remote: 'Remote or Dubai, UAE',
           id: 'uae-hr-business-partner',
