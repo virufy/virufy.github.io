@@ -20,6 +20,7 @@ import type { TeamLeadsType } from './teamLeads';
 import type { Donate } from './donate';
 import type { BlogPostsPageContent, Post } from './BlogPosts';
 import type { SevenNewsPage } from './news';
+import type { PressPageContent } from './press';
 
 export interface I18nData {
   ai: Ai;
@@ -47,4 +48,5 @@ export interface I18nData {
     blogPageContent: BlogPostsPageContent;
   };
   sevenNews: SevenNewsPage;
+  press: PressPageContent;
 }
