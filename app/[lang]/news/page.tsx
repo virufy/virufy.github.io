@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/i18n/metadata';
 import ArticlesClient from '../components/articles/ArticlesClient';
 import { type Locale } from '@/i18n-config';
 import enNewsContent from '@/app/i18n/en/news';
@@ -13,11 +13,9 @@ const newsContentMap: Record<Locale, typeof enNewsContent> = {
   ar: arNewsContent,
 };
 
-export const metadata: Metadata = {
-  title: 'Virufy | News and Press Releases',
-  description:
-    'Stay up to date with Virufy’s latest news, press releases, and global achievements in AI-powered respiratory health innovation — from app launches to international recognition.',
-};
+export function generateMetadata({ params }: { params: { lang: Locale } }) {
+  return pageMetadata(params.lang, 'news');
+}
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (

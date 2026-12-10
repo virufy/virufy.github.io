@@ -1,6 +1,9 @@
 import type { Story } from '../types/story';
 
 const sevenwhoweare: Story = {
+  awardAlt: 'メダルを授与され、握手するAmil Khanzada',
+  labAlt: '研究室にいるAmil Khanzada',
+
   introSection: {
     title: ['AIと音で、', '早期発見', 'のあり方を変える '],
     text: '私たちの技術は、AIを用いて咳の音に隠れたパターンを解析し、身体に負担をかけることなく、呼吸器疾患の兆候を早い段階で見つけることを支援します。',

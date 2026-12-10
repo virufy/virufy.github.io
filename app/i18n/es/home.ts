@@ -1,5 +1,8 @@
 import type { homepage } from '../types/home';
 const HomePage: homepage = {
+  phoneAlt: 'Teléfono que muestra la aplicación de salud respiratoria de Virufy',
+  heartAlt: 'Manos sosteniendo un corazón',
+
   introSection: {
     title: 'Detección Respiratoria Impulsada por IA',
     subtitle: 'Convertir el sonido de la tos en información sobre la salud respiratoria',

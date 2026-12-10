@@ -12,7 +12,7 @@ const SevenSupporters = ({
   params: { lang: Locale };
 }) => {
   const {
-    story: { introSection, banner, section2, section3, section4 },
+    story: { awardAlt, labAlt, introSection, banner, section2, section3, section4 },
   } = usei18n(lang);
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -26,7 +26,7 @@ const SevenSupporters = ({
           */}
           <ExportedImage
             src="/images/sevenwho-we-are/HeroBG.png"
-            alt="Who We Are Background"
+            alt=""
             fill
             className=""
           />
@@ -37,7 +37,7 @@ const SevenSupporters = ({
             <div className="mb-10 inline-flex w-[165px] items-center gap-2 rounded-full border border-[#bcc7d4] bg-[#d9eaf8] py-1 pl-4 pr-5 text-[#084b8a]">
               <ExportedImage
                 src="/images/icons/InfoVector.png"
-                alt="globe icon"
+                alt=""
                 height={17}
                 width={17}
                 className=""
@@ -66,7 +66,7 @@ const SevenSupporters = ({
           <div className="hidden w-full items-center justify-center py-4 md:flex">
             <ExportedImage
               src="/images/sevenwho-we-are/amil-in-lab.png"
-              alt="Amil in lab"
+              alt={labAlt}
               width={1221}
               height={412}
               className=""
@@ -75,7 +75,7 @@ const SevenSupporters = ({
           <div className="w-full items-center justify-center rounded-lg px-5 md:flex md:hidden">
             <ExportedImage
               src="/images/sevenwho-we-are/Mobile-Amil-In-Lab.png"
-              alt="Amil in lab"
+              alt={labAlt}
               width={1221}
               height={412}
               className="rounded-xl object-cover"
@@ -123,7 +123,7 @@ const SevenSupporters = ({
               <div className="flex w-full justify-center md:w-1/2">
                 <ExportedImage
                   src="/images/sevenwho-we-are/Amil-Award.png"
-                  alt="Descriptive alt"
+                  alt={awardAlt}
                   width={500}
                   height={400}
                   className="object-contain"

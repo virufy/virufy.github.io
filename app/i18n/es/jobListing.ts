@@ -73,13 +73,13 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'Ingeniero de Machine Learning',
+          title: 'Ingeniero de aprendizaje automático',
           remote: 'Remoto',
           id: 2,
           region: 'US',
         },
         {
-          title: 'Ingeniero de Machine Learning (Modelado)',
+          title: 'Ingeniero de aprendizaje automático (Modelado)',
           remote: 'Remoto',
           id: 3,
           region: 'US',
@@ -121,13 +121,13 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'Ingeniero de Machine Learning',
+          title: 'Ingeniero de aprendizaje automático',
           remote: 'Remoto o Dubái, EAU',
           id: 'uae-machine-learning-engineer',
           region: 'UAE',
         },
         {
-          title: 'Ingeniero de Machine Learning (Modelado)',
+          title: 'Ingeniero de aprendizaje automático (Modelado)',
           remote: 'Remoto o Dubái, EAU',
           id: 'uae-machine-learning-engineer-modeling',
           region: 'UAE',
@@ -157,13 +157,13 @@ const jobListing: JobListing = {
           region: 'JP',
         },
         {
-          title: 'Ingeniero de Machine Learning',
+          title: 'Ingeniero de aprendizaje automático',
           remote: 'Remoto o Japón',
           id: 'jp-machine-learning-engineer',
           region: 'JP',
         },
         {
-          title: 'Ingeniero de Machine Learning (Modelado)',
+          title: 'Ingeniero de aprendizaje automático (Modelado)',
           remote: 'Remoto o Japón',
           id: 'jp-machine-learning-engineer-modeling',
           region: 'JP',
@@ -331,6 +331,12 @@ const jobListing: JobListing = {
           title: 'Reclutador Técnico',
           remote: 'Remoto',
           id: 14,
+          region: 'US',
+        },
+        {
+          title: 'HR Lead',
+          remote: 'Remoto',
+          id: 'us-hr-lead',
           region: 'US',
         },
         {

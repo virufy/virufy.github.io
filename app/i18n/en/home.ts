@@ -1,5 +1,8 @@
 import type { homepage } from '../types/home';
 const HomePage: homepage = {
+  phoneAlt: 'Phone displaying the Virufy respiratory health app',
+  heartAlt: 'Hands holding a heart',
+
   introSection: {
     title: 'AI-Powered Respiratory Health Screening',
     subtitle: 'Turning the Sound of a Cough into Respiratory Health Insights',

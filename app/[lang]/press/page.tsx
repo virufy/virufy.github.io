@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'press');
+}
+
 import { redirect } from 'next/navigation';
 import { type Locale } from '@/i18n-config';
 

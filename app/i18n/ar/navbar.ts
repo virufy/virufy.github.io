@@ -1,6 +1,11 @@
 import { type NavbarType } from '../types/navbar';
 
 export const navbar: NavbarType = {
+  toggleNavigation: 'فتح أو إغلاق القائمة',
+  search: 'بحث',
+  openSearch: 'فتح البحث',
+  clearSearch: 'مسح البحث',
+
   home: 'الصفحة الرئيسية',
   ourTechnology: {
     section: 'ماذا نعمل',

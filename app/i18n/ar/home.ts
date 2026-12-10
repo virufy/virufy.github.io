@@ -1,5 +1,8 @@
 import type { homepage } from '../types/home';
 const HomePage: homepage = {
+  phoneAlt: 'هاتف يعرض تطبيق Virufy لصحة الجهاز التنفسي',
+  heartAlt: 'يدان تحملان قلبًا',
+
   introSection: {
     title: 'فحص صحة الجهاز التنفسي بقوة الذكاء الاصطناعي',
     subtitle: 'تحويل صوت السعال إلى معلومات عن صحة الجهاز التنفسي',
