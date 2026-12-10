@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'fukuoka');
+}
+
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import {
@@ -124,6 +134,7 @@ const FukuokaPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       <div className="mt-10 px-6 text-center lg:px-40">
         <Title
           H="h2"
+          as="h2"
           Text="チーム紹介"
           TitleClassProps="text-2xl font-bold text-gray-900"
         />
@@ -156,6 +167,7 @@ const FukuokaPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       <div className="mb-16 mt-10 px-6 text-center lg:px-40">
         <Title
           H="h2"
+          as="h2"
           Text="お問い合わせ"
           TitleClassProps="text-2xl font-bold text-gray-900"
         />

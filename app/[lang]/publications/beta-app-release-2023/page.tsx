@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'publications/beta-app-release-2023');
+}
+
 const BetaAppRelease2023 = () => {
   return (
     <>
@@ -21,13 +31,6 @@ const BetaAppRelease2023 = () => {
               healthcare, allowing individuals to conveniently and safely
               monitor their COVID-19 status.
             </p>
-          </div>
-          <div>
-            <p className="inline italic">
-              “Virufy is an incredible tool to help protect the health of our
-              patients”
-            </p>
-            , says Dr. James, Chief Legal Officer at the company.
           </div>
           <div>
             <p>
@@ -62,7 +65,7 @@ const BetaAppRelease2023 = () => {
           <div>
             <h4 className="font-bold">Contact:</h4>
             <div>Gabriela Sonsino</div>
-            <div>Virufy Marketing Director</div>
+            <div>Global Marketing Director</div>
             <a
               className="text-red-500"
               href="mailto:gabriela.sonsino@virufy.org"

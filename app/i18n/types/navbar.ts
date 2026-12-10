@@ -1,6 +1,11 @@
 // app/i18n/types/navbar.ts
 
 export interface NavbarType {
+  toggleNavigation: string;
+  search: string;
+  openSearch: string;
+  clearSearch: string;
+
   home: string;
   ourTechnology: OurTechnology;
   coughCheckApp: CoughCheckApp;

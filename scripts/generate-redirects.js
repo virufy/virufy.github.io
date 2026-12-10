@@ -38,6 +38,10 @@ const redirects = [
   },
   { from: 'join-jp', to: 'https://forms.gle/nxGbL1pd1R8Q27qe7' },
   {
+    from: 'join-uae',
+    to: 'https://docs.google.com/forms/d/e/1FAIpQLSfuKhMOcFKcj0g_x4r3EsPd0d1lKNShRfri_xPbdKGfuieovg/viewform',
+  },
+  {
     from: 'apply',
     to: 'https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform',
   },
@@ -49,8 +53,17 @@ const redirects = [
   },
   { from: 'map-medina', to: 'map-madinah' },
   { from: 'map-jeddah', to: 'map-madinah' },
+  { from: 'map-uae', to: 'dubai-map' },
+  // old-site paths, K52 8 Dec 2026
+  { from: 'about', to: 'en/story' },
+  { from: 'about-us', to: 'en/story' },
+  { from: 'press-kit', to: 'en/press' },
   // add more here
 ];
+
+// bare paths (no language) go to the English page, K52 8 Dec 2026
+const barePaths = ['advisors', 'leadership', 'join-us', 'faq', 'blog', 'story', 'news', 'publications', 'privacy-policy', 'cookie-policy', 'covid19', 'copd', 'flu', 'rsv', 'supporters', 'founder', 'bio', 'ai', 'amils-story', 'one-young-world'];
+barePaths.forEach((p) => redirects.push({ from: p, to: `en/${p}` }));
 
 const outDir = path.resolve(process.cwd(), 'out');
 
@@ -86,7 +99,10 @@ fs.writeFileSync(jsonPath, JSON.stringify(redirects, null, 2), 'utf8');
 console.log(`Generated ${jsonPath}`);
 
 // 3. Generate Netlify _redirects file
-const redirectsLines = redirects.map(({ from, to }) => `/${from} /${to} 301!`);
+const redirectsLines = redirects.map(({ from, to }) => {
+  const target = to.startsWith('http') ? to : '/' + to;
+  return `/${from} ${target} 301!`;
+});
 const redirectsFilePath = path.join(outDir, '_redirects');
 fs.writeFileSync(redirectsFilePath, redirectsLines.join('\n'), 'utf8');
 console.log(`Generated ${redirectsFilePath}`);

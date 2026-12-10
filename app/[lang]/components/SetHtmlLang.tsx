@@ -12,6 +12,7 @@ import { type Locale } from '@/i18n-config';
 export default function SetHtmlLang({ lang }: { lang: Locale }) {
   useEffect(() => {
     document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   }, [lang]);
 
   return null;

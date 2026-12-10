@@ -1,23 +1,28 @@
 import { type NavbarType } from '../types/navbar';
 
 export const navbar: NavbarType = {
+  toggleNavigation: 'Abrir o cerrar el menú',
+  search: 'Buscar',
+  openSearch: 'Abrir búsqueda',
+  clearSearch: 'Borrar búsqueda',
+
   home: 'Inicio',
   ourTechnology: {
     section: 'Qué hacemos',
   },
   coughCheckApp: {
-    section: 'CoughCheck App',
+    section: 'Aplicación CoughCheck',
     covid19: 'Covid-19',
     flu: 'Gripe',
-    copd: 'COPD',
-    rsv: 'RSV',
+    copd: 'EPOC',
+    rsv: 'VRS',
   },
   aboutUs: {
     section: 'Quiénes somos',
     advisors: 'Asesores',
     leadership: 'Equipo de Liderazgo',
     ourFounder: 'Nuestro Fundador y CEO',
-    ourSupporters: 'Nuestros Apoyantes',
+    ourSupporters: 'Quiénes nos apoyan',
 
     oneYoungWorld: 'One Young World',
   },
@@ -27,10 +32,10 @@ export const navbar: NavbarType = {
     ourResearch: 'Publicaciones',
     blog: 'Blog',
   },
-  faq: 'FAQ',
+  faq: 'Preguntas frecuentes',
   donate: {
     buttonText: 'Donar',
-    optionsTitle: 'Donate Options',
+    optionsTitle: 'Opciones de donación',
   },
   joinUs: {
     buttonText: 'Únete a Nosotros',

@@ -1,3 +1,13 @@
+import { blogContent, blogMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale; slug: string };
+}) {
+  return blogMetadata(params.lang, params.slug);
+}
+
 import { type Locale } from '@/i18n-config';
 import blogPosts from '@/app/i18n/en/blogPosts';
 import { i18n } from '@/i18n-config';
@@ -14,11 +24,12 @@ export function generateStaticParams() {
 }
 
 export default function Page({
-  params: { slug },
+  params: { lang, slug },
 }: {
   params: { lang: Locale; slug: string };
 }) {
   const post = blogPosts[slug];
+  const { title } = blogContent(lang, slug);
 
   if (!post) return <div>NOT FOUND</div>;
 
@@ -37,7 +48,7 @@ export default function Page({
 
         {/* Content */}
         <div className="relative z-10 flex flex-col space-y-6 px-8 py-20 pb-[300px] sm:px-12 lg:px-40">
-          <h1 className="text-3xl font-semibold">{post.title}</h1>
+          <h1 className="text-3xl font-semibold">{title}</h1>
           {post.description && (
             <p className="italic text-black/80">{post.description}</p>
           )}

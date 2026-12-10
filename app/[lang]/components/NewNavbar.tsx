@@ -16,6 +16,10 @@ import NavbarDropdown from './NavbarDropdown';
 export default function Navbar({ lang }: { lang: Locale }) {
   const {
     navbar: {
+      toggleNavigation,
+      search,
+      openSearch,
+      clearSearch,
       home,
       ourTechnology,
       aboutUs,
@@ -235,7 +239,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
             setHasSearched(false);
           }}
           className="absolute right-3 top-1/2 flex -translate-y-1/2 items-center justify-center text-[#64748b] transition-colors hover:text-blue-500"
-          aria-label="Clear search"
+          aria-label={clearSearch}
         >
           <svg
             className="h-4 w-4"
@@ -527,7 +531,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                         }
                       }}
                       className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-white text-[#26364b] transition-colors duration-200 hover:bg-gray-50"
-                      aria-label="Search"
+                      aria-label={search}
                     >
                       <SearchIcon />
                     </button>
@@ -542,7 +546,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                     setShowSearch(true);
                   }}
                   className="flex h-[40px] w-[40px] items-center justify-center rounded-full text-[#26364b] transition-colors duration-200 hover:text-[#0879d1]"
-                  aria-label="Open search"
+                  aria-label={openSearch}
                 >
                   <SearchIcon />
                 </button>
@@ -576,7 +580,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
               type="button"
               onClick={() => setNavbar((previous) => !previous)}
               className="flex h-[42px] w-[42px] items-center justify-center rounded-full text-[#26364b]"
-              aria-label="Toggle navigation"
+              aria-label={toggleNavigation}
               aria-expanded={navbar}
             >
               {navbar ? (
@@ -796,7 +800,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                       }
                     }}
                     className="flex h-[44px] w-[44px] items-center justify-center rounded-full border border-[#0879d1] bg-white text-[#26364b]"
-                    aria-label="Search"
+                    aria-label={search}
                   >
                     <SearchIcon />
                   </button>

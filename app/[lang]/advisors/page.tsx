@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'advisors');
+}
+
 import { type Locale } from '@/i18n-config.ts';
 
 import { usei18n } from '../../i18n';
@@ -45,15 +55,9 @@ const advisorOrder = [
   'okazaki',
   'junpei',
   'peter',
-  'yasuko',
   'richardMontauk',
 ];
 
-export const metadata = {
-  title: 'Virufy Advisors | Global Experts Supporting AI in Healthcare',
-  description:
-    'Meet the Virufy advisors — global leaders and experts guiding our mission to harness AI for healthcare innovation.',
-};
 const AdvisorsPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {
     people: { titleImage, sectionAdvisors },
