@@ -2,7 +2,7 @@ import type { I18nData } from '../types';
 import {
   competitiveMedicalTechnologyBlogPost,
   earlyRespiratoryScreeningForSeniorsBlogPost,
-} from '../en/blogPosts';
+} from '../en/blogPosts.ts';
 
 export const blogPageContent = {
   hero: {
@@ -57,9 +57,8 @@ export const blogPageContent = {
 export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   'silent-smog-hidden-impact': {
     slug: 'silent-smog-hidden-impact',
-    title: 'Silent Smog: The Hidden Impact on Your Lungs',
-    description:
-      'How everyday air pollution silently damages lung health and why standard AQI apps fall short.',
+    title: "الضباب الدخاني الصامت وتأثيره الخفي على رئتيك",
+    description: "اقرأ مقال Virufy «الضباب الدخاني الصامت وتأثيره الخفي على رئتيك» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'April 2026',
     content: `
       <p>
@@ -112,9 +111,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'screen-early-live-better': {
     slug: 'screen-early-live-better',
-    title: 'Screen Early, Live Better',
-    description:
-      'Why catching respiratory disease early matters, and why making screening more accessible is one of the most important problems in global health right now.',
+    title: "الفحص المبكر لحياة أفضل",
+    description: "اقرأ مقال Virufy «الفحص المبكر لحياة أفضل» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'April 2026',
     content: `
     <p>
@@ -218,9 +216,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'world-no-tobacco-day': {
     slug: 'world-no-tobacco-day',
-    title: 'World No Tobacco Day',
-    description:
-      'A global health awareness initiative highlighting the dangers of tobacco use and the importance of lung health and prevention.',
+    title: "اليوم العالمي للامتناع عن التدخين",
+    description: "اقرأ مقال Virufy «اليوم العالمي للامتناع عن التدخين» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'May 2026',
     content: `
       <p>
@@ -297,9 +294,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'the-next-step-in-respiratory-public-health': {
     slug: 'the-next-step-in-respiratory-public-health',
-    title: 'The Next Step in Respiratory Public Health',
-    description:
-      'How community-centered screening initiatives are expanding what early detection looks like, and where AI fits into that work.',
+    title: "الخطوة التالية في الصحة العامة التنفسية",
+    description: "اقرأ مقال Virufy «الخطوة التالية في الصحة العامة التنفسية» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'June 15th, 2026',
     content: `
     <p>
@@ -376,9 +372,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'the-future-of-digital-solutions': {
     slug: 'the-future-of-digital-solutions',
-    title: 'The Future of Digital Solutions',
-    description:
-      'How digital technology is making early health detection accessible to more people, and where AI-powered respiratory screening fits into that shift.',
+    title: "مستقبل الحلول الرقمية",
+    description: "اقرأ مقال Virufy «مستقبل الحلول الرقمية» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'June 2026',
     content: `
     <p>
@@ -468,10 +463,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'bringing-respiratory-screening-to-the-communities-that-need-it-most': {
     slug: 'bringing-respiratory-screening-to-the-communities-that-need-it-most',
-    title:
-      'Bringing Respiratory Screening to the Communities That Need It Most',
-    description:
-      'How AI-powered cough analysis could change what early detection looks like for low-income communities worldwide.',
+    title: "إيصال فحص الجهاز التنفسي إلى المجتمعات الأكثر احتياجًا",
+    description: "اقرأ مقال Virufy «إيصال فحص الجهاز التنفسي إلى المجتمعات الأكثر احتياجًا» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'July 2026',
     content: `
     <p>
@@ -578,9 +571,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
 
   'the-science-of-sound-and-health': {
     slug: 'the-science-of-sound-and-health',
-    title: 'The Science of Sound and Health',
-    description:
-      'What cough acoustics reveal about respiratory function, and how AI is learning to read those signals at scale.',
+    title: "علم الصوت والصحة",
+    description: "اقرأ مقال Virufy «علم الصوت والصحة» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص.",
     date: 'July 2026',
     content: `
     <p>
@@ -666,8 +658,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   `,
   },
   [competitiveMedicalTechnologyBlogPost.slug]:
-    competitiveMedicalTechnologyBlogPost,
+    { ...competitiveMedicalTechnologyBlogPost, title: "كيف تحافظ على قدرتك التنافسية في عصر ازدهار التكنولوجيا الطبية", description: "اقرأ مقال Virufy «كيف تحافظ على قدرتك التنافسية في عصر ازدهار التكنولوجيا الطبية» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص." },
   [earlyRespiratoryScreeningForSeniorsBlogPost.slug]:
-    earlyRespiratoryScreeningForSeniorsBlogPost,
+    { ...earlyRespiratoryScreeningForSeniorsBlogPost, title: "أهمية الفحص التنفسي المبكر لكبار السن", description: "اقرأ مقال Virufy «أهمية الفحص التنفسي المبكر لكبار السن» حول صحة الجهاز التنفسي والتكنولوجيا وإتاحة الفحص." },
 };
 export default blogPosts;

@@ -1,18 +1,57 @@
+import { roleMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale; id: string };
+}) {
+  return roleMetadata(params.lang, params.id);
+}
+
 import { i18n, type Locale } from '@/i18n-config';
 import Link from 'next/link';
 import { usei18n } from '../../../i18n';
 import Title from '../../components/Title';
+import englishJobDetails from '@/app/i18n/en/jobDetails';
 
-const NUM_JOB_OPENINGS = 27; // Update this when a new job is added
+// Regional Join Virufy application forms.
+const UAE_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSfuKhMOcFKcj0g_x4r3EsPd0d1lKNShRfri_xPbdKGfuieovg/viewform';
+const JAPAN_FORM_URL =
+  'https://docs.google.com/forms/d/e/1FAIpQLSd415hte3wAIjzlHcqZGBGkst5-v3-2CIzUryc7YmjokRg9ow/viewform';
+const REGION_FORM_TEXT: Record<
+  string,
+  { uae: string; japan: string; link: string }
+> = {
+  en: {
+    uae: 'Based in the UAE?',
+    japan: 'Based in Japan?',
+    link: 'Apply here',
+  },
+  ja: {
+    uae: 'UAE在住の方:',
+    japan: '日本在住の方:',
+    link: 'こちらから応募',
+  },
+  es: {
+    uae: '¿Vive en los EAU?',
+    japan: '¿Vive en Japón?',
+    link: 'Postúlese aquí',
+  },
+  ar: {
+    uae: 'هل تقيم في الإمارات؟',
+    japan: 'هل تقيم في اليابان؟',
+    link: 'قدّم هنا',
+  },
+};
 
 export function generateStaticParams() {
   const staticParams: { lang: Locale; id: string }[] = [];
   // loop locales
   i18n.locales.forEach((locale) => {
-    // loop number of current job openings
-    for (let i = 1; i <= NUM_JOB_OPENINGS; i++) {
-      staticParams.push({ lang: locale, id: i.toString() });
-    }
+    Object.keys(englishJobDetails).forEach((id) => {
+      staticParams.push({ lang: locale, id });
+    });
   });
 
   return staticParams;
@@ -25,17 +64,21 @@ const JobDetailPage = ({
 }) => {
   const {
     jobDetails,
-    jobListing: { jobDetailSectionTitles },
+    jobListing: { jobDetailSectionTitles, regions, jobList },
   } = usei18n(lang);
   const {
     title,
+    region,
     description,
     responsibilities,
     minQualifications,
     desiredSkills,
     hours,
     questions,
-  } = jobDetails[id];
+  } = jobDetails[id] ?? {};
+  const position = jobList
+    .flatMap((group) => group.positions)
+    .find((item) => String(item.id) === id);
 
   const renderQuestions = (questions: string[]) => {
     return questions.map((element, index) => {
@@ -112,6 +155,10 @@ const JobDetailPage = ({
               </div>
             </div>
             <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+              <p>
+                {position?.remote}
+                {region && ` · ${regions[region]}`}
+              </p>
               <p>{description}</p>
             </div>
             {responsibilities && responsibilities.length > 0 && (
@@ -233,12 +280,12 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start list-disc">
+                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
                   {renderQuestions(questions)}
-                </ul>
+                </div>
               </>
             )}
-            <div className="mb-16 flex w-full px-12">
+            <div className="mb-4 flex w-full px-12">
               <Link
                 className="rounded-full px-10 py-4 text-white transition hover:bg-[#0f1b2e] sm:px-14"
                 style={{
@@ -246,11 +293,35 @@ const JobDetailPage = ({
                   border: '1px solid rgba(22,34,58,0.2)',
                 }}
                 target="_blank"
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform"
+                href={
+                  region === 'UAE'
+                    ? UAE_FORM_URL
+                    : region === 'JP'
+                      ? JAPAN_FORM_URL
+                      : 'https://docs.google.com/forms/d/e/1FAIpQLSdmlecMmXr3FqO1HajJFBmfpji8Blyjfs9U5jK3WT6BrSmDAA/viewform'
+                }
               >
                 {jobDetailSectionTitles.applyButtonText}
               </Link>
             </div>
+            {region === 'US' && (
+              <p className="mb-16 w-full px-12 text-start text-sm text-[#16223A]">
+                {REGION_FORM_TEXT[lang]?.uae ?? REGION_FORM_TEXT.en.uae}{' '}
+                <Link className="underline" target="_blank" href={UAE_FORM_URL}>
+                  {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+                </Link>
+                {' · '}
+                {REGION_FORM_TEXT[lang]?.japan ??
+                  REGION_FORM_TEXT.en.japan}{' '}
+                <Link
+                  className="underline"
+                  target="_blank"
+                  href={JAPAN_FORM_URL}
+                >
+                  {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
+                </Link>
+              </p>
+            )}
           </div>
         </div>
       )}

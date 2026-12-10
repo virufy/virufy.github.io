@@ -1,0 +1,70 @@
+name: Sync volunteer jobs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: jobs-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      JOBS_CSV_URL_US: ${{ vars.JOBS_CSV_URL_US }}
+      JOBS_CSV_URL_UAE: ${{ vars.JOBS_CSV_URL_UAE }}
+      JOBS_CSV_URL_JP: ${{ vars.JOBS_CSV_URL_JP }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check configuration
+        id: config
+        shell: bash
+        run: |
+          if [ -z "$JOBS_CSV_URL_US" ] && [ -z "$JOBS_CSV_URL_UAE" ] && [ -z "$JOBS_CSV_URL_JP" ]; then
+            echo '::notice::All regional CSV URLs are unset. Skipping jobs sync.'
+            echo 'enabled=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'enabled=true' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        if: steps.config.outputs.enabled == 'true'
+        with:
+          ref: Testing
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        if: steps.config.outputs.enabled == 'true'
+        with:
+          node-version: '20'
+      - name: Validate and sync
+        if: steps.config.outputs.enabled == 'true'
+        run: |
+          node --test scripts/jobs/sync-jobs.test.mjs
+          node scripts/jobs/sync-jobs.mjs
+      - name: Open review pull request
+        if: steps.config.outputs.enabled == 'true'
+        shell: bash
+        run: |
+          git add app/i18n/{en,ja,es,ar}/jobListing.ts app/i18n/{en,ja,es,ar}/jobDetails.ts scripts/jobs/TRANSLATION_TODO.md
+          if git diff --cached --quiet; then
+            echo '::notice::No job changes.'
+            exit 0
+          fi
+          branch="jobs-sync/$(date -u +%Y-%m-%d)"
+          # Never overwrite a branch or PR from an earlier run on the same day.
+          if git ls-remote --exit-code --heads origin "$branch" > /dev/null; then
+            branch="$branch-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          fi
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Jobs: sync open roles from the HR sheet'
+          git push origin "$branch"
+          cat > "$RUNNER_TEMP/jobs-pr.md" <<'BODY'
+          Sync open volunteer roles from the HR sheet. Review content and scripts/jobs/TRANSLATION_TODO.md before merging into Testing.
+          BODY
+          gh pr create --base Testing --head "$branch" --title 'Jobs: sync open roles from the HR sheet' --body-file "$RUNNER_TEMP/jobs-pr.md"

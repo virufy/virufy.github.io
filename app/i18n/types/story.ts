@@ -1,4 +1,7 @@
 export interface Story {
+  awardAlt: string;
+  labAlt: string;
+
   introSection: {
     tag: string;
     title: string[];

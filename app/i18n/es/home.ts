@@ -1,9 +1,12 @@
 import type { homepage } from '../types/home';
 const HomePage: homepage = {
+  phoneAlt: 'Teléfono que muestra la aplicación de salud respiratoria de Virufy',
+  heartAlt: 'Manos sosteniendo un corazón',
+
   introSection: {
     title: 'Detección Respiratoria Impulsada por IA',
-    subtitle: 'Tu Compañero Digital de Salud',
-    text: 'Con una simple tos en tu teléfono, la IA de Virufy detecta patrones de sonido asociados con enfermedades respiratorias como COVID-19, VRS, Neumonía, Asma y EPOC',
+    subtitle: 'Convertir el sonido de la tos en información sobre la salud respiratoria',
+    text: "Virufy es una organización de investigación sin fines de lucro que desarrolla cribado acústico con IA: sonidos de tos y respiración, analizados en cualquier teléfono inteligente, como complemento escalable y no invasivo de los diagnósticos respiratorios habituales. Nuestra tecnología está en fase de investigación y no es una prueba médica.",
     missionbutton: 'Nuestra Misión',
     supportbutton: 'Apóyanos',
   },
@@ -12,9 +15,9 @@ const HomePage: homepage = {
     subtitle:
       'Uniendo ciencia, empatía e innovación para avanzar en la detección temprana para todos.',
     text: [
-      'Somos una organización sin fines de lucro dedicada a transformar cómo el mundo detecta y comprende las enfermedades respiratorias, mediante análisis de audio avanzado e IA generativa.',
+      'Somos una organización sin fines de lucro dedicada a transformar cómo el mundo detecta y comprende las enfermedades respiratorias, mediante análisis de audio avanzado y aprendizaje automático.',
       'Nuestra misión es hacer que la detección temprana sea accesible, privada y asequible para todos. Al ofrecer herramientas de detección impulsadas por IA que funcionan en cualquier smartphone o navegador web, empoderamos a pacientes, clínicos y sistemas de salud, especialmente en regiones de bajos ingresos y desatendidas, para actuar más rápido y mejorar los resultados de salud en todo el mundo.',
-      'Virufy cierra la brecha entre la tecnología y la humanidad, convirtiendo momentos cotidianos en oportunidades para obtener información que salva vidas, investigación clínica, asociaciones globales e integridad científica.',
+      'Virufy cierra la brecha entre la tecnología y la humanidad, convirtiendo momentos cotidianos en oportunidades para obtener información sobre la salud, investigación clínica, asociaciones globales e integridad científica.',
     ],
   },
   section3: {
@@ -22,13 +25,13 @@ const HomePage: homepage = {
     subtitle:
       'En Virufy, tu bienestar está en el corazón de todo lo que hacemos. Priorizamos la privacidad, garantizando que tus datos permanezcan seguros y confidenciales.',
     cardtitle: [
-      'Análisis Instantáneo',
+      'Análisis Acústico',
       'Anonimato en el Hogar',
       'Interfaz Fácil de Usar',
     ],
     cardtext: [
-      'Retroalimentación rápida sobre las características de tu tos y el perfil de anormalidad basado en el patrón de sonido de tu tos.',
-      'Siéntete seguro sabiendo que tus resultados son solo para tus ojos.',
+      'De tu grabación de tos se extraen características acústicas que se analizan con fines de investigación. Virufy está en fase de investigación y no ofrece un diagnóstico.',
+      'Tu grabación se trata con privacidad y tus datos permanecen seguros y confidenciales.',
       'Interfaz fácil de usar Diseño intuitivo para una navegación fácil y una experiencia de usuario sin problemas',
     ],
     disclaimer:
@@ -86,7 +89,7 @@ const HomePage: homepage = {
       'Innovación Abierta',
     ],
     cardtext: [
-      'Trabajando junto a universidades, hospitales y organizaciones sin fines de lucro para avanzar en la investigación de código abierto.',
+      'Trabajando junto a universidades, hospitales y organizaciones sin fines de lucro para avanzar en la investigación colaborativa.',
       'Cada muestra de tos ayuda a mejorar la precisión de la IA y apoya resultados de salud equitativos.',
       'Nuestra misión está impulsada por la transparencia y la cooperación global con una mentalidad centrada en las personas.',
     ],

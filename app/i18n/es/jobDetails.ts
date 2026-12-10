@@ -5,6 +5,10 @@ const jobDetails: JobDetails = {
     title: 'Ingeniero de Software',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'US',
+    hours: [
+      'Mínimo de 15-20 horas por semana, incluyendo reuniones de pie, revisión de sprints y otras reuniones.',
+    ],
     responsibilities: [
       'Ayudar a escalar nuestros enfoques de aprendizaje automático de vanguardia para detectar COVID a partir de toses.',
       'Entrenar, construir y desplegar modelos de IA en producción.',
@@ -14,6 +18,7 @@ const jobDetails: JobDetails = {
       'Procesar y extraer características de una amplia variedad de tipos de datos de entrada.',
       'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares para entrenamiento.',
     ],
+    minQualifications: [],
     desiredSkills: [
       '1-2 años de experiencia trabajando con marcos y tecnologías de código abierto en un rol de SDE.',
       'Apasionado y comprometido con la misión de Virufy. Asistir a las reuniones de pie a tiempo, comunicarse eficazmente y compartir aprendizajes con el equipo.',
@@ -22,18 +27,16 @@ const jobDetails: JobDetails = {
       'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
       'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
     ],
-    minQualifications: [],
-    hours: [
-      'Mínimo de 15-20 horas por semana, incluyendo reuniones de pie, revisión de sprints y otras reuniones.',
-    ],
-    questions: [
-      'Comuníquese con frederick.cosper@virufy.org y le responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '2': {
     title: 'Ingeniero de Aprendizaje Automático',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'US',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
     responsibilities: [
       'Mantener la tubería ETL para datos.',
       'Preprocesar datos para modelos de aprendizaje automático.',
@@ -41,7 +44,6 @@ const jobDetails: JobDetails = {
       'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
     ],
     minQualifications: [
-      'Edad de 18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -55,17 +57,14 @@ const jobDetails: JobDetails = {
       'Conocimiento de tuberías ETL eficientes y escalables.',
       'Actitud de liderazgo (autodidacta).',
     ],
-    hours: [
-      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
-    ],
-    questions: [
-      'Comuníquese con frederick.cosper@virufy.org y le responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '3': {
     title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
     description:
-      'Nuestro equipo de voluntarios/as a medio tiempo trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a personas con experiencia profesional en estos campos. El/la candidato/a estará inmerso/a en un entorno colaborativo junto a ingenieros/as de IA y mentores.',
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'US',
+    hours: ['15-20 horas por semana durante un período de 6 meses.'],
     responsibilities: [
       'Investigar a fondo y seleccionar los enfoques más avanzados de aprendizaje automático para detectar COVID a partir de toses.',
       'Entrenar, construir y desplegar modelos de IA en entornos de producción.',
@@ -87,15 +86,14 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
     ],
-    hours: ['15-20 horas por semana durante un período de 6 meses.'],
-    questions: [
-      'Comuníquese con frederick.cosper@virufy.org y le responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '4': {
     title: 'Ingeniero/a de Procesamiento de Señal de Audio',
     description:
-      'Nuestro equipo de voluntarios/as a medio tiempo trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a personas con experiencia profesional en estos campos. El/la candidato/a estará inmerso/a en un entorno colaborativo junto a ingenieros/as de IA y mentores.',
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'US',
+    hours: ['10-15 horas por semana durante un período de 6 meses.'],
     responsibilities: [
       'Contribuir al diseño y optimización del procesamiento de audio de toses.',
       'Restauración de audio de baja calidad.',
@@ -114,15 +112,16 @@ const jobDetails: JobDetails = {
       'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
       'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
     ],
-    hours: ['10-15 horas por semana durante un período de 6 meses.'],
-    questions: [
-      'Comuníquese con frederick.cosper@virufy.org y le responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '5': {
     title: 'Ingeniero/a DevOps',
     description:
       'Buscamos un/a voluntario/a a medio tiempo para trabajar con aprendizaje automático, aprendizaje profundo y procesamiento de señales para análisis de audio en un entorno médico. Damos la bienvenida tanto a estudiantes como a profesionales con experiencia en estos campos. El/la candidato/a estará inmerso/a en un entorno altamente colaborativo junto a ingenieros/as de IA senior y mentores.',
+    region: 'US',
+    hours: [
+      '10-20 horas por semana, incluyendo reuniones diarias, revisiones de sprint y otras sesiones.',
+    ],
     responsibilities: [
       'Construir servicios web escalables en el entorno de AWS.',
       'Identificar, diseñar e implementar mejoras internas en los procesos: automatización de procesos manuales, optimización del flujo de datos, rediseño de la infraestructura para mayor escalabilidad, etc.',
@@ -143,17 +142,16 @@ const jobDetails: JobDetails = {
       '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
       'Experiencia práctica en programación con bases de datos de audio.',
     ],
-    hours: [
-      '10-20 horas por semana, incluyendo reuniones diarias, revisiones de sprint y otras sesiones.',
-    ],
-    questions: [
-      'Comuníquese con frederick.cosper@virufy.org y le responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '6': {
     title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
+    region: 'US',
+    hours: [
+      '5-15 horas por semana en modalidad voluntaria a tiempo parcial durante los próximos 3 meses.',
+    ],
     responsibilities: [
       'Diseñar y estructurar requisitos y tecnologías de seguridad en aplicaciones y plataformas cruzadas.',
       'Brindar orientación sobre cumplimiento, estándares, problemas de seguridad de datos y requisitos.',
@@ -174,17 +172,14 @@ const jobDetails: JobDetails = {
       'Experiencia trabajando con Figma, Trello, Slack.',
       'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
     ],
-    hours: [
-      '5-15 horas por semana en modalidad voluntaria a tiempo parcial durante los próximos 3 meses.',
-    ],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '7': {
     title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'US',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
     responsibilities: [
       'Revisar y adaptar documentos legales redactados por abogados sénior como la Política de Privacidad, Formulario de Consentimiento, Política de Cookies y DPIA.',
       'Asesorar a la dirección y equipos de seguridad informática sobre políticas de protección de datos pertinentes a las regulaciones locales.',
@@ -202,17 +197,14 @@ const jobDetails: JobDetails = {
       'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
       'Fluidez en español y portugués brasileño.',
     ],
-    hours: [
-      '10+ horas por semana mientras se localizan activamente políticas.',
-    ],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '8': {
     title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
     description:
-      'Nuestro equipo de voluntarios/as a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para análisis de audio en entornos médicos. Invitamos a personas con experiencia profesional en estos campos a postularse. El/la candidato/a estará inmerso/a en un entorno colaborativo junto a ingenieros de IA y mentores.',
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'US',
+    hours: ['5-15 horas por semana.'],
     responsibilities: [
       'Investigar a fondo e identificar enfoques de vanguardia en ML para detectar COVID a partir de la tos.',
       'Entrenar, construir y desplegar modelos de IA en producción.',
@@ -232,15 +224,14 @@ const jobDetails: JobDetails = {
       'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
     ],
     desiredSkills: [],
-    hours: ['5-15 horas por semana.'],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '9': {
     title: 'Gerente de Negocios (Business Manager)',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la gestión de Virufy y el equipo de desarrollo para ayudar a gestionar el negocio, producto y finanzas en general.',
+    region: 'US',
+    hours: ['10+ horas por semana en modalidad voluntaria a tiempo parcial.'],
     responsibilities: [
       'Definir las necesidades de financiación y gestionar el proceso de recaudación de fondos.',
       'Llevar el control de cuentas por cobrar y cuentas por pagar.',
@@ -261,15 +252,16 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
       'Experiencia viviendo y trabajando en varios países y continentes.',
     ],
-    hours: ['10+ horas por semana en modalidad voluntaria a tiempo parcial.'],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '10': {
     title: 'Gerente de Proyecto (Project Manager)',
     description:
       'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
+    region: 'US',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
     responsibilities: [
       'Trabajar con el/la Líder de Operaciones en diferentes actividades para establecer la organización adecuadamente.',
       'Coordinar con varios equipos y departamentos en distintos países. Ser el punto de contacto para toda la comunicación, proyectos e iniciativas.',
@@ -278,7 +270,6 @@ const jobDetails: JobDetails = {
       'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -291,17 +282,14 @@ const jobDetails: JobDetails = {
       'Persona organizada y ordenada.',
       'Actitud de liderazgo (proactivo/a).',
     ],
-    hours: [
-      'El puesto tiene una duración de 6 meses. Se solicita una dedicación de entre 10 y 15 horas semanales.',
-    ],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '11': {
     title: 'Gerente de Producto (Product Manager)',
     description:
       'Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.',
+    region: 'US',
+    hours: ['15+ horas por semana en modalidad voluntaria a tiempo parcial.'],
     responsibilities: [
       'Definir el roadmap del producto y gestionar el backlog.',
       'Analizar las necesidades de los usuarios y condiciones del mercado.',
@@ -311,7 +299,6 @@ const jobDetails: JobDetails = {
       'Comunicarse con el equipo de marketing y con partes interesadas externas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
@@ -325,15 +312,16 @@ const jobDetails: JobDetails = {
       'Fluidez en español y/o portugués brasileño (deseable).',
       'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
     ],
-    hours: ['15+ horas por semana en modalidad voluntaria a tiempo parcial.'],
-    questions: [
-      'Escríbenos a frederick.cosper@virufy.org y te responderemos pronto.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '12': {
     title: 'Socio de Recursos Humanos',
     description:
       'Buscamos un Socio de RRHH a tiempo parcial y voluntario para trabajar como parte del equipo de gestión.',
+    region: 'US',
+    hours: [
+      'Mínimo 10 horas por semana como voluntario a tiempo parcial, idealmente durante los próximos 3 meses.',
+    ],
     responsibilities: [
       'Supervisar la creación y mejora de competencias/descripciones de puestos.',
       'Participar en los esfuerzos de adquisición de talento y asesorar en la selección de candidatos.',
@@ -357,17 +345,14 @@ const jobDetails: JobDetails = {
       'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
       'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
     ],
-    hours: [
-      'Mínimo 10 horas por semana como voluntario a tiempo parcial, idealmente durante los próximos 3 meses.',
-    ],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '13': {
     title: 'Asistente Administrativo de Recursos Humanos',
     description:
       'Buscamos una persona para asistir en todas las tareas administrativas relacionadas con RRHH. Esta persona reportará directamente al líder del equipo de Recursos Humanos.',
+    region: 'US',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
     responsibilities: [
       'Investigar y registrar datos de cada voluntario para ayudar a crear un archivo maestro de datos.',
       'Realizar una auditoría de la lista maestra y otros registros mensualmente para mantenerlos actualizados.',
@@ -379,10 +364,10 @@ const jobDetails: JobDetails = {
     ],
     minQualifications: [
       'Disponibilidad flexible para atender tareas puntuales durante la semana.',
-      'Atención al detalle — El puesto requiere ser meticuloso y minucioso en la realización de tareas.',
-      'Cooperación — Ser agradable con los demás y mantener una actitud amable y colaborativa.',
-      'Responsabilidad — Ser confiable, responsable y cumplir con obligaciones.',
-      'Integridad — Manejar información sensible y confidencial con ética.',
+      'Atención al detalle \u2014 El puesto requiere ser meticuloso y minucioso en la realización de tareas.',
+      'Cooperación \u2014 Ser agradable con los demás y mantener una actitud amable y colaborativa.',
+      'Responsabilidad \u2014 Ser confiable, responsable y cumplir con obligaciones.',
+      'Integridad \u2014 Manejar información sensible y confidencial con ética.',
       'Comunicación profesional tanto interna como externa, verbal y escrita.',
       'Experiencia trabajando con herramientas web como GSuite, Slack, etc.',
     ],
@@ -390,15 +375,14 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '14': {
     title: 'Reclutador Técnico',
     description:
       'Comunicación con RRHH y liderazgo de Virufy sobre las vacantes disponibles y sus requisitos.',
+    region: 'US',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
     responsibilities: [
       'Comunicar con RRHH y liderazgo de Virufy sobre las vacantes y requisitos.',
       'Buscar y evaluar candidatos técnicos (ML, Procesamiento de Audio, Procesamiento de Señales, Ciencia de Datos).',
@@ -417,15 +401,16 @@ const jobDetails: JobDetails = {
       'Alta capacidad de respuesta, flexibilidad horaria.',
       'Autonomía y sentido de urgencia.',
     ],
-    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '15': {
     title: 'Abogado Corporativo (Enfocado en TI)',
     description:
-      'Buscamos a una persona que pueda colaborar de forma voluntaria y a tiempo parcial, trabajando en estrecha colaboración con la gestión de Virufy y equipos legales distribuidos globalmente para ayudar a gestionar preocupaciones sobre privacidad de datos en sus jurisdicciones locales.',
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'US',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
     responsibilities: [
       'Revisar y adaptar documentos legales redactados por asesores legales senior, como NDAs, contratos, acuerdos de asociación, etc., conforme a la normativa local.',
       'Asesorar a la dirección y a los equipos de seguridad informática sobre políticas relevantes de seguridad de datos según la normativa local.',
@@ -444,17 +429,16 @@ const jobDetails: JobDetails = {
       'Comprensión profunda de términos legales como "esfuerzos razonables".',
       'Fluidez en español y/o portugués brasileño es una ventaja.',
     ],
-    hours: [
-      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
-    ],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '16': {
     title: 'Asistente Legal (Paralegal)',
     description:
       'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
+    region: 'US',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
     responsibilities: [
       'Resumir documentos y preparar informes para abogados.',
       'Realizar investigaciones, recopilar hechos y desarrollar opiniones legales.',
@@ -476,17 +460,19 @@ const jobDetails: JobDetails = {
       'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
       'Fluidez en español y/o portugués brasileño.',
     ],
-    hours: [
-      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
-    ],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos a la brevedad.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '17': {
     title: 'Analista de Negocios',
     description:
       'Los analistas de negocios son los impulsores de nuestro crecimiento y éxito continuo. Con su compromiso con la innovación, estos analistas buscan, desarrollan e implementan iniciativas estratégicas para mejorar la eficiencia y productividad. Actualmente estamos buscando un analista de negocios con experiencia para guiar a nuestra organización hacia el futuro. Desde investigar soluciones de sistemas progresivos hasta evaluar su impacto, el candidato ideal será un planificador detallado, comunicador experto y analista de primer nivel. Esta persona también debe estar completamente comprometida con el descubrimiento y desarrollo de soluciones innovadoras en un panorama digital en constante cambio.',
+    region: 'US',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
     responsibilities: [
       'Colaborar con partes interesadas de diversas unidades de negocio (ej: ventas, finanzas, seguridad, cumplimiento) para desarrollar análisis y documentación de manera colaborativa, comunicándose de manera eficaz y eficiente con equipos de producción, gerenciales y ejecutivos.',
       'Evaluar, analizar y comunicar los requisitos del sistema de forma continua, y mantener los procesos del sistema, incluida la entrega de informes de estado mensuales a todas las partes apropiadas.',
@@ -495,7 +481,6 @@ const jobDetails: JobDetails = {
       'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -512,19 +497,13 @@ const jobDetails: JobDetails = {
       'Amplia experiencia en visualización de datos.',
       'Alta competencia en redacción técnica.',
     ],
-    hours: [
-      'Compromiso de tiempo de 10+ horas por semana.',
-      'Compromiso de duración de 6+ meses.',
-      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
-      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
-    ],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '18': {
     title: 'Programador Python',
     description: 'Buscamos programadores de Python',
+    region: 'US',
+    hours: [],
     responsibilities: [],
     minQualifications: [
       '3+ años de experiencia con Python.',
@@ -538,15 +517,19 @@ const jobDetails: JobDetails = {
       'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
       'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
     ],
-    hours: [],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '19': {
     title: 'Redactor Técnico',
     description:
       'Gracias a nuestro compromiso con la satisfacción del cliente, Virufy se ha convertido en un líder de la industria. La fuerza impulsora detrás de este compromiso es una creencia firme en la comunicación clara y efectiva. Buscamos un redactor técnico con experiencia para unirse a nuestro equipo y ayudar a llevar nuestros servicios centrados en el cliente a nuevas alturas. El candidato ideal tendrá éxito comprobado en un campo altamente técnico, como desarrollo de software, ciencias de la computación o ingeniería. También son importantes en este rol la capacidad para evaluar y analizar información compleja y un deseo natural de ayudar a otros a comprenderla.',
+    region: 'US',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
     responsibilities: [
       'Desarrollar documentación completa que cumpla con los estándares de la organización.',
       'Adquirir un conocimiento profundo de los productos y servicios, y traducir información compleja en contenido sencillo, pulido y atractivo.',
@@ -555,7 +538,6 @@ const jobDetails: JobDetails = {
       'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
     ],
     minQualifications: [
-      'Mayor de 18 años.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
@@ -573,20 +555,14 @@ const jobDetails: JobDetails = {
       'Certificación profesional (ej: Society for Technical Communication).',
       'Experiencia usando herramientas XML para crear documentación.',
     ],
-    hours: [
-      'Compromiso de tiempo de 10+ horas por semana.',
-      'Compromiso de duración de 6+ meses.',
-      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
-      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
-    ],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '20': {
     title: 'Ingeniero de Aseguramiento de Calidad',
     description:
       'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
+    region: 'US',
+    hours: [],
     responsibilities: [
       'Ayudar a desarrollar e implementar procesos de control de calidad para la aplicación de detección de COVID-19.',
       'Realizar pruebas y análisis del rendimiento de la aplicación para garantizar precisión y fiabilidad.',
@@ -613,15 +589,19 @@ const jobDetails: JobDetails = {
       'Habilidades eficaces de comunicación e interpersonales.',
     ],
     desiredSkills: [],
-    hours: [],
-    questions: [
-      'Contáctanos en frederick.cosper@virufy.org y te responderemos rápidamente.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '21': {
     title: 'Desarrollador/a de AWS',
     description:
       'Estamos buscando un Desarrollador de AWS con experiencia para unirse a nuestro equipo. El candidato ideal tendrá una sólida experiencia en la creación de servicios escalables, confiables y mantenibles en AWS. Colaborarás con equipos multifuncionales para diseñar, desarrollar y desplegar aplicaciones y servicios en la plataforma de AWS.',
+    region: 'US',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
     responsibilities: [
       'Diseñar, desarrollar y desplegar soluciones basadas en la nube utilizando servicios de AWS.',
       'Integrar servicios de AWS en aplicaciones existentes o crear nuevas aplicaciones.',
@@ -650,20 +630,19 @@ const jobDetails: JobDetails = {
       'Habilidades sólidas de comunicación y colaboración.',
       'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
     ],
-    hours: [
-      'Compromiso de tiempo de 10+ horas por semana.',
-      'Compromiso de duración de 6+ meses.',
-      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
-      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
-    ],
-    questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '22': {
     title: 'Arquitecto de AWS',
     description:
       'Este Arquitecto Técnico se unirá a un esfuerzo de modernización de una arquitectura monolítica a sistemas basados en la nube. Este arquitecto proporcionará liderazgo técnico en múltiples equipos dentro de la organización de nuestro cliente para ayudar a establecer estándares, herramientas y ayudar a otros equipos a tener perspectiva. Colaborará con las partes interesadas clave para delinear el diseño, la implementación y la adopción de varias soluciones y tecnologías basadas en la nube. Esta persona debe sentirse cómoda evaluando plataformas API, arquitecturas basadas en eventos, tecnologías sin servidor y plataformas de observabilidad.',
+    region: 'US',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
     responsibilities: [
       'Comprender los requisitos del cliente, sus desafíos comerciales y ayudar a proporcionar retroalimentación a los grupos de productos para influir en la hoja de ruta del producto.',
       'Realizar demostraciones que muestren los servicios de la empresa para soluciones de TI en tecnologías, incluida la integración con software de terceros.',
@@ -673,7 +652,6 @@ const jobDetails: JobDetails = {
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
-      '18 años o más.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
       'Graduado de escuela secundaria o con título universitario.',
       'Identificación con foto válida (Licencia de conducir o pasaporte).',
@@ -701,20 +679,19 @@ const jobDetails: JobDetails = {
       'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
       'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
     ],
-    hours: [
-      'Compromiso de tiempo de 10+ horas por semana.',
-      'Compromiso de duración de 6+ meses.',
-      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
-      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
-    ],
-    questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '23': {
     title: 'Ingeniero de AWS',
     description:
       'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
+    region: 'US',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'Reuniones semanales con partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
+      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
+    ],
     responsibilities: [
       'Ayudar en la gestión y mantenimiento de la infraestructura de AWS de Virufy.',
       'Colaborar con el equipo de desarrollo para asegurar despliegues y escalamiento fluido de las aplicaciones.',
@@ -732,20 +709,16 @@ const jobDetails: JobDetails = {
       'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
     ],
     desiredSkills: [],
-    hours: [
-      'Compromiso de tiempo de 10+ horas por semana.',
-      'Compromiso de duración de 6+ meses.',
-      'Reuniones semanales con partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
-      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
-    ],
-    questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '24': {
     title: 'Ingeniero de Nube',
     description:
-      'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas—y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
+      'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
+    region: 'US',
+    hours: [
+      'Compromiso mínimo de 15+ horas por semana durante un período de 6 meses.',
+    ],
     responsibilities: [
       'Construir y probar infraestructura en múltiples plataformas en la nube.',
       'Construir y configurar entornos de desarrollo y producción.',
@@ -774,27 +747,24 @@ const jobDetails: JobDetails = {
       'Habilidades en Java.',
       'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
     ],
-    hours: [
-      'Compromiso mínimo de 15+ horas por semana durante un período de 6 meses.',
-    ],
-    questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
-  //Steven Hunt will give the details for this opening next week
   '25': {
     title: 'Administrador de Unix',
     description: 'Próximamente',
+    region: 'US',
+    hours: ['Próximamente'],
     responsibilities: ['Próximamente'],
     minQualifications: ['Próximamente'],
     desiredSkills: ['Próximamente'],
-    hours: ['Próximamente'],
     questions: ['Próximamente'],
   },
   '26': {
     title: 'Solicitud general de voluntariado',
     description:
       'Buscando personas apasionadas por la salud global y que quieran contribuir como voluntarios a tiempo parcial, incluso si una función específica no figura actualmente en la lista. Esta es su oportunidad para decirnos cómo le gustaría apoyar la misión de Virufy de aprovechar la IA para la detección y respuesta a pandemias.',
+    region: 'US',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
     responsibilities: [
       'Definir la hoja de ruta del producto y gestionar la cartera de productos.',
       'Analizar las necesidades de los usuarios y las condiciones del mercado.',
@@ -804,7 +774,6 @@ const jobDetails: JobDetails = {
       'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
     ],
     minQualifications: [
-      '18 años o más.',
       'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
       'Graduado de escuela secundaria o título universitario.',
       'Identificación con fotografía válida (licencia de conducir o pasaporte).',
@@ -816,17 +785,14 @@ const jobDetails: JobDetails = {
       'Habilidades de comunicación excepcionales.',
       'Fuerte sentido de responsabilidad.',
     ],
-    hours: [
-      'Más de 10 horas por semana mientras localiza políticas activamente.',
-    ],
-    questions: [
-      'Comunícate con frederick.cosper@virufy.org y te responderemos con prontitud.',
-    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '27': {
     title: 'Redactor/a de Subvenciones',
     description:
       'Buscamos a una persona que quiera contribuir de forma voluntaria a tiempo parcial y que sea responsable de redactar propuestas de subvenciones en nombre de Virufy para ayudar a asegurar financiamiento de fundaciones, corporaciones, donantes privados y patrocinadores sin fines de lucro. Buscamos a un/a redactor/a con buenas habilidades para crear una narrativa convincente sobre la misión y el plan de negocios de Virufy, para que nuestro grupo sea competitivo entre miles de otras solicitudes de subvención.',
+    region: 'US',
+    hours: ['Mínimo 5 horas por semana (flexible).'],
     responsibilities: [
       'Investigar posibles fuentes de financiamiento y oportunidades de subvención.',
       'Redactar, editar y enviar propuestas de subvenciones.',
@@ -841,10 +807,1815 @@ const jobDetails: JobDetails = {
       'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
     ],
     desiredSkills: [],
-    hours: ['Mínimo 5 horas por semana (flexible).'],
-    questions: [
-      'Por favor, envía tu currículum a sheeba.alam@virufy.org. ¡Esperamos saber de ti!',
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-executive-intern': {
+    title: 'Pasante de Dirección Ejecutiva',
+    description:
+      'Colabora directamente con el Fundador y Presidente para impulsar alianzas y prioridades entre equipos. Apoya la preparación y el seguimiento de reuniones que contribuyen a la misión de Virufy.',
+    region: 'US',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
     ],
+    responsibilities: [
+      'Prepara informes y seguimientos para reuniones con socios, donantes y universidades.',
+      'Lleva el control de las acciones pendientes entre equipos y ayuda a cumplir los compromisos.',
+      'Redacta actualizaciones y presentaciones, e investiga posibles socios y oportunidades de subvenciones.',
+    ],
+    minQualifications: [
+      'Capacidad de organización y buena redacción, con atención al detalle.',
+      'Discreción con la información confidencial y comodidad al usar herramientas de IA.',
+      'Se aceptan estudiantes y personas recién graduadas.',
+    ],
+    desiredSkills: [
+      'Experiencia coordinando proyectos o apoyando una organización estudiantil.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'us-ai-adoption-lead': {
+    title: 'Líder de Adopción de IA',
+    description:
+      'Ayuda a los equipos de Virufy a usar herramientas de IA de forma eficaz en su trabajo diario. Desarrolla hábitos prácticos y flujos sencillos que ahorren tiempo y protejan la información sensible.',
+    region: 'US',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
+    ],
+    responsibilities: [
+      'Identifica tareas repetitivas en recursos humanos, subvenciones, ingeniería, calidad y comunicaciones, y crea flujos sencillos con asistencia de IA.',
+      'Imparte capacitaciones breves y sesiones de consulta, y redacta guías claras.',
+      'Establece pautas prácticas de privacidad y manejo de datos, y evalúa qué flujos funcionan.',
+    ],
+    minQualifications: [
+      'Experiencia práctica con asistentes de IA y automatización en tareas reales.',
+      'Paciencia para enseñar y capacidad de redactar instrucciones claras y accesibles.',
+      'Se valora la experiencia en software, pero no es obligatoria.',
+    ],
+    desiredSkills: [
+      'Experiencia ayudando a un equipo a adoptar una herramienta nueva y evaluar su utilidad.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'us-web-developer': {
+    title: 'Desarrollador web (React / PWA)',
+    description:
+      'Desarrolla las aplicaciones web y las aplicaciones web progresivas que las personas utilizan para grabar su tos y consultar los resultados. Colaborarás con diseñadores, desarrolladores de back-end y el equipo de control de calidad para ofrecer funciones fáciles de usar en cualquier teléfono.',
+    region: 'US',
+    hours: [
+      'Voluntariado a tiempo parcial de al menos 5 horas semanales, idealmente durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Desarrollar y corregir funciones de aplicaciones web progresivas para la recopilación de datos y la presentación de resultados',
+      'Convertir diseños en interfaces de usuario coherentes y accesibles',
+      'Conectar las pantallas del front-end con las API del back-end',
+      'Escribir pruebas unitarias y de interfaz de usuario y corregir errores',
+      'Revisar código y ofrecer comentarios constructivos',
+      'Apoyar cada versión desde el diseño hasta las pruebas y el lanzamiento',
+    ],
+    minQualifications: [
+      'Experiencia demostrable en el desarrollo de aplicaciones web o PWA',
+      'Dominio de HTML, CSS, JavaScript o TypeScript, y Git',
+      'Experiencia con bibliotecas y API de terceros',
+      'Buenas habilidades para resolver problemas y trabajar en equipo',
+    ],
+    desiredSkills: [
+      'React, react-router-dom, styled-components',
+      'Node.js, PostgreSQL, AWS (Lambda, aws-sdk)',
+      'Inglés y/o japonés',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-ux-designer': {
+    title: 'Investigador y diseñador de UX',
+    description:
+      'Define cómo las personas de todo el mundo utilizan Virufy en la web y en dispositivos móviles. Investigarás las necesidades de los usuarios, diseñarás flujos y colaborarás estrechamente con los desarrolladores para que nuestras herramientas sean sencillas de usar para personas con niveles muy diversos de alfabetización digital.',
+    region: 'US',
+    hours: [
+      'Voluntariado a tiempo parcial de al menos 15 horas semanales durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Crear, junto con los desarrolladores, una interfaz y una experiencia de usuario coherentes, con prioridad en dispositivos móviles, en nuestras plataformas web y aplicaciones',
+      'Realizar entrevistas con usuarios y pruebas de usabilidad',
+      'Utilizar pruebas A/B y análisis de datos para orientar las decisiones de diseño',
+      'Crear esquemas de interfaz, flujos de usuario y prototipos interactivos',
+    ],
+    minQualifications: [
+      'Un portafolio de proyectos web o móviles publicados',
+      'Sólidas habilidades de diseño de interfaces de usuario, con énfasis en la accesibilidad',
+      'Experiencia en diseño para usuarios diversos',
+    ],
+    desiredSkills: [
+      'Figma, además de herramientas como Trello y Slack',
+      'Conocimientos de React o de frameworks de front-end similares',
+      'Interés en el acceso a la atención sanitaria en regiones en desarrollo',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-web-team-project-manager': {
+    title: 'Gestor de proyectos del equipo web',
+    description:
+      'Mantén al equipo web encaminado hacia sus objetivos. Coordinarás los sprints con desarrolladores, diseñadores y el equipo de control de calidad, mantendrás organizada la lista de tareas pendientes y garantizarás que las nuevas versiones lleguen a los usuarios a tiempo.',
+    region: 'US',
+    hours: [
+      'Voluntariado a tiempo parcial de 10 a 15 horas semanales durante 6 meses.',
+    ],
+    responsibilities: [
+      'Coordinar la planificación de sprints, las reuniones diarias y las revisiones del equipo web',
+      'Mantener actualizadas las tareas de Jira y sus prioridades',
+      'Hacer seguimiento de los hitos y comunicar los riesgos con antelación al responsable de ingeniería',
+      'Coordinar a los desarrolladores y a los equipos de UX y control de calidad en distintas zonas horarias',
+      'Documentar las decisiones y las notas de cada versión',
+    ],
+    minQualifications: [
+      'Experiencia en la gestión de proyectos de software o web',
+      'Capacidad para comunicarse con claridad en inglés, tanto por escrito como oralmente',
+      'Capacidad de organización e iniciativa propia',
+    ],
+    desiredSkills: [
+      'Experiencia con Jira y metodologías ágiles/Scrum',
+      'Certificación PMP o Scrum (no obligatoria)',
+      'Conocimientos básicos de desarrollo web',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-marketing-associate': {
+    title: 'Asistente de marketing',
+    description:
+      'Buscamos a una persona que ayude a ampliar el alcance de Virufy mediante las redes sociales y la creación de contenido, en apoyo de nuestra misión de salud global.',
+    region: 'US',
+    hours: ['10+ horas por semana en modalidad voluntaria a tiempo parcial.'],
+    responsibilities: [
+      'Crear y programar publicaciones en redes sociales.',
+      'Redactar artículos breves y boletines informativos.',
+      'Ayudar a diseñar gráficos sencillos y materiales para campañas.',
+      'Hacer seguimiento de la interacción del público e informar sobre las acciones que funcionan.',
+    ],
+    minQualifications: [
+      'Sólidas habilidades de comunicación escrita.',
+      'Interés en la salud digital o en el trabajo sin fines de lucro.',
+    ],
+    desiredSkills: [
+      'Experiencia con herramientas para redes sociales, como Canva.',
+      'Experiencia previa en marketing como voluntario o en organizaciones sin fines de lucro.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'us-hr-lead': {
+    title: 'HR Lead (Volunteer)',
+    description:
+      'Lead Virufy\'s volunteer HR team across the US, UAE and Japan, and own hiring, onboarding and member care end to end.',
+    region: 'US',
+    hours: [
+      '10-15 hours per week on a part-time volunteer basis, for at least 6 months.',
+    ],
+    responsibilities: [
+      'Run the HR team: set weekly priorities and give each HR volunteer clear tasks.',
+      'Own recruiting: screen applicants, run first-round interviews and hand strong candidates to hiring managers.',
+      'Make sure every new joiner is welcomed, has a lead and gets work in their first two weeks.',
+      'Check in each month with members who have gone quiet and keep the Team List current.',
+      'Keep volunteer agreements, onboarding and offboarding complete and on time.',
+      'Improve HR processes, including the automated tools the team already uses.',
+    ],
+    minQualifications: [
+      '3+ years of HR, recruiting or people-operations experience.',
+      'Experience leading a team, ideally of volunteers or in a remote organization.',
+      'Organized, reliable and quick to follow through.',
+      'Trustworthy with confidential information.',
+      'Comfortable with Google Workspace and Slack.',
+    ],
+    desiredSkills: [
+      'Non-profit or early-stage start-up experience.',
+      'Experience across countries or time zones.',
+      'Interest in health technology or AI.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-general-job-application': {
+    title: 'Solicitud general de voluntariado',
+    description:
+      'Buscando personas apasionadas por la salud global y que quieran contribuir como voluntarios a tiempo parcial, incluso si una función específica no figura actualmente en la lista. Esta es su oportunidad para decirnos cómo le gustaría apoyar la misión de Virufy de aprovechar la IA para la detección y respuesta a pandemias.',
+    region: 'UAE',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
+    responsibilities: [
+      'Definir la hoja de ruta del producto y gestionar la cartera de productos.',
+      'Analizar las necesidades de los usuarios y las condiciones del mercado.',
+      'Comunicar los requisitos del producto al equipo de desarrollo.',
+      'Priorice las tareas y asegúrese de que se realicen con éxito.',
+      'Desarrollar, implementar y mantener cronogramas de producción.',
+      'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
+    ],
+    minQualifications: [
+      'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
+      'Graduado de escuela secundaria o título universitario.',
+      'Identificación con fotografía válida (licencia de conducir o pasaporte).',
+      'Debe ser multilingüe (inglés, español y portugués).',
+    ],
+    desiredSkills: [
+      'Experiencia previa en producto.',
+      'Organizado, colaborativo y orientado a los detalles.',
+      'Habilidades de comunicación excepcionales.',
+      'Fuerte sentido de responsabilidad.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-software-engineer': {
+    title: 'Ingeniero de Software',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'UAE',
+    hours: [
+      'Mínimo de 15-20 horas por semana, incluyendo reuniones de pie, revisión de sprints y otras reuniones.',
+    ],
+    responsibilities: [
+      'Ayudar a escalar nuestros enfoques de aprendizaje automático de vanguardia para detectar COVID a partir de toses.',
+      'Entrenar, construir y desplegar modelos de IA en producción.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con la gestión de productos y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para la ingesta de datos y la transformación de datos.',
+      'Procesar y extraer características de una amplia variedad de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares para entrenamiento.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando con marcos y tecnologías de código abierto en un rol de SDE.',
+      'Apasionado y comprometido con la misión de Virufy. Asistir a las reuniones de pie a tiempo, comunicarse eficazmente y compartir aprendizajes con el equipo.',
+      'Sólida experiencia en programación Python con herramientas como Pandas, NumPy, Librosa.',
+      'Bonus: Experiencia en entrenamiento de modelos con marcos como Scikit-learn, Tensorflow, Pytorch, Keras.',
+      'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
+      'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-machine-learning-engineer': {
+    title: 'Ingeniero de Aprendizaje Automático',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'UAE',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
+    responsibilities: [
+      'Mantener la tubería ETL para datos.',
+      'Preprocesar datos para modelos de aprendizaje automático.',
+      'Asistir a reuniones semanales del equipo para discutir avances y actualizaciones de estado.',
+      'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
+      'Graduado de secundaria o título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      'Experiencia con Python y Pandas o bibliotecas de datos similares.',
+      'Experiencia con AWS S3 o sistemas de almacenamiento de datos similares.',
+      'Experiencia escribiendo scripts Bash no triviales o automatización similar.',
+      'Control de versiones de código (Git).',
+      'Capacidad para programar de forma independiente.',
+      'Conocimiento de tuberías ETL eficientes y escalables.',
+      'Actitud de liderazgo (autodidacta).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-machine-learning-engineer-modeling': {
+    title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'UAE',
+    hours: ['15-20 horas por semana durante un período de 6 meses.'],
+    responsibilities: [
+      'Investigar a fondo y seleccionar los enfoques más avanzados de aprendizaje automático para detectar COVID a partir de toses.',
+      'Entrenar, construir y desplegar modelos de IA en entornos de producción.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con el equipo de gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para la ingestión y transformación de datos.',
+      'Procesar y extraer características de una amplia variedad de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares para entrenamiento.',
+      'Sintetizar los resultados en formatos académicos, como artículos de investigación.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando en IA, con al menos 6 meses en procesamiento de audio.',
+      'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
+      'Sólida experiencia en programación en Python con herramientas como Pandas, NumPy, Librosa.',
+      'Experiencia entrenando modelos con frameworks como Scikit-learn, TensorFlow, PyTorch, Keras.',
+      'Experiencia en MLOps.',
+      'Sólidos conocimientos de estadística.',
+      'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
+      'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-audio-signal-processing-engineer': {
+    title: 'Ingeniero/a de Procesamiento de Señal de Audio',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'UAE',
+    hours: ['10-15 horas por semana durante un período de 6 meses.'],
+    responsibilities: [
+      'Contribuir al diseño y optimización del procesamiento de audio de toses.',
+      'Restauración de audio de baja calidad.',
+      'Colaborar con otros ingenieros/as para resolver problemas con entregables.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con el equipo de gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Sintetizar los resultados en formatos académicos, como artículos de investigación.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando en procesamiento de audio.',
+      'Experiencia con frameworks de aprendizaje automático en modelado con datos de audio y extracción de características.',
+      'Título de grado o superior en ciencias de la computación, ingeniería informática o ingeniería electrónica.',
+      'Familiaridad con bibliotecas de audio y formatos digitales de audio.',
+      'Familiaridad con flujos de trabajo de producción de audio.',
+      'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
+      'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-devops-engineer': {
+    title: 'Ingeniero/a DevOps',
+    description:
+      'Buscamos un/a voluntario/a a medio tiempo para trabajar con aprendizaje automático, aprendizaje profundo y procesamiento de señales para análisis de audio en un entorno médico. Damos la bienvenida tanto a estudiantes como a profesionales con experiencia en estos campos. El/la candidato/a estará inmerso/a en un entorno altamente colaborativo junto a ingenieros/as de IA senior y mentores.',
+    region: 'UAE',
+    hours: [
+      '10-20 horas por semana, incluyendo reuniones diarias, revisiones de sprint y otras sesiones.',
+    ],
+    responsibilities: [
+      'Construir servicios web escalables en el entorno de AWS.',
+      'Identificar, diseñar e implementar mejoras internas en los procesos: automatización de procesos manuales, optimización del flujo de datos, rediseño de la infraestructura para mayor escalabilidad, etc.',
+      'Construir la infraestructura necesaria para una óptima extracción, transformación y carga de datos desde una amplia variedad de fuentes.',
+      'Colaborar con otros ingenieros/as y expertos en ML, aprovechando las oportunidades de aprendizaje y liderazgo que surgen cada día.',
+      'Mantener los datos separados y seguros entre fronteras nacionales siguiendo estrictamente los protocolos y políticas de seguridad de la información.',
+      'Crear herramientas de datos para el equipo de analítica y científicos de datos que los ayuden a construir y optimizar nuestro producto como líder innovador a nivel mundial.',
+      'Evaluar la calidad de los datos de fuentes internas y externas para construir nuestros conjuntos de datos de clase mundial.',
+    ],
+    minQualifications: [
+      'Pasión y compromiso con la misión del proyecto Virufy. Asistir puntualmente a las reuniones, comunicarse efectivamente y compartir aprendizajes con el equipo.',
+      'Experiencia con AWS y/o Google Cloud Platform.',
+      'Sólida experiencia trabajando con Python y Jupyter Notebooks.',
+      'Experiencia entrenando modelos en plataformas como Keras y TensorFlow.',
+    ],
+    desiredSkills: [
+      'Más de 5 años de experiencia laboral remunerada.',
+      '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
+      'Experiencia práctica en programación con bases de datos de audio.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-infosec-engineer': {
+    title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
+    region: 'UAE',
+    hours: [
+      '5-15 horas por semana en modalidad voluntaria a tiempo parcial durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Diseñar y estructurar requisitos y tecnologías de seguridad en aplicaciones y plataformas cruzadas.',
+      'Brindar orientación sobre cumplimiento, estándares, problemas de seguridad de datos y requisitos.',
+      'Evaluar la postura de seguridad y la implementación de estándares/requisitos del proyecto (aplicación, plataforma, requisitos funcionales y técnicos).',
+      'Análisis estático y dinámico de código, pruebas de penetración, creación de perfiles de riesgo.',
+      'Monitoreo continuo del estado de seguridad.',
+      'Documentación de lo anterior y transferencia de conocimientos.',
+      'Revisión de registros y respuesta ante incidentes, si es necesario.',
+    ],
+    minQualifications: [
+      'Estudios académicos o experiencia profesional en seguridad de la información o privacidad de datos.',
+      'Organizado/a, colaborativo/a, detallista y con conocimientos técnicos.',
+      'Excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para llevar a cabo tareas de forma independiente.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
+      'Experiencia trabajando con Figma, Trello, Slack.',
+      'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-data-privacy-intern': {
+    title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'UAE',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
+    responsibilities: [
+      'Revisar y adaptar documentos legales redactados por abogados sénior como la Política de Privacidad, Formulario de Consentimiento, Política de Cookies y DPIA.',
+      'Asesorar a la dirección y equipos de seguridad informática sobre políticas de protección de datos pertinentes a las regulaciones locales.',
+      'Investigar preguntas sobre privacidad de datos y protección relevantes para tu localidad, como CCPA, GDPR y LGPD.',
+      'Apoyar las respuestas a solicitudes de autoridades gubernamentales y requerimientos individuales como eliminación o portabilidad de datos.',
+      'Traducir y localizar documentos legales cuando sea necesario.',
+    ],
+    minQualifications: [
+      'Certificación en privacidad de datos en el país de residencia del candidato.',
+      'Organizado/a, colaborativo/a, detallista y con conocimientos técnicos. Excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para trabajar de manera autónoma.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
+      'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
+      'Fluidez en español y portugués brasileño.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-associate-data-scientist': {
+    title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'UAE',
+    hours: ['5-15 horas por semana.'],
+    responsibilities: [
+      'Investigar a fondo e identificar enfoques de vanguardia en ML para detectar COVID a partir de la tos.',
+      'Entrenar, construir y desplegar modelos de IA en producción.',
+      'Producir código limpio y APIs que faciliten la comprensión dentro del equipo.',
+      'Colaborar con gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para ingestión y transformación de datos.',
+      'Procesar y extraer características de una amplia gama de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares.',
+      'Sintetizar resultados en formatos académicos, por ejemplo, artículos científicos.',
+    ],
+    minQualifications: [
+      '1-2 años de experiencia en cursos de CS/ML y experiencia previa en pasantías.',
+      'Compromiso y pasión por la misión de Virufy, comunicarte de manera efectiva y compartir aprendizajes con el equipo.',
+      'Experiencia en programación en Python y uso de herramientas como Pandas, NumPy, Librosa.',
+      'Experiencia entrenando modelos con Scikit-learn, Tensorflow, Pytorch, Keras.',
+      'Experiencia práctica en programación de IA trabajando (idealmente) en productos empresariales.',
+      'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-project-manager': {
+    title: 'Gerente de Proyecto (Project Manager)',
+    description:
+      'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
+    region: 'UAE',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
+    responsibilities: [
+      'Trabajar con el/la Líder de Operaciones en diferentes actividades para establecer la organización adecuadamente.',
+      'Coordinar con varios equipos y departamentos en distintos países. Ser el punto de contacto para toda la comunicación, proyectos e iniciativas.',
+      'Hacer seguimiento de proyectos e iniciativas desde su inicio hasta su finalización y mantener documentación precisa de los hitos.',
+      'Informar al equipo directivo sobre el estado de los proyectos, plazos, entregables y posibles obstáculos.',
+      'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
+    ],
+    minQualifications: [
+      'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
+      'Graduado/a de secundaria o título universitario.',
+      'Documento de identidad válido (licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      'Experiencia previa en gestión de proyectos (preferida).',
+      'Certificación PMP (preferida, no obligatoria).',
+      'Experiencia con Jira.',
+      'Excelentes habilidades de comunicación escrita y verbal.',
+      'Persona organizada y ordenada.',
+      'Actitud de liderazgo (proactivo/a).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-executive-intern': {
+    title: 'Pasante de Dirección Ejecutiva',
+    description:
+      'Colabora directamente con el Fundador y Presidente para impulsar alianzas y prioridades entre equipos. Apoya la preparación y el seguimiento de reuniones que contribuyen a la misión de Virufy.',
+    region: 'UAE',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
+    ],
+    responsibilities: [
+      'Prepara informes y seguimientos para reuniones con socios, donantes y universidades.',
+      'Lleva el control de las acciones pendientes entre equipos y ayuda a cumplir los compromisos.',
+      'Redacta actualizaciones y presentaciones, e investiga posibles socios y oportunidades de subvenciones.',
+    ],
+    minQualifications: [
+      'Capacidad de organización y buena redacción, con atención al detalle.',
+      'Discreción con la información confidencial y comodidad al usar herramientas de IA.',
+      'Se aceptan estudiantes y personas recién graduadas.',
+    ],
+    desiredSkills: [
+      'Experiencia coordinando proyectos o apoyando una organización estudiantil.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'uae-ai-adoption-lead': {
+    title: 'Líder de Adopción de IA',
+    description:
+      'Ayuda a los equipos de Virufy a usar herramientas de IA de forma eficaz en su trabajo diario. Desarrolla hábitos prácticos y flujos sencillos que ahorren tiempo y protejan la información sensible.',
+    region: 'UAE',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
+    ],
+    responsibilities: [
+      'Identifica tareas repetitivas en recursos humanos, subvenciones, ingeniería, calidad y comunicaciones, y crea flujos sencillos con asistencia de IA.',
+      'Imparte capacitaciones breves y sesiones de consulta, y redacta guías claras.',
+      'Establece pautas prácticas de privacidad y manejo de datos, y evalúa qué flujos funcionan.',
+    ],
+    minQualifications: [
+      'Experiencia práctica con asistentes de IA y automatización en tareas reales.',
+      'Paciencia para enseñar y capacidad de redactar instrucciones claras y accesibles.',
+      'Se valora la experiencia en software, pero no es obligatoria.',
+    ],
+    desiredSkills: [
+      'Experiencia ayudando a un equipo a adoptar una herramienta nueva y evaluar su utilidad.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'uae-hr-business-partner': {
+    title: 'Socio de Recursos Humanos',
+    description:
+      'Buscamos un Socio de RRHH a tiempo parcial y voluntario para trabajar como parte del equipo de gestión.',
+    region: 'UAE',
+    hours: [
+      'Mínimo 10 horas por semana como voluntario a tiempo parcial, idealmente durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Supervisar la creación y mejora de competencias/descripciones de puestos.',
+      'Participar en los esfuerzos de adquisición de talento y asesorar en la selección de candidatos.',
+      'Construir e implementar políticas/estructuras organizacionales.',
+      'Incorporar a nuevos miembros y garantizar que la documentación esté en orden.',
+      'Configurar cuentas de empleados en Slack, GSuite, HR y otras plataformas operativas.',
+    ],
+    minQualifications: [
+      'Capacidad para pensar estratégicamente y mantener atención al detalle.',
+      'Comprobada habilidad para fomentar la colaboración y generar compromiso en una organización virtual diversa.',
+      'Proactivo con enfoque práctico y sentido de urgencia.',
+      'Familiaridad con leyes laborales y gestión de voluntarios.',
+      'Confiable: capaz de manejar información confidencial con alto nivel de discreción.',
+      'Con conocimientos técnicos: experiencia en selección, implementación y mantenimiento de sistemas de RRHH.',
+      'Experiencia reclutando talento, especialmente en un entorno virtual.',
+    ],
+    desiredSkills: [
+      'Experiencia en organizaciones sin fines de lucro o startups emergentes en EE.UU. o América Latina.',
+      'Deseable mínimo cinco años de experiencia en RRHH.',
+      'Empatía cultural con América Latina y dominio del español/portugués además del inglés.',
+      'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
+      'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-hr-administrative-assistant': {
+    title: 'Asistente Administrativo de Recursos Humanos',
+    description:
+      'Buscamos una persona para asistir en todas las tareas administrativas relacionadas con RRHH. Esta persona reportará directamente al líder del equipo de Recursos Humanos.',
+    region: 'UAE',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
+    responsibilities: [
+      'Investigar y registrar datos de cada voluntario para ayudar a crear un archivo maestro de datos.',
+      'Realizar una auditoría de la lista maestra y otros registros mensualmente para mantenerlos actualizados.',
+      'Apoyar al equipo de Adquisición de Talento publicando descripciones de puestos y ayudando en entrevistas preliminares cuando sea necesario.',
+      'Ayudar al equipo de Gestión de Talento realizando seguimiento con voluntarios después de una semana de haberse unido.',
+      'Colaborar en la creación y actualización de SOPs y políticas de la organización.',
+      'Investigaciones ad hoc y organización de datos.',
+      'Otras tareas asignadas.',
+    ],
+    minQualifications: [
+      'Disponibilidad flexible para atender tareas puntuales durante la semana.',
+      'Atención al detalle \u2014 El puesto requiere ser meticuloso y minucioso en la realización de tareas.',
+      'Cooperación \u2014 Ser agradable con los demás y mantener una actitud amable y colaborativa.',
+      'Responsabilidad \u2014 Ser confiable, responsable y cumplir con obligaciones.',
+      'Integridad \u2014 Manejar información sensible y confidencial con ética.',
+      'Comunicación profesional tanto interna como externa, verbal y escrita.',
+      'Experiencia trabajando con herramientas web como GSuite, Slack, etc.',
+    ],
+    desiredSkills: [
+      'Alta capacidad de respuesta, flexibilidad horaria.',
+      'Autonomía y sentido de urgencia.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-technical-recruiter': {
+    title: 'Reclutador Técnico',
+    description:
+      'Comunicación con RRHH y liderazgo de Virufy sobre las vacantes disponibles y sus requisitos.',
+    region: 'UAE',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
+    responsibilities: [
+      'Comunicar con RRHH y liderazgo de Virufy sobre las vacantes y requisitos.',
+      'Buscar y evaluar candidatos técnicos (ML, Procesamiento de Audio, Procesamiento de Señales, Ciencia de Datos).',
+      'Crear descripciones de puestos y publicarlas en canales relevantes.',
+      'Coordinar entrevistas con los responsables de la decisión.',
+      'Trabajar con el equipo de alcance para actualizar redes sociales.',
+      'Buscar candidatos potenciales mediante crowdsourcing.',
+    ],
+    minQualifications: [
+      'Mínimo 1 año de experiencia como reclutador, agente de selección u otro rol similar.',
+      'Comprensión de Machine Learning, Inteligencia Artificial, Ciencia de Datos.',
+      'Excelentes habilidades de comunicación.',
+      'Excelentes habilidades de negociación.',
+    ],
+    desiredSkills: [
+      'Alta capacidad de respuesta, flexibilidad horaria.',
+      'Autonomía y sentido de urgencia.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-corporate-attorney-it-oriented': {
+    title: 'Abogado Corporativo (Enfocado en TI)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'UAE',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
+    responsibilities: [
+      'Revisar y adaptar documentos legales redactados por asesores legales senior, como NDAs, contratos, acuerdos de asociación, etc., conforme a la normativa local.',
+      'Asesorar a la dirección y a los equipos de seguridad informática sobre políticas relevantes de seguridad de datos según la normativa local.',
+      'Investigar preguntas sobre privacidad y protección de datos planteadas por la dirección, relevantes a su localidad (por ejemplo, CCPA, GDPR y LGPD).',
+      'Apoyar en las respuestas a solicitudes de autoridades gubernamentales e individuos, como eliminación o portabilidad de datos.',
+      'Asegurar, evaluar y monitorear el cumplimiento de normativas regulatorias locales e internacionales sobre habeas data y tratamiento de datos, así como la exposición a riesgos legales relacionados.',
+      'Traducir y localizar documentos legales según sea necesario.',
+    ],
+    minQualifications: [
+      'Estudiante de posgrado en Derecho (LL.M) o egresado reciente (JD completado y con el Bar correspondiente aprobado).',
+      'Organizado, colaborador, detallista y con habilidades tecnológicas, con excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para trabajar de forma independiente.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
+      'Comprensión profunda de términos legales como "esfuerzos razonables".',
+      'Fluidez en español y/o portugués brasileño es una ventaja.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-paralegal': {
+    title: 'Asistente Legal (Paralegal)',
+    description:
+      'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
+    region: 'UAE',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
+    responsibilities: [
+      'Resumir documentos y preparar informes para abogados.',
+      'Realizar investigaciones, recopilar hechos y desarrollar opiniones legales.',
+      'Redactar documentos legales como contratos.',
+      'Organizar y archivar documentos según se requiera.',
+      'Dar seguimiento a cambios en el marco legal y proporcionar actualizaciones oportunas.',
+      'Traducir y localizar documentos legales, dependiendo de las habilidades lingüísticas.',
+    ],
+    minQualifications: [
+      'Título universitario (Bachelor) o técnico (Associate) con experiencia adicional en Estudios Paralegales.',
+      'Certificación de Paralegal de la ABA (o equivalente).',
+      'Experiencia previa en firmas legales en funciones de Paralegal.',
+      'Mentalidad investigativa y sólidas habilidades de investigación.',
+      'Experiencia en la preparación de informes legales.',
+      'Organizado, colaborador, detallista y con conocimientos tecnológicos, con excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y autonomía en la ejecución de tareas.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
+      'Fluidez en español y/o portugués brasileño.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-business-analyst': {
+    title: 'Analista de Negocios',
+    description:
+      'Los analistas de negocios son los impulsores de nuestro crecimiento y éxito continuo. Con su compromiso con la innovación, estos analistas buscan, desarrollan e implementan iniciativas estratégicas para mejorar la eficiencia y productividad. Actualmente estamos buscando un analista de negocios con experiencia para guiar a nuestra organización hacia el futuro. Desde investigar soluciones de sistemas progresivos hasta evaluar su impacto, el candidato ideal será un planificador detallado, comunicador experto y analista de primer nivel. Esta persona también debe estar completamente comprometida con el descubrimiento y desarrollo de soluciones innovadoras en un panorama digital en constante cambio.',
+    region: 'UAE',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Colaborar con partes interesadas de diversas unidades de negocio (ej: ventas, finanzas, seguridad, cumplimiento) para desarrollar análisis y documentación de manera colaborativa, comunicándose de manera eficaz y eficiente con equipos de producción, gerenciales y ejecutivos.',
+      'Evaluar, analizar y comunicar los requisitos del sistema de forma continua, y mantener los procesos del sistema, incluida la entrega de informes de estado mensuales a todas las partes apropiadas.',
+      'Redactar y actualizar documentación interna y externa, e iniciar y entregar formalmente los requisitos y documentación, incluidos los resultados en formatos académicos, ej. artículos de investigación.',
+      'Realizar análisis diarios de sistemas para maximizar la efectividad y resolver problemas.',
+      'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
+      'Graduado de secundaria o con título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+      '2 o más años de experiencia en análisis y desarrollo de sistemas.',
+      'Dominio intermedio de programación en Python, SQL y gestión de bases de datos.',
+      'Habilidades analíticas comprobadas.',
+      'Experiencia generando documentación de procesos e informes.',
+      'Excelentes habilidades de comunicación y capacidad para traducir datos en conocimientos prácticos.',
+    ],
+    desiredSkills: [
+      'Título universitario (o equivalente) en tecnología de la información o ciencias de la computación.',
+      'Buen dominio de aplicaciones relevantes de Microsoft, incluyendo Visio.',
+      'Capacidad demostrada para gestionar proyectos y pruebas de usuarios.',
+      'Amplia experiencia en visualización de datos.',
+      'Alta competencia en redacción técnica.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-python-programmer': {
+    title: 'Programador Python',
+    description: 'Buscamos programadores de Python',
+    region: 'UAE',
+    hours: [],
+    responsibilities: [],
+    minQualifications: [
+      '3+ años de experiencia con Python.',
+      'Experiencia con los siguientes paquetes: matplotlib, numpy, multiprocessing, threading.',
+      'Comprensión práctica de la salida de pcap (API).',
+    ],
+    desiredSkills: [
+      'Te apasiona el desarrollo de software: lo haces incluso en tu tiempo libre.',
+      'Buenas bases en desarrollo de software: código limpio y bien documentado; estilo colaborativo; sólida comprensión de algoritmos; teoría de la computación; dominio de más de un lenguaje.',
+      'Aptitud para aprender nuevas plataformas y tecnologías rápidamente. Constantemente trabajamos en nuevos proyectos que te desafiarán y te mantendrán aprendiendo nuevas tecnologías.',
+      'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
+      'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-technical-writer': {
+    title: 'Redactor Técnico',
+    description:
+      'Gracias a nuestro compromiso con la satisfacción del cliente, Virufy se ha convertido en un líder de la industria. La fuerza impulsora detrás de este compromiso es una creencia firme en la comunicación clara y efectiva. Buscamos un redactor técnico con experiencia para unirse a nuestro equipo y ayudar a llevar nuestros servicios centrados en el cliente a nuevas alturas. El candidato ideal tendrá éxito comprobado en un campo altamente técnico, como desarrollo de software, ciencias de la computación o ingeniería. También son importantes en este rol la capacidad para evaluar y analizar información compleja y un deseo natural de ayudar a otros a comprenderla.',
+    region: 'UAE',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Desarrollar documentación completa que cumpla con los estándares de la organización.',
+      'Adquirir un conocimiento profundo de los productos y servicios, y traducir información compleja en contenido sencillo, pulido y atractivo.',
+      'Escribir contenido fácil de usar que cumpla con las necesidades del público objetivo, convirtiendo ideas en un lenguaje comprensible para el usuario.',
+      'Desarrollar y mantener una base de datos detallada de materiales de referencia, incluyendo investigaciones, pruebas de usabilidad y especificaciones de diseño.',
+      'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
+      'Graduado de secundaria o con título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+      'Dos o más años de experiencia como redactor técnico eficaz.',
+      'Capacidad comprobada para aprender y comprender rápidamente temas complejos.',
+      'Experiencia redactando documentación y manuales de procedimiento para diversos públicos.',
+      'Excelentes habilidades de redacción, con gran atención al detalle.',
+      'Experiencia trabajando con ingenieros para mejorar la experiencia del usuario (ej: diseño, UI), refinar contenido y crear gráficos y diagramas para contenido técnico de soporte.',
+      'Capacidad para manejar múltiples proyectos simultáneamente.',
+    ],
+    desiredSkills: [
+      'Título universitario (o equivalente) en periodismo, comunicaciones o campo técnico relevante.',
+      'Sólido entendimiento del ciclo de vida del desarrollo de sistemas (SDLC).',
+      'Experiencia previa en desarrollo de software.',
+      'Certificación profesional (ej: Society for Technical Communication).',
+      'Experiencia usando herramientas XML para crear documentación.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-quality-assurance-engineer': {
+    title: 'Ingeniero de Aseguramiento de Calidad',
+    description:
+      'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
+    region: 'UAE',
+    hours: [],
+    responsibilities: [
+      'Ayudar a desarrollar e implementar procesos de control de calidad para la aplicación de detección de COVID-19.',
+      'Realizar pruebas y análisis del rendimiento de la aplicación para garantizar precisión y fiabilidad.',
+      'Colaborar con el equipo de desarrollo para identificar y resolver problemas de calidad o errores.',
+      'Participar en el diseño y ejecución de actividades de validación de software.',
+      'Investigar y mantenerse actualizado sobre los requisitos y estándares regulatorios relevantes en la industria de la salud, especialmente en software médico.',
+      'Ayudar a preparar y mantener documentación regulatoria, incluidos archivos técnicos y registros de control de diseño.',
+      'Apoyar al equipo regulatorio en la presentación de documentación necesaria ante autoridades regulatorias para aprobaciones y autorizaciones.',
+      'Colaborar con equipos interdisciplinarios para garantizar el cumplimiento de normativas y estándares aplicables.',
+      'Identificar áreas de mejora en los procesos de calidad y regulación.',
+      'Proponer e implementar mejoras para optimizar el control de calidad y cumplimiento normativo.',
+      'Contribuir al desarrollo y documentación de procedimientos operativos estándar (SOPs) para garantizar consistencia y eficiencia.',
+      'Colaborar con los equipos de desarrollo, ciencia de datos y experiencia de usuario para recopilar comentarios y requisitos sobre mejoras de calidad.',
+      'Comunicar eficazmente con los miembros del equipo, brindando actualizaciones sobre el progreso del proyecto y discutiendo posibles problemas o desafíos.',
+      'Ayudar a realizar sesiones de capacitación o talleres para fomentar el conocimiento y cumplimiento de estándares de calidad y regulación.',
+    ],
+    minQualifications: [
+      'Actualmente cursando una licenciatura o maestría en Ingeniería Biomédica, Ingeniería Eléctrica, Ciencias de la Computación o un campo relacionado.',
+      'Interés fuerte en tecnología de salud, IA y aprendizaje automático.',
+      'Familiaridad con metodologías y procesos de control de calidad.',
+      'Conocimiento de requisitos y estándares regulatorios en la industria de la salud (ej: regulaciones de la FDA, estándares ISO) es una ventaja.',
+      'Excelentes habilidades analíticas y para resolver problemas.',
+      'Gran atención al detalle y capacidad para trabajar de forma independiente.',
+      'Habilidades eficaces de comunicación e interpersonales.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-aws-developer': {
+    title: 'Desarrollador/a de AWS',
+    description:
+      'Estamos buscando un Desarrollador de AWS con experiencia para unirse a nuestro equipo. El candidato ideal tendrá una sólida experiencia en la creación de servicios escalables, confiables y mantenibles en AWS. Colaborarás con equipos multifuncionales para diseñar, desarrollar y desplegar aplicaciones y servicios en la plataforma de AWS.',
+    region: 'UAE',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Diseñar, desarrollar y desplegar soluciones basadas en la nube utilizando servicios de AWS.',
+      'Integrar servicios de AWS en aplicaciones existentes o crear nuevas aplicaciones.',
+      'Asegurar que se sigan las mejores prácticas arquitectónicas, incluyendo escalabilidad, disponibilidad y recuperación ante desastres.',
+      'Configurar, mantener y gestionar servicios de AWS como EC2, S3, RDS, Lambda, Elastic Beanstalk, entre otros.',
+      'Implementar y gestionar Integración y Despliegue Continuo (CI/CD) utilizando AWS CodePipeline, CodeBuild y otras herramientas.',
+      'Diseñar e implementar las mejores prácticas de seguridad en AWS, incluyendo roles IAM, grupos de seguridad y configuraciones de VPC.',
+      'Gestionar secretos de aplicaciones utilizando AWS Secrets Manager o Parameter Store.',
+      'Monitorear aplicaciones utilizando AWS CloudWatch y otras herramientas de monitoreo.',
+      'Optimizar el rendimiento de las aplicaciones, asegurando el mejor equilibrio posible entre costo, rendimiento y capacidad.',
+      'Colaborar con gerentes de producto, arquitectos y otros desarrolladores para diseñar y entregar funcionalidades.',
+      'Documentar procesos, arquitecturas y mejores prácticas.',
+    ],
+    minQualifications: [
+      'Título universitario en Ciencias de la Computación, Ingeniería o un campo relacionado.',
+      'Al menos 3-5 años de experiencia trabajando con servicios de AWS y desarrollando aplicaciones nativas en la nube.',
+    ],
+    desiredSkills: [
+      'Certificación de AWS Developer, AWS Solutions Architect u otra similar es una ventaja.',
+      'Dominio de un lenguaje de programación de alto nivel como Python, JavaScript, Java o C#.',
+      'Sólido entendimiento de los servicios principales de AWS, sus usos y mejores prácticas de arquitectura básicas.',
+      'Experiencia con tecnologías sin servidor de AWS, incluyendo Lambda y DynamoDB.',
+      'Familiaridad con herramientas de gestión de AWS como CloudFormation o Terraform.',
+      'Conocimientos de redes y conceptos de seguridad en el contexto de AWS.',
+      'Capacidad para resolver problemas complejos de infraestructura en la nube.',
+      'Habilidades sólidas de comunicación y colaboración.',
+      'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-aws-architect': {
+    title: 'Arquitecto de AWS',
+    description:
+      'Este Arquitecto Técnico se unirá a un esfuerzo de modernización de una arquitectura monolítica a sistemas basados en la nube. Este arquitecto proporcionará liderazgo técnico en múltiples equipos dentro de la organización de nuestro cliente para ayudar a establecer estándares, herramientas y ayudar a otros equipos a tener perspectiva. Colaborará con las partes interesadas clave para delinear el diseño, la implementación y la adopción de varias soluciones y tecnologías basadas en la nube. Esta persona debe sentirse cómoda evaluando plataformas API, arquitecturas basadas en eventos, tecnologías sin servidor y plataformas de observabilidad.',
+    region: 'UAE',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Comprender los requisitos del cliente, sus desafíos comerciales y ayudar a proporcionar retroalimentación a los grupos de productos para influir en la hoja de ruta del producto.',
+      'Realizar demostraciones que muestren los servicios de la empresa para soluciones de TI en tecnologías, incluida la integración con software de terceros.',
+    ],
+    minQualifications: [
+      'Título universitario en Negocios, Ingeniería, Economía y/o campo relacionado con Tecnología o experiencia equivalente.',
+      'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
+      'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
+      'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
+      'Graduado de escuela secundaria o con título universitario.',
+      'Identificación con foto válida (Licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      '2 a 3 años de experiencia trabajando con tecnologías y arquitecturas de AWS.',
+      '3 a 4 años de experiencia diseñando, desarrollando y supervisando integraciones de soluciones.',
+      'Experiencia sólida en programación con MS Access, AWS, Python y MS Office Suite.',
+      'Habilidades analíticas comprobadas para traducir adecuadamente los requisitos en una arquitectura de soluciones que cumpla con los resultados del negocio.',
+      'Habilidades analíticas comprobadas para evaluar adecuadamente la arquitectura de soluciones de proveedores.',
+      'Buen entendimiento de estrategias de datos maestros y lagos de datos.',
+      'Capacidad para comunicar claramente decisiones arquitectónicas, riesgos y beneficios a todos los niveles del negocio.',
+      'Capacidad para trabajar dentro de un equipo de proyecto.',
+      'Capacidad para gestionar actividades técnicas en un equipo técnico multifuncional.',
+      'Fuertes habilidades de presentación, comunicación verbal y escrita.',
+      'Debe demostrar capacidad de colaboración y orientación a resultados.',
+      'Capacidad para trabajar de forma independiente.',
+      'Capacidad para liderar y/o desarrollar arquitecturas conceptuales, lógicas y de soluciones a través de dominios de aplicación, datos y tecnología.',
+      'Capacidad para desarrollar y revisar entregables del proyecto, incluidos documentos de requisitos, documentos de diseño, para verificar integridad, calidad, riesgo y cumplimiento con los estándares establecidos de arquitectura del proyecto, estándares empresariales y visión del negocio y resultados esperados.',
+      'Capacidad para desarrollar y gestionar todos los aspectos del esfuerzo arquitectónico, incluidos planes, interdependencias, cronograma, presupuesto y personal requerido.',
+      'Capacidad para definir y presentar la solución a TI y Negocio.',
+      'Capacidad para diseñar y desarrollar soluciones rentables que cumplan con los requisitos funcionales, técnicos y de rendimiento y se alineen con los resultados del negocio.',
+      'Experiencia diseñando y supervisando la implementación de diseños de soluciones, incluidas integraciones de soluciones.',
+      'Experiencia interactuando con equipos de desarrollo, comunicando el diseño y supervisando la implementación técnica y los despliegues.',
+      'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
+      'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-aws-engineer': {
+    title: 'Ingeniero de AWS',
+    description:
+      'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
+    region: 'UAE',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'Reuniones semanales con partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
+      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
+    ],
+    responsibilities: [
+      'Ayudar en la gestión y mantenimiento de la infraestructura de AWS de Virufy.',
+      'Colaborar con el equipo de desarrollo para asegurar despliegues y escalamiento fluido de las aplicaciones.',
+      'Monitorear y analizar el rendimiento, la salud y la seguridad de los servicios alojados en el entorno de AWS.',
+      'Implementar y mantener soluciones basadas en la nube utilizando herramientas y servicios de AWS, con énfasis en el AWS Cloud Development Kit (CDK).',
+      'Jugar un papel fundamental en estrategias de recuperación ante desastres, asegurando la protección de datos y confiabilidad del sistema.',
+      'Participar en la resolución de problemas, ofreciendo soluciones a cuestiones relacionadas con la nube.',
+      'Mantenerse al tanto de los servicios de AWS, mejores prácticas y lo último en CDK para recomendar posibles mejoras.',
+    ],
+    minQualifications: [
+      'Conocimiento básico de los servicios de AWS, conceptos de la nube y comprensión sólida del CDK.',
+      'Aptitud para la resolución de problemas, con un profundo interés en la computación en la nube.',
+      'Capacidad para trabajar en colaboración y tomar la iniciativa cuando sea necesario.',
+      'Fuertes habilidades de comunicación.',
+      'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-cloud-engineer': {
+    title: 'Ingeniero de Nube',
+    description:
+      'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
+    region: 'UAE',
+    hours: [
+      'Compromiso mínimo de 15+ horas por semana durante un período de 6 meses.',
+    ],
+    responsibilities: [
+      'Construir y probar infraestructura en múltiples plataformas en la nube.',
+      'Construir y configurar entornos de desarrollo y producción.',
+      'Trabajar con equipos de aplicaciones y de aprendizaje automático para entregar canalizaciones de datos funcionales.',
+      'Mantener flujos de trabajo de CI/CD.',
+      'Implementar mejores prácticas para CI/CD e Infraestructura como Código (IaC).',
+    ],
+    minQualifications: [
+      'Sólidos fundamentos en ingeniería de software.',
+      'Experiencia con SQL y Python es obligatoria.',
+      'Experiencia con bases de datos relacionales, bases de datos MySQL y PostgreSQL.',
+      'Experiencia con AWS, GCP, Azure.',
+      'Experiencia con Docker, Kubernetes y al menos 2 de los siguientes: EKS, GKE, AKS.',
+      'Experiencia con Terraform y escritura de pruebas para despliegues con Terraform.',
+      'Experiencia con Go.',
+      'Experiencia con herramientas de CI/CD.',
+      'Motivación para aprender y/o contribuir a una organización sin fines de lucro enfocada en la equidad en salud.',
+      'Fuertes habilidades de comunicación.',
+    ],
+    desiredSkills: [
+      'Experiencia con Helm, Kustomize, ArgoCD.',
+      'Experiencia con Apache Spark, Apache Kafka, Apache Airflow.',
+      'Idealmente experiencia con Glue o Airflow o disposición para aprender.',
+      'Experiencia configurando almacenes y lagos de datos.',
+      'Habilidades de análisis de datos.',
+      'Habilidades en Java.',
+      'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'uae-unix-administrator': {
+    title: 'Administrador de Unix',
+    description: 'Próximamente',
+    region: 'UAE',
+    hours: ['Próximamente'],
+    responsibilities: ['Próximamente'],
+    minQualifications: ['Próximamente'],
+    desiredSkills: ['Próximamente'],
+    questions: ['Próximamente'],
+  },
+  'uae-grant-writer': {
+    title: 'Redactor/a de Subvenciones',
+    description:
+      'Buscamos a una persona que quiera contribuir de forma voluntaria a tiempo parcial y que sea responsable de redactar propuestas de subvenciones en nombre de Virufy para ayudar a asegurar financiamiento de fundaciones, corporaciones, donantes privados y patrocinadores sin fines de lucro. Buscamos a un/a redactor/a con buenas habilidades para crear una narrativa convincente sobre la misión y el plan de negocios de Virufy, para que nuestro grupo sea competitivo entre miles de otras solicitudes de subvención.',
+    region: 'UAE',
+    hours: ['Mínimo 5 horas por semana (flexible).'],
+    responsibilities: [
+      'Investigar posibles fuentes de financiamiento y oportunidades de subvención.',
+      'Redactar, editar y enviar propuestas de subvenciones.',
+      'Colaborar con el personal del programa para recopilar la información y los datos necesarios.',
+      'Hacer seguimiento de las solicitudes de subvención y gestionar los plazos.',
+      'La experiencia clínica es una ventaja.',
+    ],
+    minQualifications: [
+      'Excelentes habilidades de redacción, comunicación y organización.',
+      'Familiaridad con tecnología en salud u otros campos relacionados es una ventaja.',
+      'Capacidad para trabajar de forma independiente y en equipo.',
+      'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-general-job-application': {
+    title: 'Solicitud general de voluntariado',
+    description:
+      'Buscando personas apasionadas por la salud global y que quieran contribuir como voluntarios a tiempo parcial, incluso si una función específica no figura actualmente en la lista. Esta es su oportunidad para decirnos cómo le gustaría apoyar la misión de Virufy de aprovechar la IA para la detección y respuesta a pandemias.',
+    region: 'JP',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
+    responsibilities: [
+      'Definir la hoja de ruta del producto y gestionar la cartera de productos.',
+      'Analizar las necesidades de los usuarios y las condiciones del mercado.',
+      'Comunicar los requisitos del producto al equipo de desarrollo.',
+      'Priorice las tareas y asegúrese de que se realicen con éxito.',
+      'Desarrollar, implementar y mantener cronogramas de producción.',
+      'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
+    ],
+    minQualifications: [
+      'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
+      'Graduado de escuela secundaria o título universitario.',
+      'Identificación con fotografía válida (licencia de conducir o pasaporte).',
+      'Debe ser multilingüe (inglés, español y portugués).',
+    ],
+    desiredSkills: [
+      'Experiencia previa en producto.',
+      'Organizado, colaborativo y orientado a los detalles.',
+      'Habilidades de comunicación excepcionales.',
+      'Fuerte sentido de responsabilidad.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-software-engineer': {
+    title: 'Ingeniero de Software',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'JP',
+    hours: [
+      'Mínimo de 15-20 horas por semana, incluyendo reuniones de pie, revisión de sprints y otras reuniones.',
+    ],
+    responsibilities: [
+      'Ayudar a escalar nuestros enfoques de aprendizaje automático de vanguardia para detectar COVID a partir de toses.',
+      'Entrenar, construir y desplegar modelos de IA en producción.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con la gestión de productos y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para la ingesta de datos y la transformación de datos.',
+      'Procesar y extraer características de una amplia variedad de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares para entrenamiento.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando con marcos y tecnologías de código abierto en un rol de SDE.',
+      'Apasionado y comprometido con la misión de Virufy. Asistir a las reuniones de pie a tiempo, comunicarse eficazmente y compartir aprendizajes con el equipo.',
+      'Sólida experiencia en programación Python con herramientas como Pandas, NumPy, Librosa.',
+      'Bonus: Experiencia en entrenamiento de modelos con marcos como Scikit-learn, Tensorflow, Pytorch, Keras.',
+      'Bonus: Experiencia práctica en programación de IA trabajando en productos (idealmente) empresariales.',
+      'Bonus: Experiencia utilizando IA para la atención médica en estudios de investigación clínica y resolución de problemas del mundo real.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-machine-learning-engineer': {
+    title: 'Ingeniero de Aprendizaje Automático',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'JP',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
+    responsibilities: [
+      'Mantener la tubería ETL para datos.',
+      'Preprocesar datos para modelos de aprendizaje automático.',
+      'Asistir a reuniones semanales del equipo para discutir avances y actualizaciones de estado.',
+      'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
+      'Graduado de secundaria o título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      'Experiencia con Python y Pandas o bibliotecas de datos similares.',
+      'Experiencia con AWS S3 o sistemas de almacenamiento de datos similares.',
+      'Experiencia escribiendo scripts Bash no triviales o automatización similar.',
+      'Control de versiones de código (Git).',
+      'Capacidad para programar de forma independiente.',
+      'Conocimiento de tuberías ETL eficientes y escalables.',
+      'Actitud de liderazgo (autodidacta).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-machine-learning-engineer-modeling': {
+    title: 'Ingeniero/a de Aprendizaje Automático (Modelado)',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'JP',
+    hours: ['15-20 horas por semana durante un período de 6 meses.'],
+    responsibilities: [
+      'Investigar a fondo y seleccionar los enfoques más avanzados de aprendizaje automático para detectar COVID a partir de toses.',
+      'Entrenar, construir y desplegar modelos de IA en entornos de producción.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con el equipo de gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para la ingestión y transformación de datos.',
+      'Procesar y extraer características de una amplia variedad de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares para entrenamiento.',
+      'Sintetizar los resultados en formatos académicos, como artículos de investigación.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando en IA, con al menos 6 meses en procesamiento de audio.',
+      'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
+      'Sólida experiencia en programación en Python con herramientas como Pandas, NumPy, Librosa.',
+      'Experiencia entrenando modelos con frameworks como Scikit-learn, TensorFlow, PyTorch, Keras.',
+      'Experiencia en MLOps.',
+      'Sólidos conocimientos de estadística.',
+      'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
+      'Experiencia aplicando IA en salud, estudios clínicos y resolución de problemas del mundo real.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-audio-signal-processing-engineer': {
+    title: 'Ingeniero/a de Procesamiento de Señal de Audio',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'JP',
+    hours: ['10-15 horas por semana durante un período de 6 meses.'],
+    responsibilities: [
+      'Contribuir al diseño y optimización del procesamiento de audio de toses.',
+      'Restauración de audio de baja calidad.',
+      'Colaborar con otros ingenieros/as para resolver problemas con entregables.',
+      'Producir código limpio y APIs para facilitar la comprensión dentro del equipo.',
+      'Colaborar con el equipo de gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Sintetizar los resultados en formatos académicos, como artículos de investigación.',
+    ],
+    minQualifications: [],
+    desiredSkills: [
+      '1-2 años de experiencia trabajando en procesamiento de audio.',
+      'Experiencia con frameworks de aprendizaje automático en modelado con datos de audio y extracción de características.',
+      'Título de grado o superior en ciencias de la computación, ingeniería informática o ingeniería electrónica.',
+      'Familiaridad con bibliotecas de audio y formatos digitales de audio.',
+      'Familiaridad con flujos de trabajo de producción de audio.',
+      'Experiencia práctica en programación de IA, idealmente en productos empresariales.',
+      'Pasión y compromiso con la misión de Virufy, buena comunicación y disposición para compartir aprendizajes con el equipo.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-devops-engineer': {
+    title: 'Ingeniero/a DevOps',
+    description:
+      'Buscamos un/a voluntario/a a medio tiempo para trabajar con aprendizaje automático, aprendizaje profundo y procesamiento de señales para análisis de audio en un entorno médico. Damos la bienvenida tanto a estudiantes como a profesionales con experiencia en estos campos. El/la candidato/a estará inmerso/a en un entorno altamente colaborativo junto a ingenieros/as de IA senior y mentores.',
+    region: 'JP',
+    hours: [
+      '10-20 horas por semana, incluyendo reuniones diarias, revisiones de sprint y otras sesiones.',
+    ],
+    responsibilities: [
+      'Construir servicios web escalables en el entorno de AWS.',
+      'Identificar, diseñar e implementar mejoras internas en los procesos: automatización de procesos manuales, optimización del flujo de datos, rediseño de la infraestructura para mayor escalabilidad, etc.',
+      'Construir la infraestructura necesaria para una óptima extracción, transformación y carga de datos desde una amplia variedad de fuentes.',
+      'Colaborar con otros ingenieros/as y expertos en ML, aprovechando las oportunidades de aprendizaje y liderazgo que surgen cada día.',
+      'Mantener los datos separados y seguros entre fronteras nacionales siguiendo estrictamente los protocolos y políticas de seguridad de la información.',
+      'Crear herramientas de datos para el equipo de analítica y científicos de datos que los ayuden a construir y optimizar nuestro producto como líder innovador a nivel mundial.',
+      'Evaluar la calidad de los datos de fuentes internas y externas para construir nuestros conjuntos de datos de clase mundial.',
+    ],
+    minQualifications: [
+      'Pasión y compromiso con la misión del proyecto Virufy. Asistir puntualmente a las reuniones, comunicarse efectivamente y compartir aprendizajes con el equipo.',
+      'Experiencia con AWS y/o Google Cloud Platform.',
+      'Sólida experiencia trabajando con Python y Jupyter Notebooks.',
+      'Experiencia entrenando modelos en plataformas como Keras y TensorFlow.',
+    ],
+    desiredSkills: [
+      'Más de 5 años de experiencia laboral remunerada.',
+      '1 año de experiencia construyendo APIs en frameworks como Flask, Bottle o Django.',
+      'Experiencia práctica en programación con bases de datos de audio.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-infosec-engineer': {
+    title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
+    region: 'JP',
+    hours: [
+      '5-15 horas por semana en modalidad voluntaria a tiempo parcial durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Diseñar y estructurar requisitos y tecnologías de seguridad en aplicaciones y plataformas cruzadas.',
+      'Brindar orientación sobre cumplimiento, estándares, problemas de seguridad de datos y requisitos.',
+      'Evaluar la postura de seguridad y la implementación de estándares/requisitos del proyecto (aplicación, plataforma, requisitos funcionales y técnicos).',
+      'Análisis estático y dinámico de código, pruebas de penetración, creación de perfiles de riesgo.',
+      'Monitoreo continuo del estado de seguridad.',
+      'Documentación de lo anterior y transferencia de conocimientos.',
+      'Revisión de registros y respuesta ante incidentes, si es necesario.',
+    ],
+    minQualifications: [
+      'Estudios académicos o experiencia profesional en seguridad de la información o privacidad de datos.',
+      'Organizado/a, colaborativo/a, detallista y con conocimientos técnicos.',
+      'Excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para llevar a cabo tareas de forma independiente.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
+      'Experiencia trabajando con Figma, Trello, Slack.',
+      'Alta capacidad de respuesta, flexibilidad horaria y atención al detalle.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-data-privacy-intern': {
+    title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'JP',
+    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
+    responsibilities: [
+      'Revisar y adaptar documentos legales redactados por abogados sénior como la Política de Privacidad, Formulario de Consentimiento, Política de Cookies y DPIA.',
+      'Asesorar a la dirección y equipos de seguridad informática sobre políticas de protección de datos pertinentes a las regulaciones locales.',
+      'Investigar preguntas sobre privacidad de datos y protección relevantes para tu localidad, como CCPA, GDPR y LGPD.',
+      'Apoyar las respuestas a solicitudes de autoridades gubernamentales y requerimientos individuales como eliminación o portabilidad de datos.',
+      'Traducir y localizar documentos legales cuando sea necesario.',
+    ],
+    minQualifications: [
+      'Certificación en privacidad de datos en el país de residencia del candidato.',
+      'Organizado/a, colaborativo/a, detallista y con conocimientos técnicos. Excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para trabajar de manera autónoma.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo investigación o prácticas).',
+      'Comprensión profunda del significado de términos legales como “esfuerzos razonables”.',
+      'Fluidez en español y portugués brasileño.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-associate-data-scientist': {
+    title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
+    description:
+      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+    region: 'JP',
+    hours: ['5-15 horas por semana.'],
+    responsibilities: [
+      'Investigar a fondo e identificar enfoques de vanguardia en ML para detectar COVID a partir de la tos.',
+      'Entrenar, construir y desplegar modelos de IA en producción.',
+      'Producir código limpio y APIs que faciliten la comprensión dentro del equipo.',
+      'Colaborar con gestión de producto y liderazgo para cumplir con las expectativas.',
+      'Construir infraestructura para ingestión y transformación de datos.',
+      'Procesar y extraer características de una amplia gama de tipos de datos de entrada.',
+      'Identificar oportunidades de aprendizaje por transferencia y conjuntos de datos auxiliares.',
+      'Sintetizar resultados en formatos académicos, por ejemplo, artículos científicos.',
+    ],
+    minQualifications: [
+      '1-2 años de experiencia en cursos de CS/ML y experiencia previa en pasantías.',
+      'Compromiso y pasión por la misión de Virufy, comunicarte de manera efectiva y compartir aprendizajes con el equipo.',
+      'Experiencia en programación en Python y uso de herramientas como Pandas, NumPy, Librosa.',
+      'Experiencia entrenando modelos con Scikit-learn, Tensorflow, Pytorch, Keras.',
+      'Experiencia práctica en programación de IA trabajando (idealmente) en productos empresariales.',
+      'Experiencia utilizando IA en investigaciones clínicas en el ámbito de la salud y resolución de problemas del mundo real.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-project-manager': {
+    title: 'Gerente de Proyecto (Project Manager)',
+    description:
+      'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
+    region: 'JP',
+    hours: [
+      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+    ],
+    responsibilities: [
+      'Trabajar con el/la Líder de Operaciones en diferentes actividades para establecer la organización adecuadamente.',
+      'Coordinar con varios equipos y departamentos en distintos países. Ser el punto de contacto para toda la comunicación, proyectos e iniciativas.',
+      'Hacer seguimiento de proyectos e iniciativas desde su inicio hasta su finalización y mantener documentación precisa de los hitos.',
+      'Informar al equipo directivo sobre el estado de los proyectos, plazos, entregables y posibles obstáculos.',
+      'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
+    ],
+    minQualifications: [
+      'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
+      'Graduado/a de secundaria o título universitario.',
+      'Documento de identidad válido (licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      'Experiencia previa en gestión de proyectos (preferida).',
+      'Certificación PMP (preferida, no obligatoria).',
+      'Experiencia con Jira.',
+      'Excelentes habilidades de comunicación escrita y verbal.',
+      'Persona organizada y ordenada.',
+      'Actitud de liderazgo (proactivo/a).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-product-manager': {
+    title: 'Gerente de Producto (Product Manager)',
+    description:
+      'Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.',
+    region: 'JP',
+    hours: ['15+ horas por semana en modalidad voluntaria a tiempo parcial.'],
+    responsibilities: [
+      'Definir el roadmap del producto y gestionar el backlog.',
+      'Analizar las necesidades de los usuarios y condiciones del mercado.',
+      'Comunicar los requisitos del producto al equipo de desarrollo.',
+      'Priorizar tareas y asegurar su cumplimiento.',
+      'Desarrollar, implementar y mantener los cronogramas de producción.',
+      'Comunicarse con el equipo de marketing y con partes interesadas externas.',
+    ],
+    minQualifications: [
+      'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
+      'Graduado/a de secundaria o título universitario.',
+      'Documento de identidad válido (licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      'Experiencia previa en gestión de producto (incluyendo prácticas o investigación).',
+      'Estudios en informática (deseable).',
+      'Organizado/a, colaborativo/a y detallista.',
+      'Excelentes habilidades de comunicación.',
+      'Fuerte sentido de responsabilidad.',
+      'Fluidez en español y/o portugués brasileño (deseable).',
+      'Conocimiento o experiencia con la cultura latinoamericana (deseable).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-executive-intern': {
+    title: 'Pasante de Dirección Ejecutiva',
+    description:
+      'Colabora directamente con el Fundador y Presidente para impulsar alianzas y prioridades entre equipos. Apoya la preparación y el seguimiento de reuniones que contribuyen a la misión de Virufy.',
+    region: 'JP',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
+    ],
+    responsibilities: [
+      'Prepara informes y seguimientos para reuniones con socios, donantes y universidades.',
+      'Lleva el control de las acciones pendientes entre equipos y ayuda a cumplir los compromisos.',
+      'Redacta actualizaciones y presentaciones, e investiga posibles socios y oportunidades de subvenciones.',
+    ],
+    minQualifications: [
+      'Capacidad de organización y buena redacción, con atención al detalle.',
+      'Discreción con la información confidencial y comodidad al usar herramientas de IA.',
+      'Se aceptan estudiantes y personas recién graduadas.',
+    ],
+    desiredSkills: [
+      'Experiencia coordinando proyectos o apoyando una organización estudiantil.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'jp-ai-adoption-lead': {
+    title: 'Líder de Adopción de IA',
+    description:
+      'Ayuda a los equipos de Virufy a usar herramientas de IA de forma eficaz en su trabajo diario. Desarrolla hábitos prácticos y flujos sencillos que ahorren tiempo y protejan la información sensible.',
+    region: 'JP',
+    hours: [
+      'Más de 10 horas por semana.',
+      'Puesto de voluntariado a tiempo parcial.',
+    ],
+    responsibilities: [
+      'Identifica tareas repetitivas en recursos humanos, subvenciones, ingeniería, calidad y comunicaciones, y crea flujos sencillos con asistencia de IA.',
+      'Imparte capacitaciones breves y sesiones de consulta, y redacta guías claras.',
+      'Establece pautas prácticas de privacidad y manejo de datos, y evalúa qué flujos funcionan.',
+    ],
+    minQualifications: [
+      'Experiencia práctica con asistentes de IA y automatización en tareas reales.',
+      'Paciencia para enseñar y capacidad de redactar instrucciones claras y accesibles.',
+      'Se valora la experiencia en software, pero no es obligatoria.',
+    ],
+    desiredSkills: [
+      'Experiencia ayudando a un equipo a adoptar una herramienta nueva y evaluar su utilidad.',
+    ],
+    questions: ['Si tienes alguna pregunta, comunícate con', 'hr@virufy.org'],
+  },
+  'jp-hr-business-partner': {
+    title: 'Socio de Recursos Humanos',
+    description:
+      'Buscamos un Socio de RRHH a tiempo parcial y voluntario para trabajar como parte del equipo de gestión.',
+    region: 'JP',
+    hours: [
+      'Mínimo 10 horas por semana como voluntario a tiempo parcial, idealmente durante los próximos 3 meses.',
+    ],
+    responsibilities: [
+      'Supervisar la creación y mejora de competencias/descripciones de puestos.',
+      'Participar en los esfuerzos de adquisición de talento y asesorar en la selección de candidatos.',
+      'Construir e implementar políticas/estructuras organizacionales.',
+      'Incorporar a nuevos miembros y garantizar que la documentación esté en orden.',
+      'Configurar cuentas de empleados en Slack, GSuite, HR y otras plataformas operativas.',
+    ],
+    minQualifications: [
+      'Capacidad para pensar estratégicamente y mantener atención al detalle.',
+      'Comprobada habilidad para fomentar la colaboración y generar compromiso en una organización virtual diversa.',
+      'Proactivo con enfoque práctico y sentido de urgencia.',
+      'Familiaridad con leyes laborales y gestión de voluntarios.',
+      'Confiable: capaz de manejar información confidencial con alto nivel de discreción.',
+      'Con conocimientos técnicos: experiencia en selección, implementación y mantenimiento de sistemas de RRHH.',
+      'Experiencia reclutando talento, especialmente en un entorno virtual.',
+    ],
+    desiredSkills: [
+      'Experiencia en organizaciones sin fines de lucro o startups emergentes en EE.UU. o América Latina.',
+      'Deseable mínimo cinco años de experiencia en RRHH.',
+      'Empatía cultural con América Latina y dominio del español/portugués además del inglés.',
+      'Disponibilidad durante varias horas dentro de las zonas horarias de América del Norte/Sur (6am - 9pm PT).',
+      'Capacidad de respuesta durante semana y fines de semana para tareas rápidas (por ejemplo, incorporación).',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-hr-administrative-assistant': {
+    title: 'Asistente Administrativo de Recursos Humanos',
+    description:
+      'Buscamos una persona para asistir en todas las tareas administrativas relacionadas con RRHH. Esta persona reportará directamente al líder del equipo de Recursos Humanos.',
+    region: 'JP',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
+    responsibilities: [
+      'Investigar y registrar datos de cada voluntario para ayudar a crear un archivo maestro de datos.',
+      'Realizar una auditoría de la lista maestra y otros registros mensualmente para mantenerlos actualizados.',
+      'Apoyar al equipo de Adquisición de Talento publicando descripciones de puestos y ayudando en entrevistas preliminares cuando sea necesario.',
+      'Ayudar al equipo de Gestión de Talento realizando seguimiento con voluntarios después de una semana de haberse unido.',
+      'Colaborar en la creación y actualización de SOPs y políticas de la organización.',
+      'Investigaciones ad hoc y organización de datos.',
+      'Otras tareas asignadas.',
+    ],
+    minQualifications: [
+      'Disponibilidad flexible para atender tareas puntuales durante la semana.',
+      'Atención al detalle \u2014 El puesto requiere ser meticuloso y minucioso en la realización de tareas.',
+      'Cooperación \u2014 Ser agradable con los demás y mantener una actitud amable y colaborativa.',
+      'Responsabilidad \u2014 Ser confiable, responsable y cumplir con obligaciones.',
+      'Integridad \u2014 Manejar información sensible y confidencial con ética.',
+      'Comunicación profesional tanto interna como externa, verbal y escrita.',
+      'Experiencia trabajando con herramientas web como GSuite, Slack, etc.',
+    ],
+    desiredSkills: [
+      'Alta capacidad de respuesta, flexibilidad horaria.',
+      'Autonomía y sentido de urgencia.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-technical-recruiter': {
+    title: 'Reclutador Técnico',
+    description:
+      'Comunicación con RRHH y liderazgo de Virufy sobre las vacantes disponibles y sus requisitos.',
+    region: 'JP',
+    hours: ['Mínimo 10 horas por semana como voluntario a tiempo parcial.'],
+    responsibilities: [
+      'Comunicar con RRHH y liderazgo de Virufy sobre las vacantes y requisitos.',
+      'Buscar y evaluar candidatos técnicos (ML, Procesamiento de Audio, Procesamiento de Señales, Ciencia de Datos).',
+      'Crear descripciones de puestos y publicarlas en canales relevantes.',
+      'Coordinar entrevistas con los responsables de la decisión.',
+      'Trabajar con el equipo de alcance para actualizar redes sociales.',
+      'Buscar candidatos potenciales mediante crowdsourcing.',
+    ],
+    minQualifications: [
+      'Mínimo 1 año de experiencia como reclutador, agente de selección u otro rol similar.',
+      'Comprensión de Machine Learning, Inteligencia Artificial, Ciencia de Datos.',
+      'Excelentes habilidades de comunicación.',
+      'Excelentes habilidades de negociación.',
+    ],
+    desiredSkills: [
+      'Alta capacidad de respuesta, flexibilidad horaria.',
+      'Autonomía y sentido de urgencia.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-corporate-attorney-it-oriented': {
+    title: 'Abogado Corporativo (Enfocado en TI)',
+    description:
+      'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
+    region: 'JP',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
+    responsibilities: [
+      'Revisar y adaptar documentos legales redactados por asesores legales senior, como NDAs, contratos, acuerdos de asociación, etc., conforme a la normativa local.',
+      'Asesorar a la dirección y a los equipos de seguridad informática sobre políticas relevantes de seguridad de datos según la normativa local.',
+      'Investigar preguntas sobre privacidad y protección de datos planteadas por la dirección, relevantes a su localidad (por ejemplo, CCPA, GDPR y LGPD).',
+      'Apoyar en las respuestas a solicitudes de autoridades gubernamentales e individuos, como eliminación o portabilidad de datos.',
+      'Asegurar, evaluar y monitorear el cumplimiento de normativas regulatorias locales e internacionales sobre habeas data y tratamiento de datos, así como la exposición a riesgos legales relacionados.',
+      'Traducir y localizar documentos legales según sea necesario.',
+    ],
+    minQualifications: [
+      'Estudiante de posgrado en Derecho (LL.M) o egresado reciente (JD completado y con el Bar correspondiente aprobado).',
+      'Organizado, colaborador, detallista y con habilidades tecnológicas, con excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y capacidad para trabajar de forma independiente.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
+      'Comprensión profunda de términos legales como "esfuerzos razonables".',
+      'Fluidez en español y/o portugués brasileño es una ventaja.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-paralegal': {
+    title: 'Asistente Legal (Paralegal)',
+    description:
+      'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
+    region: 'JP',
+    hours: [
+      'Mínimo 10+ horas por semana mientras se localizan políticas activamente.',
+    ],
+    responsibilities: [
+      'Resumir documentos y preparar informes para abogados.',
+      'Realizar investigaciones, recopilar hechos y desarrollar opiniones legales.',
+      'Redactar documentos legales como contratos.',
+      'Organizar y archivar documentos según se requiera.',
+      'Dar seguimiento a cambios en el marco legal y proporcionar actualizaciones oportunas.',
+      'Traducir y localizar documentos legales, dependiendo de las habilidades lingüísticas.',
+    ],
+    minQualifications: [
+      'Título universitario (Bachelor) o técnico (Associate) con experiencia adicional en Estudios Paralegales.',
+      'Certificación de Paralegal de la ABA (o equivalente).',
+      'Experiencia previa en firmas legales en funciones de Paralegal.',
+      'Mentalidad investigativa y sólidas habilidades de investigación.',
+      'Experiencia en la preparación de informes legales.',
+      'Organizado, colaborador, detallista y con conocimientos tecnológicos, con excelentes habilidades de comunicación y capacidad de respuesta por correo electrónico/mensajería.',
+      'Fuerte sentido de responsabilidad y autonomía en la ejecución de tareas.',
+    ],
+    desiredSkills: [
+      'Experiencia previa en organizaciones sin fines de lucro (incluyendo prácticas o investigación).',
+      'Fluidez en español y/o portugués brasileño.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-business-analyst': {
+    title: 'Analista de Negocios',
+    description:
+      'Los analistas de negocios son los impulsores de nuestro crecimiento y éxito continuo. Con su compromiso con la innovación, estos analistas buscan, desarrollan e implementan iniciativas estratégicas para mejorar la eficiencia y productividad. Actualmente estamos buscando un analista de negocios con experiencia para guiar a nuestra organización hacia el futuro. Desde investigar soluciones de sistemas progresivos hasta evaluar su impacto, el candidato ideal será un planificador detallado, comunicador experto y analista de primer nivel. Esta persona también debe estar completamente comprometida con el descubrimiento y desarrollo de soluciones innovadoras en un panorama digital en constante cambio.',
+    region: 'JP',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Colaborar con partes interesadas de diversas unidades de negocio (ej: ventas, finanzas, seguridad, cumplimiento) para desarrollar análisis y documentación de manera colaborativa, comunicándose de manera eficaz y eficiente con equipos de producción, gerenciales y ejecutivos.',
+      'Evaluar, analizar y comunicar los requisitos del sistema de forma continua, y mantener los procesos del sistema, incluida la entrega de informes de estado mensuales a todas las partes apropiadas.',
+      'Redactar y actualizar documentación interna y externa, e iniciar y entregar formalmente los requisitos y documentación, incluidos los resultados en formatos académicos, ej. artículos de investigación.',
+      'Realizar análisis diarios de sistemas para maximizar la efectividad y resolver problemas.',
+      'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
+      'Graduado de secundaria o con título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+      '2 o más años de experiencia en análisis y desarrollo de sistemas.',
+      'Dominio intermedio de programación en Python, SQL y gestión de bases de datos.',
+      'Habilidades analíticas comprobadas.',
+      'Experiencia generando documentación de procesos e informes.',
+      'Excelentes habilidades de comunicación y capacidad para traducir datos en conocimientos prácticos.',
+    ],
+    desiredSkills: [
+      'Título universitario (o equivalente) en tecnología de la información o ciencias de la computación.',
+      'Buen dominio de aplicaciones relevantes de Microsoft, incluyendo Visio.',
+      'Capacidad demostrada para gestionar proyectos y pruebas de usuarios.',
+      'Amplia experiencia en visualización de datos.',
+      'Alta competencia en redacción técnica.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-python-programmer': {
+    title: 'Programador Python',
+    description: 'Buscamos programadores de Python',
+    region: 'JP',
+    hours: [],
+    responsibilities: [],
+    minQualifications: [
+      '3+ años de experiencia con Python.',
+      'Experiencia con los siguientes paquetes: matplotlib, numpy, multiprocessing, threading.',
+      'Comprensión práctica de la salida de pcap (API).',
+    ],
+    desiredSkills: [
+      'Te apasiona el desarrollo de software: lo haces incluso en tu tiempo libre.',
+      'Buenas bases en desarrollo de software: código limpio y bien documentado; estilo colaborativo; sólida comprensión de algoritmos; teoría de la computación; dominio de más de un lenguaje.',
+      'Aptitud para aprender nuevas plataformas y tecnologías rápidamente. Constantemente trabajamos en nuevos proyectos que te desafiarán y te mantendrán aprendiendo nuevas tecnologías.',
+      'Capacidad para hacerse cargo de un proyecto y diseñarlo, ejecutarlo y resolver problemas de forma independiente hasta su finalización y entrega al cliente.',
+      'Búsqueda activa de nuevos conocimientos y tecnologías. Si eres experto en frontend web, ¿estás desarrollando tus habilidades backend? Si eres desarrollador embebido, ¿estás desarrollando apps para Android o iOS?',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-technical-writer': {
+    title: 'Redactor Técnico',
+    description:
+      'Gracias a nuestro compromiso con la satisfacción del cliente, Virufy se ha convertido en un líder de la industria. La fuerza impulsora detrás de este compromiso es una creencia firme en la comunicación clara y efectiva. Buscamos un redactor técnico con experiencia para unirse a nuestro equipo y ayudar a llevar nuestros servicios centrados en el cliente a nuevas alturas. El candidato ideal tendrá éxito comprobado en un campo altamente técnico, como desarrollo de software, ciencias de la computación o ingeniería. También son importantes en este rol la capacidad para evaluar y analizar información compleja y un deseo natural de ayudar a otros a comprenderla.',
+    region: 'JP',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Desarrollar documentación completa que cumpla con los estándares de la organización.',
+      'Adquirir un conocimiento profundo de los productos y servicios, y traducir información compleja en contenido sencillo, pulido y atractivo.',
+      'Escribir contenido fácil de usar que cumpla con las necesidades del público objetivo, convirtiendo ideas en un lenguaje comprensible para el usuario.',
+      'Desarrollar y mantener una base de datos detallada de materiales de referencia, incluyendo investigaciones, pruebas de usabilidad y especificaciones de diseño.',
+      'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
+    ],
+    minQualifications: [
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
+      'Graduado de secundaria o con título universitario.',
+      'Identificación con foto válida (licencia de conducir o pasaporte).',
+      'Dos o más años de experiencia como redactor técnico eficaz.',
+      'Capacidad comprobada para aprender y comprender rápidamente temas complejos.',
+      'Experiencia redactando documentación y manuales de procedimiento para diversos públicos.',
+      'Excelentes habilidades de redacción, con gran atención al detalle.',
+      'Experiencia trabajando con ingenieros para mejorar la experiencia del usuario (ej: diseño, UI), refinar contenido y crear gráficos y diagramas para contenido técnico de soporte.',
+      'Capacidad para manejar múltiples proyectos simultáneamente.',
+    ],
+    desiredSkills: [
+      'Título universitario (o equivalente) en periodismo, comunicaciones o campo técnico relevante.',
+      'Sólido entendimiento del ciclo de vida del desarrollo de sistemas (SDLC).',
+      'Experiencia previa en desarrollo de software.',
+      'Certificación profesional (ej: Society for Technical Communication).',
+      'Experiencia usando herramientas XML para crear documentación.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-quality-assurance-engineer': {
+    title: 'Ingeniero de Aseguramiento de Calidad',
+    description:
+      'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
+    region: 'JP',
+    hours: [],
+    responsibilities: [
+      'Ayudar a desarrollar e implementar procesos de control de calidad para la aplicación de detección de COVID-19.',
+      'Realizar pruebas y análisis del rendimiento de la aplicación para garantizar precisión y fiabilidad.',
+      'Colaborar con el equipo de desarrollo para identificar y resolver problemas de calidad o errores.',
+      'Participar en el diseño y ejecución de actividades de validación de software.',
+      'Investigar y mantenerse actualizado sobre los requisitos y estándares regulatorios relevantes en la industria de la salud, especialmente en software médico.',
+      'Ayudar a preparar y mantener documentación regulatoria, incluidos archivos técnicos y registros de control de diseño.',
+      'Apoyar al equipo regulatorio en la presentación de documentación necesaria ante autoridades regulatorias para aprobaciones y autorizaciones.',
+      'Colaborar con equipos interdisciplinarios para garantizar el cumplimiento de normativas y estándares aplicables.',
+      'Identificar áreas de mejora en los procesos de calidad y regulación.',
+      'Proponer e implementar mejoras para optimizar el control de calidad y cumplimiento normativo.',
+      'Contribuir al desarrollo y documentación de procedimientos operativos estándar (SOPs) para garantizar consistencia y eficiencia.',
+      'Colaborar con los equipos de desarrollo, ciencia de datos y experiencia de usuario para recopilar comentarios y requisitos sobre mejoras de calidad.',
+      'Comunicar eficazmente con los miembros del equipo, brindando actualizaciones sobre el progreso del proyecto y discutiendo posibles problemas o desafíos.',
+      'Ayudar a realizar sesiones de capacitación o talleres para fomentar el conocimiento y cumplimiento de estándares de calidad y regulación.',
+    ],
+    minQualifications: [
+      'Actualmente cursando una licenciatura o maestría en Ingeniería Biomédica, Ingeniería Eléctrica, Ciencias de la Computación o un campo relacionado.',
+      'Interés fuerte en tecnología de salud, IA y aprendizaje automático.',
+      'Familiaridad con metodologías y procesos de control de calidad.',
+      'Conocimiento de requisitos y estándares regulatorios en la industria de la salud (ej: regulaciones de la FDA, estándares ISO) es una ventaja.',
+      'Excelentes habilidades analíticas y para resolver problemas.',
+      'Gran atención al detalle y capacidad para trabajar de forma independiente.',
+      'Habilidades eficaces de comunicación e interpersonales.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-aws-developer': {
+    title: 'Desarrollador/a de AWS',
+    description:
+      'Estamos buscando un Desarrollador de AWS con experiencia para unirse a nuestro equipo. El candidato ideal tendrá una sólida experiencia en la creación de servicios escalables, confiables y mantenibles en AWS. Colaborarás con equipos multifuncionales para diseñar, desarrollar y desplegar aplicaciones y servicios en la plataforma de AWS.',
+    region: 'JP',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Diseñar, desarrollar y desplegar soluciones basadas en la nube utilizando servicios de AWS.',
+      'Integrar servicios de AWS en aplicaciones existentes o crear nuevas aplicaciones.',
+      'Asegurar que se sigan las mejores prácticas arquitectónicas, incluyendo escalabilidad, disponibilidad y recuperación ante desastres.',
+      'Configurar, mantener y gestionar servicios de AWS como EC2, S3, RDS, Lambda, Elastic Beanstalk, entre otros.',
+      'Implementar y gestionar Integración y Despliegue Continuo (CI/CD) utilizando AWS CodePipeline, CodeBuild y otras herramientas.',
+      'Diseñar e implementar las mejores prácticas de seguridad en AWS, incluyendo roles IAM, grupos de seguridad y configuraciones de VPC.',
+      'Gestionar secretos de aplicaciones utilizando AWS Secrets Manager o Parameter Store.',
+      'Monitorear aplicaciones utilizando AWS CloudWatch y otras herramientas de monitoreo.',
+      'Optimizar el rendimiento de las aplicaciones, asegurando el mejor equilibrio posible entre costo, rendimiento y capacidad.',
+      'Colaborar con gerentes de producto, arquitectos y otros desarrolladores para diseñar y entregar funcionalidades.',
+      'Documentar procesos, arquitecturas y mejores prácticas.',
+    ],
+    minQualifications: [
+      'Título universitario en Ciencias de la Computación, Ingeniería o un campo relacionado.',
+      'Al menos 3-5 años de experiencia trabajando con servicios de AWS y desarrollando aplicaciones nativas en la nube.',
+    ],
+    desiredSkills: [
+      'Certificación de AWS Developer, AWS Solutions Architect u otra similar es una ventaja.',
+      'Dominio de un lenguaje de programación de alto nivel como Python, JavaScript, Java o C#.',
+      'Sólido entendimiento de los servicios principales de AWS, sus usos y mejores prácticas de arquitectura básicas.',
+      'Experiencia con tecnologías sin servidor de AWS, incluyendo Lambda y DynamoDB.',
+      'Familiaridad con herramientas de gestión de AWS como CloudFormation o Terraform.',
+      'Conocimientos de redes y conceptos de seguridad en el contexto de AWS.',
+      'Capacidad para resolver problemas complejos de infraestructura en la nube.',
+      'Habilidades sólidas de comunicación y colaboración.',
+      'Interés en mantenerse actualizado con las últimas tendencias y novedades en computación en la nube.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-aws-architect': {
+    title: 'Arquitecto de AWS',
+    description:
+      'Este Arquitecto Técnico se unirá a un esfuerzo de modernización de una arquitectura monolítica a sistemas basados en la nube. Este arquitecto proporcionará liderazgo técnico en múltiples equipos dentro de la organización de nuestro cliente para ayudar a establecer estándares, herramientas y ayudar a otros equipos a tener perspectiva. Colaborará con las partes interesadas clave para delinear el diseño, la implementación y la adopción de varias soluciones y tecnologías basadas en la nube. Esta persona debe sentirse cómoda evaluando plataformas API, arquitecturas basadas en eventos, tecnologías sin servidor y plataformas de observabilidad.',
+    region: 'JP',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'El PM deberá establecer reuniones semanales con las partes interesadas relevantes, según la disponibilidad de los asistentes.',
+      'Revisar y responder mensajes de Slack y correos electrónicos diariamente.',
+    ],
+    responsibilities: [
+      'Comprender los requisitos del cliente, sus desafíos comerciales y ayudar a proporcionar retroalimentación a los grupos de productos para influir en la hoja de ruta del producto.',
+      'Realizar demostraciones que muestren los servicios de la empresa para soluciones de TI en tecnologías, incluida la integración con software de terceros.',
+    ],
+    minQualifications: [
+      'Título universitario en Negocios, Ingeniería, Economía y/o campo relacionado con Tecnología o experiencia equivalente.',
+      'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
+      'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
+      'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
+      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
+      'Graduado de escuela secundaria o con título universitario.',
+      'Identificación con foto válida (Licencia de conducir o pasaporte).',
+    ],
+    desiredSkills: [
+      '2 a 3 años de experiencia trabajando con tecnologías y arquitecturas de AWS.',
+      '3 a 4 años de experiencia diseñando, desarrollando y supervisando integraciones de soluciones.',
+      'Experiencia sólida en programación con MS Access, AWS, Python y MS Office Suite.',
+      'Habilidades analíticas comprobadas para traducir adecuadamente los requisitos en una arquitectura de soluciones que cumpla con los resultados del negocio.',
+      'Habilidades analíticas comprobadas para evaluar adecuadamente la arquitectura de soluciones de proveedores.',
+      'Buen entendimiento de estrategias de datos maestros y lagos de datos.',
+      'Capacidad para comunicar claramente decisiones arquitectónicas, riesgos y beneficios a todos los niveles del negocio.',
+      'Capacidad para trabajar dentro de un equipo de proyecto.',
+      'Capacidad para gestionar actividades técnicas en un equipo técnico multifuncional.',
+      'Fuertes habilidades de presentación, comunicación verbal y escrita.',
+      'Debe demostrar capacidad de colaboración y orientación a resultados.',
+      'Capacidad para trabajar de forma independiente.',
+      'Capacidad para liderar y/o desarrollar arquitecturas conceptuales, lógicas y de soluciones a través de dominios de aplicación, datos y tecnología.',
+      'Capacidad para desarrollar y revisar entregables del proyecto, incluidos documentos de requisitos, documentos de diseño, para verificar integridad, calidad, riesgo y cumplimiento con los estándares establecidos de arquitectura del proyecto, estándares empresariales y visión del negocio y resultados esperados.',
+      'Capacidad para desarrollar y gestionar todos los aspectos del esfuerzo arquitectónico, incluidos planes, interdependencias, cronograma, presupuesto y personal requerido.',
+      'Capacidad para definir y presentar la solución a TI y Negocio.',
+      'Capacidad para diseñar y desarrollar soluciones rentables que cumplan con los requisitos funcionales, técnicos y de rendimiento y se alineen con los resultados del negocio.',
+      'Experiencia diseñando y supervisando la implementación de diseños de soluciones, incluidas integraciones de soluciones.',
+      'Experiencia interactuando con equipos de desarrollo, comunicando el diseño y supervisando la implementación técnica y los despliegues.',
+      'Capacidad para coordinar y trabajar con múltiples equipos para implementar con éxito una solución, incluidos, entre otros, equipos de integración, equipo de arquitectura de datos, proveedores y/o equipo de desarrollo de soluciones.',
+      'Capacidad para identificar, documentar, comunicar y resolver/mitigar riesgos y problemas de diseño y desarrollo del sistema.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-aws-engineer': {
+    title: 'Ingeniero de AWS',
+    description:
+      'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
+    region: 'JP',
+    hours: [
+      'Compromiso de tiempo de 10+ horas por semana.',
+      'Compromiso de duración de 6+ meses.',
+      'Reuniones semanales con partes interesadas relevantes, definidas por la disponibilidad de todos los asistentes.',
+      'Revisar y responder mensajes de Slack y correo electrónico a diario.',
+    ],
+    responsibilities: [
+      'Ayudar en la gestión y mantenimiento de la infraestructura de AWS de Virufy.',
+      'Colaborar con el equipo de desarrollo para asegurar despliegues y escalamiento fluido de las aplicaciones.',
+      'Monitorear y analizar el rendimiento, la salud y la seguridad de los servicios alojados en el entorno de AWS.',
+      'Implementar y mantener soluciones basadas en la nube utilizando herramientas y servicios de AWS, con énfasis en el AWS Cloud Development Kit (CDK).',
+      'Jugar un papel fundamental en estrategias de recuperación ante desastres, asegurando la protección de datos y confiabilidad del sistema.',
+      'Participar en la resolución de problemas, ofreciendo soluciones a cuestiones relacionadas con la nube.',
+      'Mantenerse al tanto de los servicios de AWS, mejores prácticas y lo último en CDK para recomendar posibles mejoras.',
+    ],
+    minQualifications: [
+      'Conocimiento básico de los servicios de AWS, conceptos de la nube y comprensión sólida del CDK.',
+      'Aptitud para la resolución de problemas, con un profundo interés en la computación en la nube.',
+      'Capacidad para trabajar en colaboración y tomar la iniciativa cuando sea necesario.',
+      'Fuertes habilidades de comunicación.',
+      'Pasión por el aprendizaje continuo, la adaptación y la aceptación de nuevos desafíos.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-cloud-engineer': {
+    title: 'Ingeniero de Nube',
+    description:
+      'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
+    region: 'JP',
+    hours: [
+      'Compromiso mínimo de 15+ horas por semana durante un período de 6 meses.',
+    ],
+    responsibilities: [
+      'Construir y probar infraestructura en múltiples plataformas en la nube.',
+      'Construir y configurar entornos de desarrollo y producción.',
+      'Trabajar con equipos de aplicaciones y de aprendizaje automático para entregar canalizaciones de datos funcionales.',
+      'Mantener flujos de trabajo de CI/CD.',
+      'Implementar mejores prácticas para CI/CD e Infraestructura como Código (IaC).',
+    ],
+    minQualifications: [
+      'Sólidos fundamentos en ingeniería de software.',
+      'Experiencia con SQL y Python es obligatoria.',
+      'Experiencia con bases de datos relacionales, bases de datos MySQL y PostgreSQL.',
+      'Experiencia con AWS, GCP, Azure.',
+      'Experiencia con Docker, Kubernetes y al menos 2 de los siguientes: EKS, GKE, AKS.',
+      'Experiencia con Terraform y escritura de pruebas para despliegues con Terraform.',
+      'Experiencia con Go.',
+      'Experiencia con herramientas de CI/CD.',
+      'Motivación para aprender y/o contribuir a una organización sin fines de lucro enfocada en la equidad en salud.',
+      'Fuertes habilidades de comunicación.',
+    ],
+    desiredSkills: [
+      'Experiencia con Helm, Kustomize, ArgoCD.',
+      'Experiencia con Apache Spark, Apache Kafka, Apache Airflow.',
+      'Idealmente experiencia con Glue o Airflow o disposición para aprender.',
+      'Experiencia configurando almacenes y lagos de datos.',
+      'Habilidades de análisis de datos.',
+      'Habilidades en Java.',
+      'Familiaridad con bibliotecas y marcos de aprendizaje automático.',
+    ],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
+  },
+  'jp-unix-administrator': {
+    title: 'Administrador de Unix',
+    description: 'Próximamente',
+    region: 'JP',
+    hours: ['Próximamente'],
+    responsibilities: ['Próximamente'],
+    minQualifications: ['Próximamente'],
+    desiredSkills: ['Próximamente'],
+    questions: ['Próximamente'],
+  },
+  'jp-grant-writer': {
+    title: 'Redactor/a de Subvenciones',
+    description:
+      'Buscamos a una persona que quiera contribuir de forma voluntaria a tiempo parcial y que sea responsable de redactar propuestas de subvenciones en nombre de Virufy para ayudar a asegurar financiamiento de fundaciones, corporaciones, donantes privados y patrocinadores sin fines de lucro. Buscamos a un/a redactor/a con buenas habilidades para crear una narrativa convincente sobre la misión y el plan de negocios de Virufy, para que nuestro grupo sea competitivo entre miles de otras solicitudes de subvención.',
+    region: 'JP',
+    hours: ['Mínimo 5 horas por semana (flexible).'],
+    responsibilities: [
+      'Investigar posibles fuentes de financiamiento y oportunidades de subvención.',
+      'Redactar, editar y enviar propuestas de subvenciones.',
+      'Colaborar con el personal del programa para recopilar la información y los datos necesarios.',
+      'Hacer seguimiento de las solicitudes de subvención y gestionar los plazos.',
+      'La experiencia clínica es una ventaja.',
+    ],
+    minQualifications: [
+      'Excelentes habilidades de redacción, comunicación y organización.',
+      'Familiaridad con tecnología en salud u otros campos relacionados es una ventaja.',
+      'Capacidad para trabajar de forma independiente y en equipo.',
+      'No es necesaria experiencia previa; se valora el entusiasmo y las ganas de aprender.',
+    ],
+    desiredSkills: [],
+    questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
 };
 

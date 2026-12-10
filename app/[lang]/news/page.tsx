@@ -1,4 +1,13 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'news');
+}
+
 import SevenNewsClient from './SevenNewsClient';
 import { type Locale } from '@/i18n-config';
 import enNewsContent from '@/app/i18n/en/news';
@@ -13,11 +22,6 @@ const newsContentMap: Record<Locale, typeof enNewsContent> = {
   ar: arNewsContent,
 };
 
-export const metadata: Metadata = {
-  title: 'Virufy | News and Press Releases',
-  description:
-    'Stay up to date with Virufy’s latest news, press releases, and global achievements in AI-powered respiratory health innovation — from app launches to international recognition.',
-};
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (

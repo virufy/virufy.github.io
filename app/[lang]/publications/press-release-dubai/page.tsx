@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'publications/press-release-dubai');
+}
+
 //Note:since this page doesnt have an image at the top, reminder that you need the relative -top-24 , -mb-24 , and p-24 to make it look better since the navbar
 // is transparent
 const PressReleaseDubai = () => {

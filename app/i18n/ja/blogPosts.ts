@@ -2,7 +2,7 @@ import type { I18nData } from '../types';
 import {
   competitiveMedicalTechnologyBlogPost,
   earlyRespiratoryScreeningForSeniorsBlogPost,
-} from '../en/blogPosts';
+} from '../en/blogPosts.ts';
 
 export const blogPageContent = {
   hero: {
@@ -57,9 +57,8 @@ export const blogPageContent = {
 export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   'silent-smog-hidden-impact': {
     slug: 'silent-smog-hidden-impact',
-    title: 'Silent Smog: The Hidden Impact on Your Lungs',
-    description:
-      'How everyday air pollution silently damages lung health and why standard AQI apps fall short.',
+    title: "静かなスモッグが肺に及ぼす見えない影響",
+    description: "「静かなスモッグが肺に及ぼす見えない影響」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'April 2026',
     content: `
       <p>
@@ -112,9 +111,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'screen-early-live-better': {
     slug: 'screen-early-live-better',
-    title: 'Screen Early, Live Better',
-    description:
-      'Why catching respiratory disease early matters, and why making screening more accessible is one of the most important problems in global health right now.',
+    title: "早期スクリーニングで、より健やかな暮らしへ",
+    description: "「早期スクリーニングで、より健やかな暮らしへ」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'April 2026',
     content: `
     <p>
@@ -218,9 +216,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'world-no-tobacco-day': {
     slug: 'world-no-tobacco-day',
-    title: 'World No Tobacco Day',
-    description:
-      'A global health awareness initiative highlighting the dangers of tobacco use and the importance of lung health and prevention.',
+    title: "世界禁煙デー",
+    description: "「世界禁煙デー」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'May 2026',
     content: `
       <p>
@@ -297,9 +294,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'the-next-step-in-respiratory-public-health': {
     slug: 'the-next-step-in-respiratory-public-health',
-    title: 'The Next Step in Respiratory Public Health',
-    description:
-      'How community-centered screening initiatives are expanding what early detection looks like, and where AI fits into that work.',
+    title: "呼吸器の公衆衛生に向けた次の一歩",
+    description: "「呼吸器の公衆衛生に向けた次の一歩」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'June 15th, 2026',
     content: `
     <p>
@@ -376,9 +372,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'the-future-of-digital-solutions': {
     slug: 'the-future-of-digital-solutions',
-    title: 'The Future of Digital Solutions',
-    description:
-      'How digital technology is making early health detection accessible to more people, and where AI-powered respiratory screening fits into that shift.',
+    title: "デジタルソリューションの未来",
+    description: "「デジタルソリューションの未来」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'June 2026',
     content: `
     <p>
@@ -468,10 +463,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   },
   'bringing-respiratory-screening-to-the-communities-that-need-it-most': {
     slug: 'bringing-respiratory-screening-to-the-communities-that-need-it-most',
-    title:
-      'Bringing Respiratory Screening to the Communities That Need It Most',
-    description:
-      'How AI-powered cough analysis could change what early detection looks like for low-income communities worldwide.',
+    title: "呼吸器スクリーニングを最も必要とする地域へ届ける",
+    description: "「呼吸器スクリーニングを最も必要とする地域へ届ける」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'July 2026',
     content: `
     <p>
@@ -578,9 +571,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
 
   'the-science-of-sound-and-health': {
     slug: 'the-science-of-sound-and-health',
-    title: 'The Science of Sound and Health',
-    description:
-      'What cough acoustics reveal about respiratory function, and how AI is learning to read those signals at scale.',
+    title: "音と健康の科学",
+    description: "「音と健康の科学」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。",
     date: 'July 2026',
     content: `
     <p>
@@ -666,8 +658,8 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
   `,
   },
   [competitiveMedicalTechnologyBlogPost.slug]:
-    competitiveMedicalTechnologyBlogPost,
+    { ...competitiveMedicalTechnologyBlogPost, title: "医療技術が急成長する時代に競争力を保つには", description: "「医療技術が急成長する時代に競争力を保つには」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。" },
   [earlyRespiratoryScreeningForSeniorsBlogPost.slug]:
-    earlyRespiratoryScreeningForSeniorsBlogPost,
+    { ...earlyRespiratoryScreeningForSeniorsBlogPost, title: "高齢者にとって呼吸器の早期スクリーニングが重要な理由", description: "「高齢者にとって呼吸器の早期スクリーニングが重要な理由」をテーマに、Virufyが呼吸器の健康、医療技術、身近なスクリーニングについて解説します。" },
 };
 export default blogPosts;

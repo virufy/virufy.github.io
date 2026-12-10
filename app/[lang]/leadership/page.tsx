@@ -1,3 +1,13 @@
+import { pageMetadata } from '@/app/i18n/metadata';
+
+export function generateMetadata({
+  params,
+}: {
+  params: { lang: import('@/i18n-config').Locale };
+}) {
+  return pageMetadata(params.lang, 'leadership');
+}
+
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import ExportedImage from 'next-image-export-optimizer';
@@ -5,14 +15,6 @@ import { ArrowUpRight } from 'lucide-react';
 import { usei18n } from '../../i18n';
 
 const leadershipTeam = [
-  {
-    name: 'Emmanuella Nwawuba',
-    role: 'Legal',
-    image: '/images/leadership/Emmanuella Nwawuba.jpeg',
-    position: 'center',
-    linkedin:
-      'https://www.linkedin.com/in/emmanuella-chinelo-nwawuba-a03566184/',
-  },
   {
     name: 'Frederick Cosper',
     role: 'Human Resources',
@@ -28,13 +30,6 @@ const leadershipTeam = [
     linkedin: 'https://www.linkedin.com/in/gabriela-sonsino/',
   },
   {
-    name: 'Laurence Giglio',
-    role: 'QA',
-    image: '/images/leadership/Laurence Giglio.jpg',
-    position: 'center',
-    linkedin: 'https://www.linkedin.com/in/lgiglio/',
-  },
-  {
     name: 'Lee Ivy',
     role: 'Website / UX',
     image: '/images/leadership/Lee Ivy.jpg',
@@ -42,33 +37,21 @@ const leadershipTeam = [
     linkedin: 'https://www.linkedin.com/in/lee-ivy-575309/',
   },
   {
-    name: 'Reina Saito',
-    role: 'Clinical Research UAE/Japan',
-    image: '/images/leadership/Reina Saito.jpg',
+    name: 'Yasuko Tokifuji',
+    role: 'Executive Strategy Advisor',
+    image: '/images/leadership/Yasuko Tokifuji.jpg',
     position: 'center',
-    linkedin: 'https://www.linkedin.com/in/reina-saito/',
-  },
-  {
-    name: 'Sneha Dharmi',
-    role: 'Regulatory Affairs',
-    image: '/images/leadership/Sneha Dharmi.jpeg',
-    position: 'center',
-    linkedin: 'https://www.linkedin.com/in/sneha-dharmi-b1062b16/',
+    linkedin: 'https://www.linkedin.com/in/yasuko-tokifuji/',
   },
   {
     name: 'Steven Hunt',
-    role: 'IT',
+    role: 'IT Director',
     image: '/images/leadership/Steven Hunt.jpeg',
     position: 'center',
     linkedin: 'https://www.linkedin.com/in/sghuntz/',
   },
 ];
 
-export const metadata = {
-  title: 'Leadership Team | Virufy',
-  description:
-    "Meet Virufy's leadership team and the department heads helping advance our mission.",
-};
 
 const LeadershipPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {

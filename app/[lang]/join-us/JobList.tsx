@@ -1,6 +1,6 @@
 'use client';
 
-import type { Job, JobModal } from '@/app/i18n/types/jobListing';
+import type { Job, JobModal, JobRegion } from '@/app/i18n/types/jobListing';
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import { VirufyLogo } from '@/public/images/jobListing';
@@ -16,11 +16,13 @@ const JobList = ({
   jobList,
   modal,
   placeholder,
+  regions,
 }: {
   lang: Locale;
   jobList: Job[];
   modal: JobModal;
   placeholder: string;
+  regions: Record<JobRegion, string>;
 }) => {
   const router = useRouter();
   const scrollRef = useRef<HTMLDivElement | null>(null);
@@ -28,10 +30,31 @@ const JobList = ({
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [searchTerm, setSearchTerm] = useState('');
 
-  const categories = ['All', ...jobList.map(({ category }) => category)];
+  const [selectedRegion, setSelectedRegion] = useState<JobRegion>(
+    lang === 'ja' ? 'JP' : lang === 'ar' ? 'UAE' : 'US'
+  );
+  useEffect(() => {
+    const region = new URLSearchParams(window.location.search)
+      .get('region')
+      ?.toUpperCase();
+    if (region === 'US' || region === 'UAE' || region === 'JP')
+      setSelectedRegion(region);
+  }, []);
+  const regionalJobList = jobList
+    .map((group) => ({
+      ...group,
+      positions: group.positions.filter(
+        ({ region }) => region === selectedRegion
+      ),
+    }))
+    .filter(({ positions }) => positions.length > 0);
+  const categories = [
+    'All',
+    ...regionalJobList.map(({ category }) => category),
+  ];
   const normalizedSearch = searchTerm.trim().toLowerCase();
 
-  const filteredJobList = jobList.flatMap(({ category, positions }) => {
+  const filteredJobList = regionalJobList.flatMap(({ category, positions }) => {
     if (selectedCategory !== 'All' && category !== selectedCategory) {
       return [];
     }
@@ -129,6 +152,26 @@ const JobList = ({
       >
         {!jobList ? <p>No data</p> : null}
 
+        <div className="mb-6 flex flex-wrap gap-2">
+          {(['US', 'UAE', 'JP'] as const).map((region) => (
+            <button
+              key={region}
+              type="button"
+              aria-pressed={selectedRegion === region}
+              onClick={() => {
+                setSelectedRegion(region);
+                setSelectedCategory('All');
+              }}
+              className={`rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                selectedRegion === region
+                  ? 'border-transparent bg-gradient-to-r from-[#0E72C9] to-[#2A9D8F] text-white'
+                  : 'border-[#16223A]/30 text-[#16223A] hover:bg-[#16223A]/10'
+              }`}
+            >
+              {regions[region]}
+            </button>
+          ))}
+        </div>
         <div className="mx-auto mb-8 flex w-full flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-wrap gap-2">
             {categories.map((category) => {
@@ -137,6 +180,7 @@ const JobList = ({
               return (
                 <button
                   key={category}
+                  aria-pressed={isActive}
                   type="button"
                   onClick={() => setSelectedCategory(category)}
                   className={`rounded-full p-[1px] text-xs font-semibold transition md:text-sm lg:text-base ${

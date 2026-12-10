@@ -1,4 +1,7 @@
 export interface homepage {
+  phoneAlt: string;
+  heartAlt: string;
+
   introSection: {
     title: string;
     subtitle: string;
