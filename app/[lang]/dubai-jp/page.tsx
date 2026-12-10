@@ -32,7 +32,7 @@ export default function DubaiInternshipPage() {
                     <p className="mb-4">
                         <a 
                             href="https://virufy.org/ja" 
-                            className="text-blue-400 underline font-bold hover:text-blue-300"
+                            className="text-blue-300 underline font-bold hover:text-blue-200"
                             target="_blank" 
                             rel="noopener noreferrer"
                         >
@@ -81,7 +81,7 @@ export default function DubaiInternshipPage() {
                         履歴書（和文・英文）と志望動機書（和文・英文）を  
                         <a 
                             href="mailto:join-dubai@virufy.org" 
-                            className="text-blue-400 underline font-bold hover:text-blue-300"
+                            className="text-blue-300 underline font-bold hover:text-blue-200"
                         >
                              join-dubai@virufy.org
                         </a> へ。
@@ -92,7 +92,7 @@ export default function DubaiInternshipPage() {
                     <p>
                         <a 
                             href="mailto:join-dubai@virufy.org" 
-                            className="text-blue-400 underline font-bold hover:text-blue-300"
+                            className="text-blue-300 underline font-bold hover:text-blue-200"
                         >
                              join-dubai@virufy.org
                         </a> まで。
@@ -103,7 +103,7 @@ export default function DubaiInternshipPage() {
                     <a 
                         href="https://virufy.org/join-jp/" 
                         target="_blank" 
-                        className="mt-6 inline-block bg-blue-500 px-6 py-3 text-white font-bold rounded-lg shadow-lg hover:bg-blue-700 transition"
+                        className="mt-6 inline-block bg-blue-600 px-6 py-3 text-white font-bold rounded-lg shadow-lg hover:bg-blue-700 transition"
                     >
                         詳細 & 応募する
                     </a>

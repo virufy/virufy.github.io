@@ -134,7 +134,7 @@ const JobList = ({
                 </button>
 
                 <button
-                  className="w-full rounded-full border border-red-500 bg-gray-200 px-6 py-2 font-bold text-red-500 transition duration-150 ease-linear hover:bg-gray-300 md:font-medium"
+                  className="w-full rounded-full border border-red-700 bg-gray-200 px-6 py-2 font-bold text-red-700 transition duration-150 ease-linear hover:bg-gray-300 md:font-medium"
                   type="button"
                   onClick={closeModalAndGoToPreviousPage}
                 >
@@ -211,6 +211,7 @@ const JobList = ({
                 value={searchTerm}
                 onChange={(event) => setSearchTerm(event.target.value)}
                 placeholder={placeholder}
+                aria-label={placeholder}
                 className="w-full bg-transparent text-base text-[#16223A] placeholder:text-[#16223A]/60 focus:outline-none md:text-lg"
               />
             </div>

@@ -2,7 +2,7 @@ const HalfmyDAF2025Letter = () => {
   return (
     <div className="relative space-y-6 bg-[#3468b2] py-[20px] text-white lg:py-[200px]">
       <div className="mx-auto items-center justify-center text-center font-medium">
-        <h1 className="text-4xl font-bold text-green-500 sm:text-5xl">
+        <h1 className="text-4xl font-bold text-green-300 sm:text-5xl">
           <strong>Virufy: Participation in #HalfMyDAF 2025 Initiative</strong>
         </h1>
       </div>
@@ -73,11 +73,11 @@ const HalfmyDAF2025Letter = () => {
             </li>
             <li>
               Grants must be submitted by{' '}
-              <strong className="text-[#ff9900] underline">
+              <strong className="text-[#ffb84d] underline">
                 June 27, 2025
               </strong>{' '}
               to be eligible for the first drawing; submissions by{' '}
-              <strong className="text-[#ff9900] underline">
+              <strong className="text-[#ffb84d] underline">
                 September 26, 2025
               </strong>{' '}
               will be considered for the second drawing.
@@ -141,7 +141,7 @@ const HalfmyDAF2025Letter = () => {
                 <li>
                   Fill out this simple commitment form pledging to spend at
                   least half of their DAF account balance by{' '}
-                  <strong className="text-[#ff9900] underline">
+                  <strong className="text-[#ffb84d] underline">
                     September 26, 2025
                   </strong>
                 </li>

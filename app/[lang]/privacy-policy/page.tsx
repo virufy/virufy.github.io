@@ -33,7 +33,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             respiratory disease detection (the “Dataset”) for the benefit of
             developing and developed countries, or that we obtain through or in
             connection with the use of our website at{' '}
-            <a className="text-blue-500 underline" href="https://virufy.org/">
+            <a className="text-blue-700 underline" href="https://virufy.org/">
               www.virufy.org
             </a>{' '}
             (the “Website”), or when you otherwise interact with us via our
@@ -70,7 +70,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             to the Connecticut Data Privacy Act, as amended, Nevada Consumer
             Health Data Privacy Law, or Washington My Health My Data Act, please
             see{' '}
-            <a className="text-blue-500 underline" href="#content13">
+            <a className="text-blue-700 underline" href="#content13">
               Annex A – Supplemental U.S. Consumer Health Data Privacy Notice.
             </a>
           </p>
@@ -89,62 +89,62 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
           <div>
             <ol className="mx-10 my-2 list-decimal">
               <li>
-                <a className="text-blue-500 underline" href="#content1">
+                <a className="text-blue-700 underline" href="#content1">
                   “PERSONAL INFORMATION” DEFINITION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content2">
+                <a className="text-blue-700 underline" href="#content2">
                   PERSONAL INFORMATION WE COLLECT
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content3">
+                <a className="text-blue-700 underline" href="#content3">
                   HOW WE USE YOUR PERSONAL INFORMATION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content4">
+                <a className="text-blue-700 underline" href="#content4">
                   HOW WE SHARE YOUR PERSONAL INFORMATION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content5">
+                <a className="text-blue-700 underline" href="#content5">
                   STORAGE AND RETENTION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content6">
+                <a className="text-blue-700 underline" href="#content6">
                   INTERNATIONAL TRANSFERS OF PERSONAL INFORMATION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content7">
+                <a className="text-blue-700 underline" href="#content7">
                   SUPPLEMENTAL NOTICE FOR EU/UK GDPR
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content8">
+                <a className="text-blue-700 underline" href="#content8">
                   YOUR PRIVACY CHOICES AND RIGHTS
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content9">
+                <a className="text-blue-700 underline" href="#content9">
                   UPDATES TO THIS PRIVACY POLICY
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content10">
+                <a className="text-blue-700 underline" href="#content10">
                   CHILDREN’S PERSONAL INFORMATION
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content11">
+                <a className="text-blue-700 underline" href="#content11">
                   THIRD-PARTY WEBSITES/APPLICATIONS
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content12">
+                <a className="text-blue-700 underline" href="#content12">
                   CONTACT US
                 </a>
               </li>
@@ -153,13 +153,13 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
           <div>
             <ul className="mx-5 my-2">
               <li>
-                <a className="text-blue-500 underline" href="#content13">
+                <a className="text-blue-700 underline" href="#content13">
                   ANNEX A – SUPPLEMENTAL U.S. CONSUMER HEALTH DATA PRIVACY
                   NOTICE
                 </a>
               </li>
               <li>
-                <a className="text-blue-500 underline" href="#content14">
+                <a className="text-blue-700 underline" href="#content14">
                   ANNEX B – CONSUMER HEALTH DATA AUTHORIZATION
                 </a>
               </li>
@@ -299,7 +299,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               <p>
                 <i>
                   See{' '}
-                  <a className="text-blue-500 underline" href="#content8">
+                  <a className="text-blue-700 underline" href="#content8">
                     “Your Privacy Choices and Rights”
                   </a>{' '}
                   below to understand your choices regarding these Technologies.
@@ -436,7 +436,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               <p>
                 If you have any questions about our marketing practices, you may
                 contact us at any time as set forth in “
-                <a className="text-blue-500 underline" href="#content12">
+                <a className="text-blue-700 underline" href="#content12">
                   Contact Us
                 </a>
                 ” below.
@@ -466,7 +466,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               <p>
                 If you have questions about our automated decision making, you
                 may contact us as set forth in “
-                <a className="text-blue-500 underline" href="#content12">
+                <a className="text-blue-700 underline" href="#content12">
                   Contact Us
                 </a>
                 ” below.
@@ -615,7 +615,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               and rights. We will store your personal information associated
               with your participation in our study in an anonymized form which
               cannot identify you for the purposes mentioned in the “
-              <a className="text-blue-500 underline" href="#content3">
+              <a className="text-blue-700 underline" href="#content3">
                 How We Use Your Personal Information
               </a>
               ” section above.{' '}
@@ -655,14 +655,14 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               laws, we rely upon appropriate safeguards, such as the European
               Commission-approved{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://eur-lex.europa.eu/eli/dec_impl/2021/914"
               >
                 Standard Contractual Clauses
               </a>
               . Please contact{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="mailto:info@virufy.org"
               >
                 info@virufy.org
@@ -864,7 +864,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               protection laws of the European Economic Area, you may find the
               contact details of the competent authorities in the following
               link:{' '}
-              <a className="text-blue-500 underline" href="https://virufy.org/">
+              <a className="text-blue-700 underline" href="https://virufy.org/">
                 https://www.edpb.europa.eu/about-edpb/about-edpb/members_en
               </a>
             </p>
@@ -872,7 +872,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <p className="my-2">
               For the United Kingdom, you may lodge a complaint with the
               Information Commissioner’s Office (ICO) by clicking here:{' '}
-              <a className="text-blue-500 underline" href="https://virufy.org/">
+              <a className="text-blue-700 underline" href="https://virufy.org/">
                 https://ico.org.uk/make-a-complaint/
               </a>
             </p>
@@ -905,7 +905,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                   receiving future text/SMS messages from us by following the
                   instructions in the text/SMS message you have received from us
                   or by otherwise contacting us as set forth in “
-                  <a className="text-blue-500 underline" href="#content12">
+                  <a className="text-blue-700 underline" href="#content12">
                     Contact Us
                   </a>
                   ” below.
@@ -922,7 +922,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                   your account, please use the standard deletion functionality
                   available via the Services or contact us using the information
                   set forth in “
-                  <a className="text-blue-500 underline" href="#content12">
+                  <a className="text-blue-700 underline" href="#content12">
                     Contact Us
                   </a>
                   ” below.
@@ -950,21 +950,21 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 tracking on some mobile applications by following the
                 instructions for{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="https://support.google.com/googleplay/android-developer/answer/6048248?hl=en"
                 >
                   Android
                 </a>
                 ,{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="https://support.apple.com/en-us/HT202074"
                 >
                   iOS
                 </a>
                 , and{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="https://www.networkadvertising.org/mobile-choice/"
                 >
                   others
@@ -977,21 +977,21 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 organizations that participate in self-regulatory programs. To
                 learn more, visit the{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="http://www.networkadvertising.org/managing/opt_out.asp"
                 >
                   Network Advertising Initiative
                 </a>
                 ,{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="http://www.aboutads.info/choices/"
                 >
                   the Digital Advertising Alliance
                 </a>
                 , and{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="https://www.youronlinechoices.eu/"
                 >
                   the European Digital Advertising Alliance
@@ -1087,7 +1087,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 will result in the termination of your registration and
                 participation in the research. If you need any assistance to
                 exercise your rights, you may contact us as described in the “
-                <a className="text-blue-500 underline" href="#content12">
+                <a className="text-blue-700 underline" href="#content12">
                   Contact Us
                 </a>
                 ” section below.{' '}
@@ -1097,7 +1097,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 To exercise the above-mentioned rights, please send an email
                 with an enclosed copy of the frontside of your identity card to
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="mailto:info@virufy.org"
                 >
                   info@virufy.org
@@ -1135,7 +1135,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               If you are a parent or guardian and believe your child has
               uploaded personal information to the Services in violation of
               applicable law, you may contact us as described in the “
-              <a className="text-blue-500 underline" href="#content12">
+              <a className="text-blue-700 underline" href="#content12">
                 Contact Us
               </a>
               ” section below.
@@ -1170,7 +1170,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               information or to exercise your rights as detailed in this Privacy
               Notice, please contact us at{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="mailto:info@virufy.org"
               >
                 info@virufy.org
@@ -1188,7 +1188,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               This Supplemental Consumer Health Data Privacy Statement
               (“Consumer Health Data Privacy Statement”) supplements our{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://virufy.org/privacy_policy"
               >
                 Privacy Policy
@@ -1234,7 +1234,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               Because consumer health data is defined very broadly, many of the
               categories of personal information that we collect under our{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://virufy.org/privacy_policy"
               >
                 Privacy Policy
@@ -1281,7 +1281,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               health data we collect automatically when you use the Sites, and
               consumer health data from third-party sources, as described in our{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://virufy.org/privacy_policy"
               >
                 Privacy Policy
@@ -1294,12 +1294,12 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <p className="my-2">
               We collect and use consumer health data for the purposes and in
               the manner described in the “
-              <a className="text-blue-500 underline" href="#content3">
+              <a className="text-blue-700 underline" href="#content3">
                 How We Use Your Personal Information
               </a>
               ” section of our{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://virufy.org/privacy_policy"
               >
                 Privacy Policy
@@ -1453,7 +1453,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <p className="my-2">
               You may submit a request pursuant to any of these rights by
               contacting us as described in the “
-              <a className="text-blue-500 underline" href="#content12">
+              <a className="text-blue-700 underline" href="#content12">
                 Contact Us
               </a>
               ” section.
@@ -1470,7 +1470,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               such as if we are legally prevented from doing so. If we deny your
               request, you have the right to appeal that denial by contacting us
               as described in the “
-              <a className="text-blue-500 underline" href="#content12">
+              <a className="text-blue-700 underline" href="#content12">
                 Contact Us
               </a>
               ” section. We will process and respond to your appeal within the
@@ -1482,7 +1482,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               you may file a complaint with the Washington State Attorney
               General at{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://www.atg.wa.gov/file-complaint"
               >
                 www.atg.wa.gov/file-complaint
@@ -1512,20 +1512,20 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               This Consumer Health Data Privacy Authorization (“Authorization”)
               supplements Virufy’s (“Virufy”, “we,” “us,” or “our”){' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="https://virufy.org/privacy_policy"
               >
                 Privacy Policy
               </a>
               ,{' '}
               <a
-                className="text-blue-500 underline"
+                className="text-blue-700 underline"
                 href="http://www.openwellhealth.com"
               >
                 Supplemental Consumer Health Data Privacy Statement
               </a>
               , and the{' '}
-              <a className="text-blue-500 underline" href="https://virufy.org/">
+              <a className="text-blue-700 underline" href="https://virufy.org/">
                 www.virufy.org
               </a>{' '}
               cookie banner and applies only to “consumer health data” subject
@@ -1555,7 +1555,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               <li className="my-2">
                 <strong>Contact information for Virufy:</strong>{' '}
                 <a
-                  className="text-blue-500 underline"
+                  className="text-blue-700 underline"
                   href="mailto:info@virufy.org"
                 >
                   info@virufy.org
