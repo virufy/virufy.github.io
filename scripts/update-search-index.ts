@@ -717,6 +717,20 @@ async function parseDonate(lang: string) {
     }
   );
 
+  // Employer matching and volunteer grants
+  data.push({
+    id: `${lang}-donate-matching`,
+    lang,
+    title: content.matching.title,
+    content: `${content.matching.subtitle} ${content.matching.steps
+      .map(
+        (st: { title: string; description: string }) =>
+          `${st.title} ${st.description}`
+      )
+      .join(' ')}`,
+    url: baseUrl,
+  });
+
   // Banner (trust / transparency)
   data.push({
     id: `${lang}-donate-banner`,
