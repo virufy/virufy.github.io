@@ -3,10 +3,47 @@ import { type Footer } from '../types/footer';
 const footer: Footer = {
   cookiePolicy: {
     title: 'Cookie Policy',
-    lastUpdated: 'Last updated: November 12, 2026',
+    lastUpdated: 'Last updated: December 10, 2026',
     analyticsNotice:
-      'We use Google Analytics 4 only after you accept cookies. Google Signals and ad personalization are disabled. We honor Global Privacy Control (GPC) as a decline. We do not use Hotjar, Meta Pixel, X Pixel, or Google Ads tags.',
+      'We use Google Analytics 4 only after you accept cookies. Google Signals and ad personalization are disabled. We honor Global Privacy Control (GPC) as a decline until you make a choice, and you can change your choice at any time with the “Cookie settings” link in the footer. We use Hotjar only on the demo page and only after you accept. We do not use Meta Pixel, X Pixel, or Google Ads tags.',
     body: [
+      {
+        question: 'What this website uses',
+        answer: [
+          {
+            type: 'paragraph',
+            content: [{ type: 'text', text: 'This list was checked by loading every page of the website in a browser with no prior choice made. It is updated when the site changes.' }],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Strictly necessary (always on)' },
+              { type: 'text', text: ': “CookieConsent” (browser storage, first party, kept until you clear it) remembers your cookie choice. “lang-redirected” and “lang-redirect-code” (browser storage, first party, kept until you clear it) remember your language. The demo page stores “i18nextLng” and “predictionDisease” (browser storage, first party) for the same purpose. When an announcement pop-up is shown, a first-party cookie such as “world_lung_day_modal_closed” remembers that you closed it for 30 days.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Analytics, only after you accept' },
+              { type: 'text', text: ': Google Analytics 4 (Google LLC) sets the first-party cookies “_ga” and “_ga_ZV5G86ZDRG”, each kept for up to 2 years, and sends page views to Google. Google Signals and ad personalization are off. On the demo page (/demo) only, Hotjar (Hotjar Ltd.) also loads and sets the first-party cookies “_hjSessionUser_1878866” (1 year) and “_hjSession_1878866” (30 minutes). Choosing Reject, or withdrawing consent later, stops this and removes these cookies.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'Hosting statistics, no cookies' },
+              { type: 'text', text: ': our website host, Cloudflare, adds a small script (Cloudflare Web Analytics) that reports page load performance and visit counts to Cloudflare. It sets no cookies and is not used for advertising or to follow you across websites.' },
+            ],
+          },
+          {
+            type: 'list',
+            content: [
+              { type: 'bold', text: 'What we do not use' },
+              { type: 'text', text: ': advertising or marketing cookies, social media pixels, session replay tools, and embedded videos that set cookies. Fonts are served from this website, except on the demo page, which still loads Google Fonts from Google.' },
+            ],
+          },
+        ],
+      },
       {
         question: 'General',
         answer: [

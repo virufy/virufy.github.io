@@ -5,9 +5,11 @@ import { type Dispatch, type SetStateAction, useEffect, useState } from 'react';
 import { usei18n } from '../i18n';
 import FooterNavbar from './components/footer/FooterNavbar';
 import SellMyInformationModal from './components/footer/SellMyInformationModal';
+import { OPEN_COOKIE_SETTINGS_EVENT } from './components/ModalCookie';
 
 const Footer = ({ lang }: { lang: Locale }) => {
   const {
+    cookieModal,
     footer: {
       cookiePolicy,
       privacyPolicy,
@@ -22,7 +24,7 @@ const Footer = ({ lang }: { lang: Locale }) => {
   type FooterPrivacyLink =
     | {
         label: string;
-        showModal: Dispatch<SetStateAction<boolean>>;
+        showModal: Dispatch<SetStateAction<boolean>> | ((open: boolean) => void);
         endpoint?: never;
       }
     | { label: string; endpoint: string; showModal?: never };
@@ -31,6 +33,11 @@ const Footer = ({ lang }: { lang: Locale }) => {
     {
       label: cookiePolicy.title,
       endpoint: 'cookie-policy',
+    },
+    {
+      label: cookieModal.settingsLink,
+      showModal: () =>
+        window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS_EVENT)),
     },
     {
       label: privacyPolicy.title,
