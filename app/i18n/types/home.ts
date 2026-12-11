@@ -28,6 +28,14 @@ export interface homepage {
     cardtext: string[];
     cardsubtext: string[];
   };
+  validationSection: {
+    title: string;
+    subtitle: string;
+    cardtitle: string[];
+    cardtext: string[];
+    link: string;
+    note: string;
+  };
   section4: {
     title: string;
     icons: string[];

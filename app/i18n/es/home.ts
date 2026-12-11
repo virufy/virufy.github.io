@@ -55,6 +55,25 @@ const HomePage: homepage = {
       'Universidades e instituciones',
     ],
   },
+  validationSection: {
+    title: 'Validación Científica y Desarrollo Clínico',
+    subtitle:
+      'La tecnología de Virufy está en fase de investigación. Esto es lo que está en marcha y lo que debe ocurrir antes de compartir cualquier resultado de cribado con el público.',
+    cardtitle: [
+      'Recolección de datos: en curso',
+      'Validación clínica: lo siguiente',
+      'Requisitos regulatorios',
+      'Trabajo publicado',
+    ],
+    cardtext: [
+      'Nuestros modelos se entrenan con datos de más de 200,000 pacientes, procedentes de estudios clínicos con hospitales asociados, campañas de recolección por teléfono y conjuntos de datos públicos.',
+      'Se necesitan estudios clínicos para validar la IA en condiciones locales antes de publicar cualquier resultado predictivo.',
+      'La disponibilidad clínica dependerá de los requisitos regulatorios aplicables y de la evidencia que los respalde en cada jurisdicción.',
+      'Nuestra investigación se describe en artículos revisados por pares y preprints, y se ha concedido una patente en Estados Unidos.',
+    ],
+    link: 'Ver nuestras publicaciones',
+    note: 'Virufy no ha sido autorizado ni aprobado por ningún organismo regulador y no es una prueba médica.',
+  },
   section4: {
     title: 'Avanzando la Salud Global, Juntos.',
     subtitle:
