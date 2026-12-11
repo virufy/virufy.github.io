@@ -93,17 +93,19 @@ const AbuDhabiJune2025 = () => {
           </div>
           <div>
             <h1 className="font-bold">Key Moments</h1>
-            <li>
-              Closed-door workshop with DoH Abu Dhabi leadership on April 16.
-            </li>
-            <li>
-              U.S. Embassy reception with U.S. Ambassador to the U.A.E. Martina
-              Strong on April 14.
-            </li>
-            <li>
-              Visit to RAK Hospital and RAKMHSU for clinical research talks on
-              April 18.
-            </li>
+            <ul>
+              <li>
+                Closed-door workshop with DoH Abu Dhabi leadership on April 16.
+              </li>
+              <li>
+                U.S. Embassy reception with U.S. Ambassador to the U.A.E.
+                Martina Strong on April 14.
+              </li>
+              <li>
+                Visit to RAK Hospital and RAKMHSU for clinical research talks on
+                April 18.
+              </li>
+            </ul>
           </div>
           <div>
             <p>

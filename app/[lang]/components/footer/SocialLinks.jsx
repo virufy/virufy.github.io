@@ -11,11 +11,11 @@ import Link from 'next/link';
 
 export default function SocialLinks({ lang }) {
   return (
-    <div className="mt-6 flex items-center justify-center gap-3 lg:mt-5 lg:gap-2">
+    <div className="mt-6 flex items-center justify-center gap-[3px] lg:mt-5 lg:gap-0">
       <Link
         target="_blank"
         href="https://www.linkedin.com/company/virufy/"
-        className="lg:hidden"
+        className="flex min-h-[24px] min-w-[24px] items-center justify-center lg:hidden"
       >
         <ExportedImage
           src={LinkedInIconColor}
@@ -28,7 +28,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href={lang === 'ja' ? 'https://x.com/virufy_japan' : 'https://x.com/VirufyOrg'}
-        className="lg:hidden"
+        className="flex min-h-[24px] min-w-[24px] items-center justify-center lg:hidden"
       >
         <ExportedImage
           src={XIconColor}
@@ -41,7 +41,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.instagram.com/virufy/"
-        className="lg:hidden"
+        className="flex min-h-[24px] min-w-[24px] items-center justify-center lg:hidden"
       >
         <ExportedImage
           src={InstagramIconColor}
@@ -54,7 +54,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.tiktok.com/@virufy"
-        className="lg:hidden"
+        className="flex min-h-[24px] min-w-[24px] items-center justify-center lg:hidden"
       >
         <ExportedImage
           src={TikTokIconColor}
@@ -67,7 +67,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.youtube.com/@virufy1993"
-        className={lang === 'en' || lang === 'ar' ? 'flex lg:hidden' : 'hidden'}
+        className={lang === 'en' || lang === 'ar' ? 'flex min-h-[24px] min-w-[24px] items-center justify-center lg:hidden' : 'hidden'}
       >
         <ExportedImage
           src={YouTubeIconColor}
@@ -80,7 +80,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.linkedin.com/company/virufy/"
-        className="hidden lg:flex"
+        className="hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex"
       >
         <ExportedImage
           src={LinkedInIconColor}
@@ -93,7 +93,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://x.com/virufy_japan"
-        className={lang === 'ja' ? 'hidden lg:flex' : 'hidden'}
+        className={lang === 'ja' ? 'hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex' : 'hidden'}
       >
         <ExportedImage
           src={XIconColor}
@@ -106,7 +106,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://x.com/VirufyOrg"
-        className={lang != 'ja' ? 'hidden lg:flex' : 'hidden'}
+        className={lang != 'ja' ? 'hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex' : 'hidden'}
       >
         <ExportedImage
           src={XIconColor}
@@ -119,7 +119,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.instagram.com/virufy/"
-        className="hidden lg:flex"
+        className="hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex"
       >
         <ExportedImage
           src={InstagramIconColor}
@@ -132,7 +132,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.tiktok.com/@virufy"
-        className="hidden lg:flex"
+        className="hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex"
       >
         <ExportedImage
           src={TikTokIconColor}
@@ -145,7 +145,7 @@ export default function SocialLinks({ lang }) {
       <Link
         target="_blank"
         href="https://www.youtube.com/@virufy1993"
-        className={lang === 'en' || lang === 'ar' ? 'hidden lg:flex' : 'hidden'}
+        className={lang === 'en' || lang === 'ar' ? 'hidden min-h-[24px] min-w-[24px] items-center justify-center lg:flex' : 'hidden'}
       >
         <ExportedImage
           src={YouTubeIconColor}

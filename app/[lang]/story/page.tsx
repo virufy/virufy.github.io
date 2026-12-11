@@ -112,7 +112,7 @@ const SevenSupporters = ({
                   <div className="pointer-events-none absolute bottom-0 left-0 h-24 w-full bg-gradient-to-t from-white to-transparent md:hidden" />
                   <button
                     onClick={() => setOpen(!open)}
-                    className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 items-center rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-500 shadow-sm transition hover:bg-gray-100 md:hidden"
+                    className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 items-center rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-700 shadow-sm transition hover:bg-gray-100 md:hidden"
                   >
                     {open ? 'See Less ▲' : 'Read More ▼'}
                   </button>

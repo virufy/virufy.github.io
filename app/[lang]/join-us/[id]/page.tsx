@@ -280,9 +280,9 @@ const JobDetailPage = ({
                     />
                   </div>
                 </div>
-                <div className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
+                <ul className="m-0 mb-[30px] mt-[30px] flex w-full flex-col px-12 text-start">
                   {renderQuestions(questions)}
-                </div>
+                </ul>
               </>
             )}
             <div className="mb-4 flex w-full px-12">

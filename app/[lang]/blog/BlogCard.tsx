@@ -51,13 +51,13 @@ export default function BlogCard({
             className="object-cover transition duration-500 group-hover:scale-[1.025]"
             unoptimized
           />
-          <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-medium text-[#168aad] shadow-sm sm:left-4 sm:top-4">
+          <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-medium text-[#127a99] shadow-sm sm:left-4 sm:top-4">
             {category}
           </span>
         </div>
         <div className="flex flex-1 flex-col px-4 py-4 sm:px-5 sm:py-5">
           {post.date && (
-            <p className="text-xs font-medium text-[#168aad] sm:text-sm">{post.date}</p>
+            <p className="text-xs font-medium text-[#127a99] sm:text-sm">{post.date}</p>
           )}
           <h2 className="mt-2 text-base font-semibold leading-[1.2] text-[#202124] sm:text-lg">
             {post.title}
