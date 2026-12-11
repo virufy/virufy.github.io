@@ -10,6 +10,16 @@ columns:
 `summary`, `responsibilities`, `qualifications`, `desired_skills`, `questions`,
 `hiring_manager`.
 
+Optional translation columns can follow at the far right, named
+`<column>_<lang>` for `ja`, `es` and `ar`, for example `title_ja`,
+`summary_es` or `responsibilities_ar`. Any of `title`, `detail_title`,
+`category`, `location`, `commitment`, `summary`, `responsibilities`,
+`qualifications`, `desired_skills` and `questions` can have one. A filled cell
+is used on that language's pages, with the same ` | ` list separator. A blank
+cell reuses an existing reviewed translation of the same English text, else
+shows English and lists the role in `TRANSLATION_TODO.md`. A role leaves the
+TODO once every field has a translation in every language.
+
 `id` and `hiring_manager` are optional columns. Keep existing US numeric IDs to
 preserve their URLs. A blank ID generates a lowercase region-prefixed title slug,
 for example `uae-executive-intern`. IDs must be unique across all tabs, including
