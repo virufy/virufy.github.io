@@ -79,7 +79,7 @@ export default function DonateModal({
 
               {/* GoFundMe Button */}
               <button
-                className="mb-1 mr-1 flex w-[270px] justify-center rounded-3xl bg-white px-6 py-[0.8rem] outline-none transition-all duration-150 ease-linear hover:bg-gray-300 md:w-[450px]"
+                className="mb-1 mr-1 flex w-[270px] justify-center rounded-3xl bg-white/70 px-6 py-2 outline-none transition-all duration-150 ease-linear hover:bg-gray-300 md:w-[450px]"
                 type="button"
                 onClick={() =>
                   handleDonationClick(

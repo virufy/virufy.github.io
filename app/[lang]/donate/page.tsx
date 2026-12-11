@@ -27,7 +27,15 @@ const unoptimized = process.env.NODE_ENV !== 'production';
 
 const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {
-    donate: { introSection, impactSection, pillars, donateOptions, banner },
+    donate: {
+      introSection,
+      impactSection,
+      pillars,
+      donateOptions,
+      banner,
+      matching,
+      legal,
+    },
   } = usei18n(lang);
 
   return (
@@ -143,6 +151,55 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
                     </div>
                   </SevenInfoCard>
                 ))}
+              </div>
+
+              <p className="mt-6 text-center text-sm text-gray-600">
+                {donateOptions.alternative.text}{' '}
+                <Link
+                  href={donateOptions.alternative.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-gray-800"
+                >
+                  {donateOptions.alternative.linkText}
+                </Link>
+              </p>
+
+              <div className="mt-24">
+                <SevenSectionHeader
+                  title={matching.title}
+                  subtitle={matching.subtitle}
+                />
+                <div className="my-12 grid gap-6 md:grid-cols-2">
+                  {matching.steps.map((step, idx) => (
+                    <SevenInfoCard
+                      key={idx}
+                      title={step.title}
+                      text={step.description}
+                    />
+                  ))}
+                </div>
+                <p className="text-center text-sm text-gray-600">
+                  {matching.programs} {matching.note}
+                </p>
+              </div>
+
+              <div className="mt-16 rounded-2xl border border-[#bcc7d4] bg-white p-6 text-center shadow-xl">
+                <h3 className="mb-2 text-xl font-medium text-black">
+                  {legal.title}
+                </h3>
+                <p className={ColorProps.textGray}>{legal.legalName}</p>
+                <p className={ColorProps.textGray}>
+                  {legal.einLabel}: {legal.ein}
+                </p>
+                <Link
+                  href={legal.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm underline hover:text-gray-800"
+                >
+                  {legal.sourceText}
+                </Link>
               </div>
             </div>
           </section>
