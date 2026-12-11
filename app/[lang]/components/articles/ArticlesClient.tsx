@@ -2,48 +2,52 @@
 
 import { useState, useMemo } from 'react';
 import { type Locale } from '@/i18n-config';
+import type { SevenNewsPage } from '@/app/i18n/types/news';
 import ExportedImage from 'next-image-export-optimizer';
 import { basePath } from '@/next.config.mjs';
 import NewsCard from './NewsCard';
-import ActionBanner from '../components/ActionBanner';
-import FilterSortControls from '../components/FilterSortControls';
+import ActionBanner from '../ActionBanner';
+import FilterSortControls from '../FilterSortControls';
 import Link from 'next/link';
-import type { PublicationsPage } from '@/app/i18n/types/publications';
 
 type Props = {
   params: { lang: Locale };
-  content: PublicationsPage;
+  content: SevenNewsPage;
+  section: 'news' | 'publications';
 };
 
 const unoptimized = process.env.NODE_ENV !== 'production';
 
-// Helper to extract year from date strings like "October 2025", "February 2023", "2020"
-const extractYear = (dateStr: string): number => {
-  const match = dateStr.match(/\b(19|20)\d{2}\b/);
+// Preserve each section's existing year source, including localized date strings.
+const getYear = (
+  card: SevenNewsPage['newsCards'][number],
+  section: Props['section']
+) => {
+  if (section === 'news') return card.year;
+  const match = card.date.match(/\b(19|20)\d{2}\b/);
   return match ? parseInt(match[0], 10) : 0;
 };
 
-const SevenPublicationsClient = ({ content, params }: Props) => {
+const ArticlesClient = ({ content, params, section }: Props) => {
   const heroTitleWords = useMemo(() => {
     const words = content.hero.title.trim().split(/\s+/);
     return words.filter(Boolean);
   }, [content.hero.title]);
 
   const newsCards = useMemo(
-    () =>
-      content.newsCards.filter((card) => card.contentType === 'publications'),
-    [content.newsCards]
+    () => content.newsCards.filter((card) => card.contentType === section),
+    [content.newsCards, section]
   );
 
   // Extract unique years from newsCards
   const years = useMemo(() => {
     const yearSet = new Set<number>();
     newsCards.forEach((card) => {
-      const year = extractYear(card.date);
+      const year = getYear(card, section);
       if (year) yearSet.add(year);
     });
     return Array.from(yearSet).sort((a, b) => b - a);
-  }, [newsCards]);
+  }, [newsCards, section]);
 
   // Filter & sort state
   const [selectedYear, setSelectedYear] = useState<number | 'all'>('all');
@@ -55,17 +59,19 @@ const SevenPublicationsClient = ({ content, params }: Props) => {
 
     // Filter by year
     if (selectedYear !== 'all') {
-      result = result.filter((card) => extractYear(card.date) === selectedYear);
+      result = result.filter((card) => getYear(card, section) === selectedYear);
     }
 
-    // Keep the canonical newest-first order from the translated data files,
-    // as the news page does, so dates written in any script sort the same.
+    // Keep the canonical order from the translated data files so every locale
+    // shows the same sequence, including dates in different scripts.
     return sortBy === 'newest' ? result : result.reverse();
-  }, [newsCards, selectedYear, sortBy]);
+  }, [newsCards, selectedYear, sortBy, section]);
 
   return (
     <main>
-      <section className="relative w-full md:shadow-xl">
+      <section
+        className={`relative w-full ${section === 'news' ? 'shadow-xl' : 'md:shadow-xl'}`}
+      >
         <div className="absolute left-0 top-0 h-full w-full overflow-hidden">
           <ExportedImage
             src={content.hero.bgImage}
@@ -116,7 +122,7 @@ const SevenPublicationsClient = ({ content, params }: Props) => {
           <div className="mt-8 flex flex-wrap justify-center gap-2">
             <div className="inline-flex rounded-full border border-gray-300 bg-white p-2 shadow-[0_8px_20px_-4px_rgba(0,0,0,0.15)] ring-gray-200">
               {content.pillSelector.options.map((option) => {
-                const isActive = option.id === 'publications';
+                const isActive = option.id === section;
                 const baseClasses =
                   'font-inter rounded-full px-6 py-3 text-base font-medium leading-[24px] tracking-[-0.31px] transition';
 
@@ -132,12 +138,12 @@ const SevenPublicationsClient = ({ content, params }: Props) => {
                 }
                 // Map option.id to the correct URL
                 let href = '';
-                if (option.id === 'news') {
-                  href = `/${params.lang}/news/`;
+                if (option.id === 'publications' || option.id === 'news') {
+                  href = `/${params.lang}/${option.id}/`;
                 } else if (option.id === 'blogs') {
                   href = `/${params.lang}/blog/`;
                 } else {
-                  href = `/${params.lang}/publications/${option.id}`; // fallback
+                  href = `/${params.lang}/${section}/${option.id}`;
                 }
 
                 return (
@@ -194,11 +200,11 @@ const SevenPublicationsClient = ({ content, params }: Props) => {
           title={content.section5.title}
           text={content.section5.text}
           buttonText={content.section5.button}
-          page="/en/join-us/"
+          page={section === 'news' ? `/${params.lang}/join-us/` : '/en/join-us/'}
         />
       </section>
     </main>
   );
 };
 
-export default SevenPublicationsClient;
+export default ArticlesClient;

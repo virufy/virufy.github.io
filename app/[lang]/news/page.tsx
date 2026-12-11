@@ -1,14 +1,5 @@
 import { pageMetadata } from '@/app/i18n/metadata';
-
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
-}) {
-  return pageMetadata(params.lang, 'news');
-}
-
-import SevenNewsClient from './SevenNewsClient';
+import ArticlesClient from '../components/articles/ArticlesClient';
 import { type Locale } from '@/i18n-config';
 import enNewsContent from '@/app/i18n/en/news';
 import esNewsContent from '@/app/i18n/es/news';
@@ -22,9 +13,16 @@ const newsContentMap: Record<Locale, typeof enNewsContent> = {
   ar: arNewsContent,
 };
 
+export function generateMetadata({ params }: { params: { lang: Locale } }) {
+  return pageMetadata(params.lang, 'news');
+}
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (
-    <SevenNewsClient params={params} content={newsContentMap[params.lang]} />
+    <ArticlesClient
+      section="news"
+      params={params}
+      content={newsContentMap[params.lang]}
+    />
   );
 }
