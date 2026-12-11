@@ -334,7 +334,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'قائد الموارد البشرية',
           remote: 'بعيد',
           id: 'us-hr-lead',
           region: 'US',
@@ -586,29 +586,6 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'جمع التبرعات',
-      positions: [
-        {
-          title: 'الكاتب غرانت',
-          remote: 'بعيد',
-          id: 27,
-          region: 'US',
-        },
-        {
-          title: 'الكاتب غرانت',
-          remote: 'عن بُعد أو دبي، الإمارات',
-          id: 'uae-grant-writer',
-          region: 'UAE',
-        },
-        {
-          title: 'الكاتب غرانت',
-          remote: 'عن بُعد أو اليابان',
-          id: 'jp-grant-writer',
-          region: 'JP',
-        },
-      ],
-    },
-    {
       category: 'التسويق',
       positions: [
         {
@@ -616,6 +593,23 @@ const jobListing: JobListing = {
           remote: 'بعيد',
           id: 'us-marketing-associate',
           region: 'US',
+        },
+      ],
+    },
+    {
+      category: 'جمع التبرعات',
+      positions: [
+        {
+          title: 'كاتب منح',
+          remote: 'عن بُعد أو دبي، الإمارات',
+          id: 'uae-grant-writer',
+          region: 'UAE',
+        },
+        {
+          title: 'كاتب منح',
+          remote: 'عن بُعد أو اليابان',
+          id: 'jp-grant-writer',
+          region: 'JP',
         },
       ],
     },

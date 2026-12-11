@@ -334,7 +334,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'HRリード',
           remote: 'リモート勤務',
           id: 'us-hr-lead',
           region: 'US',
@@ -586,14 +586,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: '資金調達',
+      category: 'マーケティング',
       positions: [
         {
-          title: '助成金ライター',
+          title: 'マーケティング担当者',
           remote: 'リモート勤務',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: '資金調達',
+      positions: [
         {
           title: '助成金ライター',
           remote: 'リモートまたはUAE・ドバイ',
@@ -605,17 +610,6 @@ const jobListing: JobListing = {
           remote: 'リモートまたは日本',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'マーケティング',
-      positions: [
-        {
-          title: 'マーケティング担当者',
-          remote: 'リモート勤務',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },
