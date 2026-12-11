@@ -586,14 +586,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Fundraising',
+      category: 'Marketing',
       positions: [
         {
-          title: 'Grant Writer',
+          title: 'Marketing Associate',
           remote: 'Remote',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: 'Fundraising',
+      positions: [
         {
           title: 'Grant Writer',
           remote: 'Remote or Dubai, UAE',
@@ -605,17 +610,6 @@ const jobListing: JobListing = {
           remote: 'Remote or Japan',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'Marketing',
-      positions: [
-        {
-          title: 'Marketing Associate',
-          remote: 'Remote',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },

@@ -781,28 +781,6 @@ const jobDetails: JobDetails = {
     ],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
-  '27': {
-    title: 'Grant Writer',
-    description:
-      'Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.',
-    region: 'US',
-    hours: ['Minimum 5 hours per week (flexible).'],
-    responsibilities: [
-      'Research potential funding sources and grant opportunities.',
-      'Write, edit, and submit grant proposals.',
-      'Collaborate with program staff to gather necessary information and data.',
-      'Track grant submissions and manage deadlines.',
-      'Clinical experience is a plus.',
-    ],
-    minQualifications: [
-      'Excellent writing, communication, and organizational skills.',
-      'Familiarity with health technology or related fields is a plus.',
-      'Ability to work independently and as part of a team.',
-      'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
-    ],
-    desiredSkills: [],
-    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
-  },
   'us-executive-intern': {
     title: 'Executive Intern',
     description:
@@ -1748,17 +1726,14 @@ const jobDetails: JobDetails = {
     region: 'UAE',
     hours: ['Minimum 5 hours per week (flexible).'],
     responsibilities: [
-      'Research potential funding sources and grant opportunities.',
-      'Write, edit, and submit grant proposals.',
-      'Collaborate with program staff to gather necessary information and data.',
-      'Track grant submissions and manage deadlines.',
+      'Prepare detailed documents on open RFAs and funding opportunities.',
+      'Search relevant scientific literature specific to each grant\'s scope, prepare applications and compile bibliographies.',
       'Clinical experience is a plus.',
     ],
     minQualifications: [
       'Excellent writing, communication, and organizational skills.',
       'Familiarity with health technology or related fields is a plus.',
       'Ability to work independently and as part of a team.',
-      'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
     ],
     desiredSkills: [],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
@@ -2564,17 +2539,14 @@ const jobDetails: JobDetails = {
     region: 'JP',
     hours: ['Minimum 5 hours per week (flexible).'],
     responsibilities: [
-      'Research potential funding sources and grant opportunities.',
-      'Write, edit, and submit grant proposals.',
-      'Collaborate with program staff to gather necessary information and data.',
-      'Track grant submissions and manage deadlines.',
+      'Prepare detailed documents on open RFAs and funding opportunities.',
+      'Search relevant scientific literature specific to each grant\'s scope, prepare applications and compile bibliographies.',
       'Clinical experience is a plus.',
     ],
     minQualifications: [
       'Excellent writing, communication, and organizational skills.',
       'Familiarity with health technology or related fields is a plus.',
       'Ability to work independently and as part of a team.',
-      'Experience is not necessary; enthusiasm and willingness to learn are encouraged.',
     ],
     desiredSkills: [],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],

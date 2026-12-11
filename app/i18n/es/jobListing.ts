@@ -335,7 +335,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'Líder de Recursos Humanos',
           remote: 'Remoto',
           id: 'us-hr-lead',
           region: 'US',
@@ -587,14 +587,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Recaudación de fondos',
+      category: 'Marketing',
       positions: [
         {
-          title: 'Redactor/a de Subvenciones',
+          title: 'Asistente de marketing',
           remote: 'Remoto',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: 'Recaudación de fondos',
+      positions: [
         {
           title: 'Redactor/a de Subvenciones',
           remote: 'Remoto o Dubái, EAU',
@@ -606,17 +611,6 @@ const jobListing: JobListing = {
           remote: 'Remoto o Japón',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'Marketing',
-      positions: [
-        {
-          title: 'Asistente de marketing',
-          remote: 'Remoto',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },
