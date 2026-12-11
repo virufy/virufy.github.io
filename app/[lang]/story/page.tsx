@@ -28,6 +28,7 @@ const SevenSupporters = ({
             src="/images/sevenwho-we-are/HeroBG.png"
             alt=""
             fill
+            priority
             className=""
           />
           <div className="pointer-events-none absolute bottom-0 left-0 h-64 w-full bg-gradient-to-t from-[#F3F8FF] via-[#F3F8FF]/80 to-transparent" />

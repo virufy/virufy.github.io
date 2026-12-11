@@ -82,6 +82,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/HeroBG.png"
             alt=""
             fill
+            priority
             className="object-contain object-cover object-center"
           />
         </div>
@@ -192,7 +193,6 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/YourHealthBG.png"
             alt=""
             fill
-            priority
             className="object-contain object-cover object-center"
           />
         </div>
@@ -280,7 +280,6 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/MapBG.png"
             alt=""
             fill
-            priority
             className="object-contain object-cover object-center"
           />
         </div>

@@ -16,8 +16,9 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
         <div className="absolute inset-0 -my-12 flex h-[600px] overflow-hidden md:my-0">
           <ExportedImage
             src="/images/sevensupporters/HeroBG.png"
-            alt="Your health background"
+            alt=""
             fill
+            priority
             className=""
           />
         </div>
@@ -71,7 +72,6 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
                       alt={alt}
                       basePath={basePath}
                       fill
-                      priority
                       unoptimized={unoptimized}
                       className="h-full w-full rounded-xl border border-2 object-contain p-2 shadow shadow-lg md:rounded-3xl"
                     />
