@@ -1,5 +1,5 @@
 import { pageMetadata } from '@/app/i18n/metadata';
-
+import Link from 'next/link';
 export function generateMetadata({ params }: { params: { lang: Locale } }) {
   return pageMetadata(params.lang, 'donate');
 }
