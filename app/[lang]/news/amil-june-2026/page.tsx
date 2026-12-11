@@ -15,14 +15,14 @@ export default function AmilJune2026({
     <div className="relative flex justify-center bg-white pt-24 text-[#111827]">
       <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
         <div>
-          <h2>
+          <p>
             <strong>Fukui, Japan</strong> June 2026
-          </h2>
+          </p>
 
-          <h3 className="font-bold">
+          <h1 className="font-bold">
             From Silicon Valley to the Classroom: My First Lecture at the
             University of Fukui
-          </h3>
+          </h1>
 
           <a
             className="underline"
@@ -59,7 +59,7 @@ export default function AmilJune2026({
         </div>
 
         <div>
-          <h1 className="font-bold">Three Takeaways from the Data</h1>
+          <h2 className="font-bold">Three Takeaways from the Data</h2>
           <ul className="list-disc pl-6">
             <li>
               {
@@ -90,7 +90,7 @@ export default function AmilJune2026({
         </div>
 
         <div>
-          <h1 className="font-bold">Opportunities</h1>
+          <h2 className="font-bold">Opportunities</h2>
           <ul className="list-disc pl-6">
             <li>
               Join our lab (Master&apos;s or PhD, Apr 2027 intake):

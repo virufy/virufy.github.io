@@ -1180,10 +1180,10 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
           </section>
 
           <section aria-labelledby="def-personal-info">
-            <h1 id="content13" className="text-center font-bold">
+            <h2 id="content13" className="text-center font-bold">
               ANNEX A<br></br>SUPPLEMENTAL CONSUMER HEALTH DATA PRIVACY
               STATEMENT
-            </h1>
+            </h2>
             <p className="my-2">
               This Supplemental Consumer Health Data Privacy Statement
               (“Consumer Health Data Privacy Statement”) supplements our{' '}
@@ -1209,7 +1209,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               the meaning set forth in those laws to the extent such laws are
               applicable.
             </p>
-            <h1 className="font-bold">CONSUMER HEALTH DATA WE COLLECT</h1>
+            <h3 className="font-bold">CONSUMER HEALTH DATA WE COLLECT</h3>
             <p className="my-2">
               Under the MHMDA, “consumer health data” is defined as “personal
               information that is linked or reasonably linkable to a consumer
@@ -1275,7 +1275,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 related to the above or other consumer health data.
               </li>
             </ul>
-            <h1 className="my-2 font-bold">SOURCES OF CONSUMER HEALTH DATA</h1>
+            <h3 className="my-2 font-bold">SOURCES OF CONSUMER HEALTH DATA</h3>
             <p>
               We collect consumer health data that you provide to us, consumer
               health data we collect automatically when you use the Sites, and
@@ -1288,9 +1288,9 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               </a>{' '}
               and below.
             </p>
-            <h1 className="my-2 font-bold">
+            <h3 className="my-2 font-bold">
               WHY WE COLLECT AND USE CONSUMER HEALTH DATA
-            </h1>
+            </h3>
             <p className="my-2">
               We collect and use consumer health data for the purposes and in
               the manner described in the “
@@ -1322,7 +1322,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               We may also use consumer health data for other purposes for which
               we give you choices and/or obtain your consent as required by law.
             </p>
-            <h1 className="my-2 font-bold">SHARING OF CONSUMER HEALTH DATA</h1>
+            <h3 className="my-2 font-bold">SHARING OF CONSUMER HEALTH DATA</h3>
             <p className="my-2">
               We may share each of the categories of consumer health data
               described above for the purposes described above and in the “How
@@ -1386,7 +1386,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               prosecute those responsible for any action that is illegal under
               applicable state or federal law.
             </p>
-            <h1 className="my-2 font-bold">HOW TO EXERCISE YOUR RIGHTS</h1>
+            <h3 className="my-2 font-bold">HOW TO EXERCISE YOUR RIGHTS</h3>
             <p className="my-2">
               The CTDPA, MHMDA, and NVCHDPL provide consumers with certain
               rights with respect to consumer health data.
@@ -1490,9 +1490,9 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               .
             </p>
 
-            <h1 className="my-2 font-bold">
+            <h3 className="my-2 font-bold">
               CHANGES TO OUR CONSUMER HEALTH DATA PRIVACY STATEMENT
-            </h1>
+            </h3>
 
             <p className="my-2">
               We may update this Consumer Health Data Privacy Statement from
@@ -1505,9 +1505,9 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
           </section>
 
           <section aria-labelledby="def-personal-info">
-            <h1 id="content14" className="text-center font-bold">
+            <h2 id="content14" className="text-center font-bold">
               ANNEX B<br></br>CONSUMER HEALTH DATA AUTHORIZATION
-            </h1>
+            </h2>
             <p className="my-2">
               This Consumer Health Data Privacy Authorization (“Authorization”)
               supplements Virufy’s (“Virufy”, “we,” “us,” or “our”){' '}

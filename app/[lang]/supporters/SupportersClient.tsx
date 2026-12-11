@@ -35,7 +35,7 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
               &nbsp;
               {introSection.tag}
             </div>
-            <div className="text-gray-700">
+            <h1 className="text-gray-700">
               {introSection.title.map((p, i) => (
                 <span
                   key={i}
@@ -44,11 +44,11 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   {p + ' '}
                 </span>
               ))}
-            </div>
+            </h1>
             <div className="mx-auto">
-              <h2 className="px-6 pt-10 text-center text-lg font-normal text-gray-700 md:mb-6 md:px-0 md:text-xl lg:w-[1000px]">
+              <p className="px-6 pt-10 text-center text-lg font-normal text-gray-700 md:mb-6 md:px-0 md:text-xl lg:w-[1000px]">
                 {introSection.text}
-              </h2>
+              </p>
             </div>
           </div>
         </section>

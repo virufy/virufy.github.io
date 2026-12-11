@@ -14,11 +14,11 @@ const BetaAppRelease2023 = () => {
       <div className="relative flex justify-center bg-gradient-to-b from-black to-[#4064AD] pt-24 text-white">
         <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
           <div>
-            <h2 className="uppercase">For Immediate Release</h2>
-            <h3>
+            <p className="uppercase">For Immediate Release</p>
+            <h1>
               Virufy Beta App Launched in Colombia, Providing At-Home COVID-19
               Detection to 4,500 Users
-            </h3>
+            </h1>
           </div>
           <div>
             <p>
@@ -50,7 +50,7 @@ const BetaAppRelease2023 = () => {
             </p>
           </div>
           <div>
-            <h4 className="font-bold">About Virufy:</h4>
+            <h2 className="font-bold">About Virufy:</h2>
             <p>
               Virufy is a robust 501(c)(3) nonprofit company with 250
               volunteers/staff and 50 partner organizations including AWS,
@@ -63,7 +63,7 @@ const BetaAppRelease2023 = () => {
           </div>
 
           <div>
-            <h4 className="font-bold">Contact:</h4>
+            <h2 className="font-bold">Contact:</h2>
             <div>Gabriela Sonsino</div>
             <div>Global Marketing Director</div>
             <a
