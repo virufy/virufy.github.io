@@ -53,19 +53,24 @@ const story: Story = {
   section4: {
     title: 'Our Impact at a Glance',
     subtitle:
-      "Building the world's largest open cough audio dataset to advance respiratory health research globally.",
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+      'Building a large, diverse respiratory sound dataset to advance respiratory health research globally.',
+    cardtitle: [
+      '200,000+',
+      '1,300+',
+      '9+',
+      '50+',
+    ],
     cardtext: [
-      'Cough Samples Collected',
-      'Countries Reached',
-      'Active Volunteers',
-      'Research Partners',
+      'Patients in Our Training Data',
+      'Volunteers Since 2020',
+      'Countries Where Volunteers Are Based',
+      'Universities Represented',
     ],
     cardsubtext: [
-      'Contributing to global research',
-      'Building a truly global dataset',
-      'Student and researchers',
-      'Universities and institutions',
+      'Clinical studies, phone-based campaigns and public datasets',
+      'Engineering, research and operations',
+      'Volunteers on 4 continents',
+      'Among our volunteers',
     ],
   },
   banner: {

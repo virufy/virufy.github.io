@@ -167,7 +167,7 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
 
     <h2>How Virufy Is Working on This</h2>
     <p>
-      250,000+ patients enrolled in clinical studies across 5 countries.
+      Models trained on data from 200,000+ patients.
     </p>
     <p>
       Virufy is a nonprofit developing AI-powered respiratory screening technology. The team is currently in the data collection phase, gathering cough recordings from contributors worldwide to train and validate detection models across a diverse global population. Clinical and government approvals are required before a screening tool can be deployed.
@@ -325,7 +325,7 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
 
     <h2>Where Virufy Is in This Work</h2>
     <p>
-      Virufy is a nonprofit developing AI-powered respiratory screening technology grounded in this science. The organization is currently in the data collection phase, building one of the largest crowdsourced respiratory datasets in the world by gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Over 250,000 patients have been enrolled across clinical studies in five countries.
+      Virufy is a nonprofit developing AI-powered respiratory screening technology grounded in this science. The organization is currently in the data collection phase, building a large, diverse respiratory sound dataset by gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Virufy's models are trained on data from 200,000+ patients.
     </p>
 
     <p>
@@ -403,7 +403,7 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
     </p>
 
     <p>
-      The organization is currently in the data collection phase, gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Over 250,000 patients have been enrolled across clinical studies in five countries. The goal is a free screening tool that performs as reliably for a patient in a rural community as it does in a well-resourced urban clinic. Clinical and regulatory approvals are required before any tool can be deployed, and that process is underway.
+      The organization is currently in the data collection phase, gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Virufy's models are trained on data from 200,000+ patients. The goal is a free screening tool that performs as reliably for a patient in a rural community as it does in a well-resourced urban clinic. Clinical and regulatory approvals are required before any tool can be deployed, and that process is underway.
     </p>
 
     <p>
@@ -498,7 +498,7 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
     <h2>How Virufy Is Working Toward This</h2>
 
     <p>
-      Virufy is a nonprofit developing AI-powered respiratory screening technology with the explicit goal of making it free and accessible to everyone, including the communities that commercial health technology rarely prioritizes. The organization is currently in the data collection phase, gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Over 250,000 patients have been enrolled across clinical studies in five countries.
+      Virufy is a nonprofit developing AI-powered respiratory screening technology with the explicit goal of making it free and accessible to everyone, including the communities that commercial health technology rarely prioritizes. The organization is currently in the data collection phase, gathering cough and breathing recordings from contributors across diverse geographies, ages, and health profiles. Virufy's models are trained on data from 200,000+ patients.
     </p>
 
     <p>
@@ -602,7 +602,7 @@ export const blogPosts: I18nData['blogPosts']['blogPosts'] = {
     <h2>Where Virufy Is in This Work</h2>
 
     <p>
-      Virufy is a nonprofit currently building a globally representative respiratory sound dataset to address exactly this gap. Over 250,000 patients have been enrolled across clinical studies in five countries. The focus is on geographic and demographic diversity as the prerequisite for a generalizable model. Clinical and regulatory validation is required before deployment and is underway in parallel with data collection.
+      Virufy is a nonprofit currently building a globally representative respiratory sound dataset to address exactly this gap. Virufy's models are trained on data from 200,000+ patients. The focus is on geographic and demographic diversity as the prerequisite for a generalizable model. Clinical and regulatory validation is required before deployment and is underway in parallel with data collection.
     </p>
 
     <h2>Near-Term Research Directions</h2>

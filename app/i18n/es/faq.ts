@@ -164,7 +164,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos recolectado grandes volúmenes de datos, superando los 250,000 pacientes, y con la ayuda de IA estamos construyendo la solución. No hay fecha límite, y siempre damos la bienvenida a socios que puedan proporcionar financiamiento de subvenciones, servicios voluntarios y recolección de datos clínicos.',
+                  text: 'Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos entrenado nuestros modelos con datos de más de 200,000 pacientes y, con la ayuda de IA, estamos construyendo la solución. No hay fecha límite, y siempre damos la bienvenida a socios que puedan proporcionar financiamiento de subvenciones, servicios voluntarios y recolección de datos clínicos.',
                 },
               ],
             },
@@ -226,7 +226,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, incluidos de Harvard y Stanford, hemos inscrito a más de 250,000 pacientes en nuestros estudios clínicos en 5 países. Para recopilar directamente de los usuarios, dedicamos importantes esfuerzos con abogados expertos pro bono para garantizar el cumplimiento de las leyes de privacidad de datos, incluidas la LGPD, GDPR y CCPA. Como se describe en nuestro artículo de investigación, algunas de las dificultades que encontramos al procesar los datos incluyeron ruidos de fondo excesivos y grabaciones incorrectas de tos enviadas por los usuarios, lo que requirió que los desarrolladores de IA limpiaran manualmente las muestras de audio antes de entrenar los modelos de IA.',
+                  text: 'El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, incluidos de Harvard y Stanford, nuestros modelos se entrenan con datos de más de 200,000 pacientes, procedentes de estudios clínicos con hospitales asociados, campañas de recolección por teléfono y conjuntos de datos públicos. Para recopilar directamente de los usuarios, dedicamos importantes esfuerzos con abogados expertos pro bono para garantizar el cumplimiento de las leyes de privacidad de datos, incluidas la LGPD, GDPR y CCPA. Como se describe en nuestro artículo de investigación, algunas de las dificultades que encontramos al procesar los datos incluyeron ruidos de fondo excesivos y grabaciones incorrectas de tos enviadas por los usuarios, lo que requirió que los desarrolladores de IA limpiaran manualmente las muestras de audio antes de entrenar los modelos de IA.',
                 },
               ],
             },
@@ -295,7 +295,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'Tenemos más de 5,000 grabaciones de tos de más de 10 países, principalmente en Sudamérica y el sur de Asia. Algunas de estas son clínicas y otras han sido aportadas directamente por individuos a través de nuestra app.',
+                  text: 'Nuestros modelos se entrenan con datos de más de 200,000 pacientes. Parte de estos datos es clínica y parte ha sido aportada directamente por personas a través de nuestra app.',
                 },
               ],
             },
