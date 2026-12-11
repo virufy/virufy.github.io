@@ -7,6 +7,7 @@ import {
   PaypalIcon,
 } from '@/public/images/navbar/index';
 import ExportedImage from 'next-image-export-optimizer';
+import { trackConversion } from '@/utils/trackConversion';
 
 export default function DonateModal({
   close,
@@ -15,7 +16,12 @@ export default function DonateModal({
   close: () => void;
   title: string;
 }) {
-  const handleDonationClick = (url: string) => window.open(url, '_blank');
+  const handleDonationClick = (url: string) => {
+    trackConversion('donate', {
+      method: url.includes('gofundme') ? 'GoFundMe' : 'PayPal',
+    });
+    window.open(url, '_blank');
+  };
 
   return (
     <>
