@@ -18,6 +18,7 @@ const faq: FAQ = {
       },
     ],
     input: {
+      searchLabel: 'بحث',
       placeholder: 'ابدأ الكتابة للبحث...',
       img: '../../images/icons/icon-search.png',
       altText: 'أيقونة البحث',

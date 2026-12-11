@@ -29,6 +29,10 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
       donate,
       joinUs,
       searchPlaceholder,
+      openMenu,
+      closeMenu,
+      openSearch,
+      closeSearch,
       noResultsPlaceholder,
     },
   } = usei18n(lang);
@@ -145,6 +149,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
         ref={inputRef}
         type="text"
         placeholder={searchPlaceholder}
+        aria-label={searchPlaceholder}
         value={query}
         autoFocus
         onChange={(e) => {
@@ -155,7 +160,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
             setHasSearched(false);
           } else debouncedSearch(value);
         }}
-        className="w-40 rounded-full border border-black px-10 py-1 text-black placeholder-black focus:outline-none sm:w-52"
+        className="w-40 rounded-full border border-black px-10 py-1 text-black placeholder-black focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 sm:w-52"
       />
       {/* Search icon inside input */}
       <div className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-black">
@@ -171,7 +176,9 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
       </div>
 
       {/* X to close */}
-      <div
+      <button
+        type="button"
+        aria-label={closeSearch}
         onClick={() => {
           setShowSearch(false);
           setQuery('');
@@ -191,7 +198,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
           <line x1="18" y1="6" x2="6" y2="18" />
           <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
-      </div>
+      </button>
     </div>
   );
 
@@ -269,7 +276,10 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
         {/* Left: Hamburger + Search */}
         <div className="flex items-center gap-2">
           {/* Hamburger */}
-          <div
+          <button
+            type="button"
+            aria-label={navbarOpen ? closeMenu : openMenu}
+            aria-expanded={navbarOpen}
             onClick={() => setNavbarOpen((prev) => !prev)}
             className="cursor-pointer text-black"
           >
@@ -290,13 +300,15 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
                 }
               />
             </svg>
-          </div>
+          </button>
 
           {/* Search icon / input */}
           {showSearch ? (
             renderSearchInput()
           ) : (
-            <div
+            <button
+              type="button"
+              aria-label={openSearch}
               onClick={() => setShowSearch(true)}
               className="cursor-pointer text-black"
             >
@@ -309,7 +321,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
                 <circle cx="10" cy="10" r="6" strokeWidth="2" />
                 <line x1="14" y1="14" x2="20" y2="20" strokeWidth="2" />
               </svg>
-            </div>
+            </button>
           )}
         </div>
 

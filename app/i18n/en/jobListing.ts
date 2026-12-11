@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: 'Explore Opportunities',
   tag: 'Join Our Team',
   modal: {
+    closeLabel: 'Close modal',
     text: 'Do you understand these are all unpaid, volunteer positions?',
     yes: 'Yes',
     no: 'No',

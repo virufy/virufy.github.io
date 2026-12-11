@@ -21,6 +21,7 @@ const people: People = {
     },
   },
   sectionAdvisors: {
+    openProfile: 'Abrir el perfil de {name}',
     title: 'Asesores',
     advisors: {
       kara: {
