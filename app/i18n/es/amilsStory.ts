@@ -7,7 +7,7 @@ const amilsStory: AmilsStory = {
       { type: 'text', text: 'Conoce a nuestro ' },
       { type: 'span', text: 'Fundador y CEO' },
     ],
-    text: 'Candidato a Doctorado en Ingeniería, Universidad de Fukui, Japón. Exalumno de MBA y Maestría en Ingeniería (Ciencia de Datos) con doble titulación en UC Berkeley. Profesor asistente especialmente designado, Departamento de Ingeniería, Universidad de Fukui, Japón',
+    text: 'Doctor en Ingeniería (Universidad de Fukui, 2026). Exalumno de MBA y Maestría en Ingeniería (Ciencia de Datos) con doble titulación en UC Berkeley. Profesor asistente especialmente designado, Universidad de Fukui, Japón',
   },
   storySection: {
     title: 'La historia de Amil',
