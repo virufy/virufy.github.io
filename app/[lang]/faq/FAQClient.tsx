@@ -184,7 +184,7 @@ const FAQPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                     placeholder={headerSection.input.placeholder}
                     onChange={handleSearchInputChange}
                     maxLength={64}
-                    aria-label="Search"
+                    aria-label={headerSection.input.searchLabel}
                   />
                 </div>
               </div>
@@ -204,7 +204,7 @@ const FAQPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   placeholder={headerSection.input.placeholder}
                   onChange={handleSearchInputChange}
                   maxLength={64}
-                  aria-label="Search"
+                  aria-label={headerSection.input.searchLabel}
                 />
               </div>
             </div>

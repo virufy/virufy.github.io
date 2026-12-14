@@ -1,10 +1,6 @@
 import { pageMetadata } from '@/app/i18n/metadata';
-
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
-}) {
+import Link from 'next/link';
+export function generateMetadata({ params }: { params: { lang: Locale } }) {
   return pageMetadata(params.lang, 'donate');
 }
 
@@ -12,7 +8,7 @@ import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../i18n';
 import ExportedImage from 'next-image-export-optimizer';
 import { basePath } from '@/next.config.mjs';
-import Link from 'next/link';
+import TrackedLink from '../components/TrackedLink';
 import ActionBanner from '../components/ActionBanner';
 import { ColorProps, TextSizeProps } from '../themes';
 import SevenInfoCard from '../components/SevenInfoCard';
@@ -27,7 +23,15 @@ const unoptimized = process.env.NODE_ENV !== 'production';
 
 const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
   const {
-    donate: { introSection, impactSection, pillars, donateOptions, banner },
+    donate: {
+      introSection,
+      impactSection,
+      pillars,
+      donateOptions,
+      banner,
+      matching,
+      legal,
+    },
   } = usei18n(lang);
 
   return (
@@ -118,7 +122,9 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
                     text={option.description}
                   >
                     <div className="flex items-center gap-3">
-                      <Link
+                      <TrackedLink
+                        conversion="donate"
+                        conversionParams={{ method: option.name, lang }}
                         href={option.url}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -137,10 +143,59 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
                             unoptimized={unoptimized}
                           />
                         )}
-                      </Link>
+                      </TrackedLink>
                     </div>
                   </SevenInfoCard>
                 ))}
+              </div>
+
+              <p className="mt-6 text-center text-sm text-gray-600">
+                {donateOptions.alternative.text}{' '}
+                <Link
+                  href={donateOptions.alternative.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-gray-800"
+                >
+                  {donateOptions.alternative.linkText}
+                </Link>
+              </p>
+
+              <div className="mt-24">
+                <SevenSectionHeader
+                  title={matching.title}
+                  subtitle={matching.subtitle}
+                />
+                <div className="my-12 grid gap-6 md:grid-cols-2">
+                  {matching.steps.map((step, idx) => (
+                    <SevenInfoCard
+                      key={idx}
+                      title={step.title}
+                      text={step.description}
+                    />
+                  ))}
+                </div>
+                <p className="text-center text-sm text-gray-600">
+                  {matching.programs} {matching.note}
+                </p>
+              </div>
+
+              <div className="mt-16 rounded-2xl border border-[#bcc7d4] bg-white p-6 text-center shadow-xl">
+                <h3 className="mb-2 text-xl font-medium text-black">
+                  {legal.title}
+                </h3>
+                <p className={ColorProps.textGray}>{legal.legalName}</p>
+                <p className={ColorProps.textGray}>
+                  {legal.einLabel}: {legal.ein}
+                </p>
+                <Link
+                  href={legal.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm underline hover:text-gray-800"
+                >
+                  {legal.sourceText}
+                </Link>
               </div>
             </div>
           </section>

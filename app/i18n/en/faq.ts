@@ -14,6 +14,7 @@ const faq: FAQ = {
       },
     ],
     input: {
+      searchLabel: 'Search',
       placeholder: 'Search for a question...',
       img: '../../images/icons/icon-search.png',
       altText: 'search icon',

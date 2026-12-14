@@ -37,8 +37,8 @@ const PublicationsContent: PublicationsPage = {
   newsCards: [
     {
       title:
-        'Organizational and Leadership Support and Its Relationship to Volunteer Motivation in a Remote-First Nonprofit Startup',
-      date: 'September 2026',
+        'Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup',
+      date: 'July 2026',
       subText: '',
       url: 'https://link.springer.com/article/10.1186/s43093-026-00914-6',
       linkText: 'Read More',
@@ -48,7 +48,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        "Turning Startup Lessons into Science: Our NSF I-Corps Experience Is Now a Peer-Reviewed Publication. Customer Discovery Isn't Just Validation—It Can Transform an Entire Venture",
+        'The Double Pivot: A Mixed-Methods Case Study of the NSF I-Corps Customer Discovery Process in a University-Spun Health AI Venture',
       date: 'July 2026',
       subText: '',
       url: 'https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107',
@@ -77,7 +77,8 @@ const PublicationsContent: PublicationsPage = {
       year: 2026,
     },
     {
-      title: 'Improving Clinical Trial Enrollment for Smartphone',
+      title:
+        'Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions',
       date: 'December 21, 2025',
       subText: '',
       url: 'https://sabeconomics.org/ojs/index.php/jbep/article/view/232',
@@ -88,7 +89,7 @@ const PublicationsContent: PublicationsPage = {
     {
       title:
         'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
-      date: 'October 29, 2022',
+      date: 'August 4, 2022',
       subText: '',
       url: 'https://dl.acm.org/doi/10.1145/3556384.3556414',
       contentType: 'publications',
@@ -96,7 +97,8 @@ const PublicationsContent: PublicationsPage = {
       year: 2022,
     },
     {
-      title: 'Covid 19 Calculator -- Positive U.S. Socio-Economic Impact',
+      title:
+        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
       date: 'January 21, 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.11109',
@@ -116,7 +118,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Challenges and Opportunities in the Deploying of COVID-19 Cough AI Systems',
+        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
       date: 'September 7, 2021',
       subText: '',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/',
@@ -126,10 +128,10 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
       date: 'November 26, 2020',
       subText: '',
-      url: 'https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract',
+      url: 'https://arxiv.org/abs/2011.13320',
       contentType: 'publications',
       image: '/images/sevenNews/publications/November_26_2020.png',
       year: 2020,

@@ -4,6 +4,8 @@ export interface Donate {
   pillars: Pillar[];
   donateOptions: DonateOptions;
   banner: Banner;
+  matching: Matching;
+  legal: Legal;
 }
 
 interface IntroSection {
@@ -28,6 +30,13 @@ interface DonateOptions {
   title: string;
   subtitle: string;
   options: DonateOption[];
+  alternative: Alternative;
+}
+
+interface Alternative {
+  text: string;
+  linkText: string;
+  url: string;
 }
 
 interface DonateOption {
@@ -41,4 +50,21 @@ interface DonateOption {
 interface Banner {
   title: string;
   text: string[];
+}
+
+interface Matching {
+  title: string;
+  subtitle: string;
+  steps: { title: string; description: string }[];
+  programs: string;
+  note: string;
+}
+
+interface Legal {
+  title: string;
+  legalName: string;
+  einLabel: string;
+  ein: string;
+  sourceText: string;
+  sourceUrl: string;
 }

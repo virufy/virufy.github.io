@@ -19,6 +19,7 @@ export interface sectionCategories {
 }
 
 export interface sectionAdvisors {
+  openProfile: string;
   title: string;
   advisors: AdvisorsMap;
   advisorOrder: AdvisorOrder;

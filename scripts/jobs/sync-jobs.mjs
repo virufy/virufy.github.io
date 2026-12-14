@@ -20,6 +20,26 @@ export const COLUMNS = [
   'hiring_manager',
 ];
 export const REGIONS = ['US', 'UAE', 'JP'];
+// Optional per-language columns, e.g. title_ja, summary_es, questions_ar. When a
+// cell is filled it is used for that language; blank cells fall back to an existing
+// reviewed translation of the same English text, else to English (listed in the TODO).
+export const LANGS = ['ja', 'es', 'ar'];
+export const TRANSLATABLE = [
+  'title',
+  'detail_title',
+  'category',
+  'location',
+  'commitment',
+  'summary',
+  'responsibilities',
+  'qualifications',
+  'desired_skills',
+  'questions',
+];
+export const LOCALIZED = TRANSLATABLE.flatMap((key) =>
+  LANGS.map((lang) => `${key}_${lang}`)
+);
+const baseKey = (key) => (LOCALIZED.includes(key) ? key.slice(0, -3) : key);
 const LISTS = {
   commitment: 'hours',
   responsibilities: 'responsibilities',
@@ -97,7 +117,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     COLUMNS.filter(
       (key) => !['id', 'hiring_manager', 'location'].includes(key)
     ).some((key) => !header.includes(key)) ||
-    header.some((key) => !COLUMNS.includes(key))
+    header.some((key) => !COLUMNS.includes(key) && !LOCALIZED.includes(key))
   ) {
     throw new Error(
       `CSV has invalid columns. Supported columns: ${COLUMNS.join(', ')}`
@@ -117,7 +137,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     );
     for (const [key, value] of Object.entries(row)) {
       const limit = ['title', 'detail_title', 'category', 'location'].includes(
-        key
+        baseKey(key)
       )
         ? 300
         : 20000;
@@ -156,7 +176,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     for (const key of ['title', 'detail_title', 'category', 'location']) {
       if (!row[key].trim()) fail(`${key} is required`);
     }
-    for (const key of Object.keys(LISTS)) {
+    for (const key of header.filter((key) => baseKey(key) in LISTS)) {
       if (
         row[key] &&
         row[key].split(' | ').some((item) => !item.trim() || item.length > 4000)
@@ -411,6 +431,9 @@ export async function syncJobs(inputs, root = ROOT) {
       let missing = false;
       const translate = (column, getValue) => {
         if (lang === 'en') return getValue(row.id, row);
+        // A filled per-language column in the Sheet wins.
+        const own = row[`${column}_${lang}`]?.trim();
+        if (own) return column in LISTS ? own.split(' | ') : own;
         const candidates = [...oldRows.values()].filter(
           (old) => old[column] === row[column]
         );

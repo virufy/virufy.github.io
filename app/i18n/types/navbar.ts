@@ -1,6 +1,9 @@
 // app/i18n/types/navbar.ts
 
 export interface NavbarType {
+  openMenu: string;
+  closeMenu: string;
+  closeSearch: string;
   toggleNavigation: string;
   search: string;
   openSearch: string;

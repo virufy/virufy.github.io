@@ -145,7 +145,6 @@ const FukuokaPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 className="h-48 w-48 rounded-lg border border-gray-300 object-cover shadow-lg"
                 src={getImageForMember(member.id)}
                 alt={member.name}
-                priority
                 basePath={basePath}
               />
               <Text

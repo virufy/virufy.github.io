@@ -224,7 +224,7 @@ export default function BlogPage({
                 onChange={(event) => updateSearch(event.target.value)}
                 placeholder={content.filters.searchPlaceholder}
                 aria-label={content.filters.searchPlaceholder}
-                className="w-full border-0 bg-transparent text-sm text-[#253341] outline-none placeholder:text-[#aab9c9] focus:ring-0 sm:text-base"
+                className="w-full border-0 bg-transparent text-sm text-[#253341] outline-none focus-visible:ring-2 focus-visible:ring-blue-600 placeholder:text-[#64748b] focus:ring-0 focus-visible:!ring-2 sm:text-base"
               />
             </label>
           </div>

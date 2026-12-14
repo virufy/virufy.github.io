@@ -555,7 +555,7 @@ const footer: Footer = {
               {
                 type: 'link',
                 text: 'Privacy Policy',
-                href: '/en/privacy-policy/en',
+                href: '/en/privacy-policy/',
               },
             ],
           },

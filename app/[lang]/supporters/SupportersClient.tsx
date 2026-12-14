@@ -16,8 +16,9 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
         <div className="absolute inset-0 -my-12 flex h-[600px] overflow-hidden md:my-0">
           <ExportedImage
             src="/images/sevensupporters/HeroBG.png"
-            alt="Your health background"
+            alt=""
             fill
+            priority
             className=""
           />
         </div>
@@ -34,7 +35,7 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
               &nbsp;
               {introSection.tag}
             </div>
-            <div className="text-gray-700">
+            <h1 className="text-gray-700">
               {introSection.title.map((p, i) => (
                 <span
                   key={i}
@@ -43,11 +44,11 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   {p + ' '}
                 </span>
               ))}
-            </div>
+            </h1>
             <div className="mx-auto">
-              <h2 className="px-6 pt-10 text-center text-lg font-normal text-gray-700 md:mb-6 md:px-0 md:text-xl lg:w-[1000px]">
+              <p className="px-6 pt-10 text-center text-lg font-normal text-gray-700 md:mb-6 md:px-0 md:text-xl lg:w-[1000px]">
                 {introSection.text}
-              </h2>
+              </p>
             </div>
           </div>
         </section>
@@ -71,7 +72,6 @@ const Supporters = ({ params: { lang } }: { params: { lang: Locale } }) => {
                       alt={alt}
                       basePath={basePath}
                       fill
-                      priority
                       unoptimized={unoptimized}
                       className="h-full w-full rounded-xl border border-2 object-contain p-2 shadow shadow-lg md:rounded-3xl"
                     />

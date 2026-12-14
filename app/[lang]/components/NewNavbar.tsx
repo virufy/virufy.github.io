@@ -215,6 +215,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
         ref={inputRef}
         type="text"
         placeholder={searchPlaceholder}
+        aria-label={searchPlaceholder}
         value={query}
         disabled={!isReady}
         onChange={(event) => {
@@ -228,7 +229,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
             debouncedSearch(value);
           }
         }}
-        className="h-[40px] w-full rounded-full bg-white px-4 pr-10 text-[14px] text-[#26364b] outline-none transition placeholder:text-[#9aa6b2]"
+        className="h-[40px] w-full rounded-full bg-white px-4 pr-10 text-[14px] text-[#26364b] outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition placeholder:text-[#64748b]"
       />
 
       {query && (
@@ -786,6 +787,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                     <input
                       type="text"
                       placeholder={searchPlaceholder}
+                      aria-label={searchPlaceholder}
                       value={query}
                       disabled={!isReady}
                       onChange={(event) => {
@@ -800,7 +802,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                           debouncedSearch(value);
                         }
                       }}
-                      className="h-[44px] w-full rounded-full border border-[#4fa8d8] bg-white px-4 text-sm outline-none focus:border-[#0879d1]"
+                      className="h-[44px] w-full rounded-full border border-[#4fa8d8] bg-white px-4 text-sm outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus:border-[#0879d1]"
                     />
                   </div>
 

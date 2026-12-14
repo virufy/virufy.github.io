@@ -9,9 +9,9 @@ export function generateMetadata({
 }
 
 import { i18n, type Locale } from '@/i18n-config';
-import Link from 'next/link';
 import { usei18n } from '../../../i18n';
 import Title from '../../components/Title';
+import TrackedLink from '../../components/TrackedLink';
 import englishJobDetails from '@/app/i18n/en/jobDetails';
 
 // Regional Join Virufy application forms.
@@ -286,7 +286,9 @@ const JobDetailPage = ({
               </>
             )}
             <div className="mb-4 flex w-full px-12">
-              <Link
+              <TrackedLink
+                conversion="apply"
+                conversionParams={{ role: id, region, lang }}
                 className="rounded-full px-10 py-4 text-white transition hover:bg-[#0f1b2e] sm:px-14"
                 style={{
                   background: '#16223A',
@@ -302,24 +304,32 @@ const JobDetailPage = ({
                 }
               >
                 {jobDetailSectionTitles.applyButtonText}
-              </Link>
+              </TrackedLink>
             </div>
             {region === 'US' && (
               <p className="mb-16 w-full px-12 text-start text-sm text-[#16223A]">
                 {REGION_FORM_TEXT[lang]?.uae ?? REGION_FORM_TEXT.en.uae}{' '}
-                <Link className="underline" target="_blank" href={UAE_FORM_URL}>
+                <TrackedLink
+                  conversion="apply"
+                  conversionParams={{ role: id, region: 'UAE', lang }}
+                  className="underline"
+                  target="_blank"
+                  href={UAE_FORM_URL}
+                >
                   {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
-                </Link>
+                </TrackedLink>
                 {' · '}
                 {REGION_FORM_TEXT[lang]?.japan ??
                   REGION_FORM_TEXT.en.japan}{' '}
-                <Link
+                <TrackedLink
+                  conversion="apply"
+                  conversionParams={{ role: id, region: 'JP', lang }}
                   className="underline"
                   target="_blank"
                   href={JAPAN_FORM_URL}
                 >
                   {REGION_FORM_TEXT[lang]?.link ?? REGION_FORM_TEXT.en.link}
-                </Link>
+                </TrackedLink>
               </p>
             )}
           </div>

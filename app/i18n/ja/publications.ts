@@ -38,8 +38,8 @@ const PublicationsContent: PublicationsPage = {
   newsCards: [
     {
       title:
-        '組織的・リーダーシップの支援と、リモートファーストの非営利団体におけるボランティアのモチベーションとの関係',
-      date: '2026年9月',
+        'Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup',
+      date: '2026年7月',
       subText: '',
       url: 'https://link.springer.com/article/10.1186/s43093-026-00914-6',
       linkText: '続きを読む',
@@ -49,7 +49,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'スタートアップの知見を科学へ：NSF I-Corpsでの経験が査読付き論文として発表されました。「顧客発見（Customer Discovery）」は単なる検証にとどまりません。それはベンチャー企業全体を変革し得るものです。',
+        'The Double Pivot: A Mixed-Methods Case Study of the NSF I-Corps Customer Discovery Process in a University-Spun Health AI Venture',
       date: '2026年7月',
       subText: '',
       url: 'https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107',
@@ -79,7 +79,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'スマートフォンベースのAIデータ収集における臨床試験参加登録の改善：ナッジ（行動経済学的介入）に基づく介入の方法論的分析',
+        'Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions',
       date: '2025年12月',
       subText: '',
       url: 'https://sabeconomics.org/ojs/index.php/jbep/article/view/232',
@@ -88,8 +88,9 @@ const PublicationsContent: PublicationsPage = {
       year: 2025,
     },
     {
-      title: 'COVID-19自動検出のための階層型マルチモデルトランスフォーマー',
-      date: '2022年10月',
+      title:
+        'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
+      date: '2022年8月',
       subText: '',
       url: 'https://dl.acm.org/doi/10.1145/3556384.3556414',
       contentType: 'publications',
@@ -97,7 +98,8 @@ const PublicationsContent: PublicationsPage = {
       year: 2022,
     },
     {
-      title: 'Covid 19計算機 -- 米国の社会経済に与えるポジティブな影響',
+      title:
+        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
       date: '2022年1月',
       subText: '',
       url: 'https://arxiv.org/abs/2201.11109',
@@ -107,7 +109,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        '咳からCOVID-19を分類するための大規模集約データセットを用いたディープラーニング',
+        'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
       date: '2022年1月',
       subText: '',
       url: 'https://arxiv.org/abs/2201.01669',
@@ -116,7 +118,8 @@ const PublicationsContent: PublicationsPage = {
       year: 2022,
     },
     {
-      title: 'COVID-19咳AIシステムの展開における課題と機会',
+      title:
+        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
       date: '2021年9月',
       subText: '',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/',
@@ -126,10 +129,10 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: 咳からCOVID-19を検出するAIのためのクラウドソーシングおよび臨床データセットのグローバル適用性',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
       date: '2020年11月',
       subText: '',
-      url: 'https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract',
+      url: 'https://arxiv.org/abs/2011.13320',
       contentType: 'publications',
       image: '/images/sevenNews/publications/November_26_2020.png',
       year: 2020,

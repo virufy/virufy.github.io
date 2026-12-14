@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: 'Explorar oportunidades',
   tag: 'Únete a nuestro equipo',
   modal: {
+    closeLabel: 'Cerrar ventana',
     text:
       '¿Entiendes que todos estos puestos son sin remuneración y voluntarios?',
     yes: 'Sí',

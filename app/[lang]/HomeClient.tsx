@@ -64,6 +64,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       section2,
       section3,
       impactSection,
+      validationSection,
       section4,
       section5,
     },
@@ -82,6 +83,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/HeroBG.png"
             alt=""
             fill
+            priority
             className="object-contain object-cover object-center"
           />
         </div>
@@ -192,7 +194,6 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/YourHealthBG.png"
             alt=""
             fill
-            priority
             className="object-contain object-cover object-center"
           />
         </div>
@@ -247,9 +248,9 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       <div className="relative w-full overflow-hidden border border-[#BCC7D4] bg-gradient-to-t from-[#FBFEFF] to-[#EEF8FD]">
         <div className="mx-auto w-full max-w-7xl px-5 md:px-10 lg:px-16 xl:px-20">
           <section className="my-10 mt-24">
-            <div className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
+            <h2 className="mb-4 text-center text-2xl font-semibold text-[#1B6E64] md:text-left md:text-4xl">
               {impactSection.title}
-            </div>
+            </h2>
             <div className="py-2 text-left text-center text-lg font-normal text-gray-700 md:my-5 md:text-left md:text-2xl">
               {impactSection.subtitle}
             </div>
@@ -259,9 +260,9 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   key={title}
                   className="flex flex-col rounded-2xl border border-[#BCC7D4] p-2 text-center shadow-sm shadow-xl md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
                 >
-                  <h1 className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
+                  <p className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
                     {title}
-                  </h1>
+                  </p>
                   <p className="text-black">{impactSection.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
                     {impactSection.cardsubtext[i]}
@@ -273,6 +274,40 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
       </div>
 
+      {/* SCIENTIFIC VALIDATION */}
+      <div className="w-full border-b border-[#BCC7D4] bg-white">
+        <section className="mx-auto w-full max-w-7xl px-5 py-20 md:px-10 lg:px-20">
+          <h2 className={titlestyle}>{validationSection.title}</h2>
+          <p className="mb-10 text-lg text-gray-600 md:max-w-4xl md:text-xl">
+            {validationSection.subtitle}
+          </p>
+          <div className="grid gap-6 md:grid-cols-2">
+            {validationSection.cardtitle.map((t, i) => (
+              <div
+                key={t}
+                className="rounded-2xl border border-[#BCC7D4] p-6 shadow-sm"
+              >
+                <h3 className="mb-2 text-xl font-semibold text-gray-800 md:text-2xl">
+                  {t}
+                </h3>
+                <p className="text-gray-600 md:text-lg">
+                  {validationSection.cardtext[i]}
+                </p>
+                {i === validationSection.cardtitle.length - 1 && (
+                  <Link
+                    href={`/${lang}/publications`}
+                    className="mt-3 inline-block font-semibold text-blue-500 underline"
+                  >
+                    {validationSection.link}
+                  </Link>
+                )}
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-gray-500">{validationSection.note}</p>
+        </section>
+      </div>
+
       {/* SECTION 4 */}
       <div className="relative w-full items-center overflow-hidden p-4 md:p-20">
         <div className="absolute inset-0 flex">
@@ -280,7 +315,6 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             src="/images/sevenhome/MapBG.png"
             alt=""
             fill
-            priority
             className="object-contain object-cover object-center"
           />
         </div>

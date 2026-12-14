@@ -51,14 +51,14 @@
   {
     "id": "en-publications-1",
     "lang": "en",
-    "title": "Organizational and Leadership Support and Its Relationship to Volunteer Motivation in a Remote-First Nonprofit Startup",
-    "content": "September 2026",
+    "title": "Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup",
+    "content": "July 2026",
     "url": "https://link.springer.com/article/10.1186/s43093-026-00914-6"
   },
   {
     "id": "en-publications-2",
     "lang": "en",
-    "title": "Turning Startup Lessons into Science: Our NSF I-Corps Experience Is Now a Peer-Reviewed Publication. Customer Discovery Isn't Just Validation—It Can Transform an Entire Venture",
+    "title": "The Double Pivot: A Mixed-Methods Case Study of the NSF I-Corps Customer Discovery Process in a University-Spun Health AI Venture",
     "content": "July 2026",
     "url": "https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107"
   },
@@ -79,7 +79,7 @@
   {
     "id": "en-publications-5",
     "lang": "en",
-    "title": "Improving Clinical Trial Enrollment for Smartphone",
+    "title": "Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions",
     "content": "December 21, 2025",
     "url": "https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
   },
@@ -87,13 +87,13 @@
     "id": "en-publications-6",
     "lang": "en",
     "title": "Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19",
-    "content": "October 29, 2022",
+    "content": "August 4, 2022",
     "url": "https://dl.acm.org/doi/10.1145/3556384.3556414"
   },
   {
     "id": "en-publications-7",
     "lang": "en",
-    "title": "Covid 19 Calculator -- Positive U.S. Socio-Economic Impact",
+    "title": "Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)",
     "content": "January 21, 2022",
     "url": "https://arxiv.org/abs/2201.11109"
   },
@@ -107,16 +107,16 @@
   {
     "id": "en-publications-9",
     "lang": "en",
-    "title": "Challenges and Opportunities in the Deploying of COVID-19 Cough AI Systems",
+    "title": "Challenges and Opportunities in Deploying COVID-19 Cough AI Systems",
     "content": "September 7, 2021",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/"
   },
   {
     "id": "en-publications-10",
     "lang": "en",
-    "title": "Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from",
+    "title": "Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough",
     "content": "November 26, 2020",
-    "url": "https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract"
+    "url": "https://arxiv.org/abs/2011.13320"
   },
   {
     "id": "en-faq-1",
@@ -269,35 +269,35 @@
     "id": "en-home-intro",
     "lang": "en",
     "title": "AI-Powered Respiratory Health Screening",
-    "content": "Your Digital Health Companion With a simple cough into your phone, Virufy's AI screens for sound patterns linked to respiratory illnesses like COVID-19, RSV, Pneumonia, Asthma, and COPD",
+    "content": "Turning the Sound of a Cough into Respiratory Health Insights Virufy is a nonprofit research organization developing AI acoustic screening: cough and breathing sounds, analyzed on any smartphone, as a scalable, noninvasive complement to standard respiratory diagnostics. Our technology is at the research stage and is not a medical test.",
     "url": "/en"
   },
   {
     "id": "en-home-mission",
     "lang": "en",
     "title": "Our Mission to Redefine Early Detection",
-    "content": "Uniting science, empathy, and innovation to advance early detection for all. We are a nonprofit dedicated to transforming how the world detects and understands respiratory illness, through advanced audio analysis and generative AI. Our mission is to make early detection accessible, private, and affordable for all. By delivering AI-driven screening tools that work on any smartphone, or web browser we empower patients, clinicians, and health systems—especially in low-income and underserved regions—to take action sooner and improve health outcomes worldwide. Virufy bridges the gap between technology and humanity, turning everyday moments into opportunities for life-saving insights, clinical research, global partnerships, and scientific integrity.",
+    "content": "Uniting science, empathy, and innovation to advance early detection for all. We are a nonprofit dedicated to transforming how the world detects and understands respiratory illness, through advanced audio analysis and machine learning. Our mission is to make early detection accessible, private, and affordable for all. By delivering AI-driven screening tools that work on any smartphone, or web browser we empower patients, clinicians, and health systems—especially in low-income and underserved regions—to take action sooner and improve health outcomes worldwide. Virufy bridges the gap between technology and humanity, turning everyday moments into opportunities for health insights, clinical research, global partnerships, and scientific integrity.",
     "url": "/en"
   },
   {
     "id": "en-home-health-priority",
     "lang": "en",
     "title": "Your Health, Our Priority",
-    "content": "At Virufy, your well-being is at the heart of everything we do. We prioritize privacy, ensuring that your data remains secure and confidential. Instant Analysis Rapid feedback on your cough’s characteristics and abnormality profile based on the sound pattern of your cough. At-home Anonymity Feel secure knowing that your results are only for your eyes. User-Friendly Interface User-Friendly Interface Intuitive design for easy navigation and seamless user experience *Virufy is not a substitute for professional medical advice, diagnosis, or treatment. Users are advised to consult a licensed healthcare provider for any medical concerns or decisions.*",
+    "content": "At Virufy, your well-being is at the heart of everything we do. We prioritize privacy, ensuring that your data remains secure and confidential. Acoustic Analysis Your cough recording is converted into acoustic features for research analysis. Virufy is research-stage and does not provide a diagnosis. At-home Anonymity Your recording is handled with privacy in mind, and your data remains secure and confidential. User-Friendly Interface User-Friendly Interface Intuitive design for easy navigation and seamless user experience *Virufy is not a substitute for professional medical advice, diagnosis, or treatment. Users are advised to consult a licensed healthcare provider for any medical concerns or decisions.*",
     "url": "/en"
   },
   {
     "id": "en-home-health-feature-1",
     "lang": "en",
-    "title": "Instant Analysis",
-    "content": "Rapid feedback on your cough’s characteristics and abnormality profile based on the sound pattern of your cough.",
+    "title": "Acoustic Analysis",
+    "content": "Your cough recording is converted into acoustic features for research analysis. Virufy is research-stage and does not provide a diagnosis.",
     "url": "/en"
   },
   {
     "id": "en-home-health-feature-2",
     "lang": "en",
     "title": "At-home Anonymity",
-    "content": "Feel secure knowing that your results are only for your eyes.",
+    "content": "Your recording is handled with privacy in mind, and your data remains secure and confidential.",
     "url": "/en"
   },
   {
@@ -311,14 +311,14 @@
     "id": "en-home-global",
     "lang": "en",
     "title": "Advancing Global Health, Together.",
-    "content": "Virufy unites experts and volunteers worldwide to make respiratory screening accessible to everyone. Cross-Border Collaboration Working alongside universities, hospitals, and nonprofits to advance open-source research. Community Empowerment Every cough sample helps improve AI accuracy and supports equitable health outcomes. Open Innovation Our mission is driven by transparency and global cooperation with a people-first mindset.",
+    "content": "Virufy unites experts and volunteers worldwide to make respiratory screening accessible to everyone. Cross-Border Collaboration Working alongside universities, hospitals, and nonprofits to advance collaborative research. Community Empowerment Every cough sample helps improve AI accuracy and supports equitable health outcomes. Open Innovation Our mission is driven by transparency and global cooperation with a people-first mindset.",
     "url": "/en"
   },
   {
     "id": "en-home-global-feature-1",
     "lang": "en",
     "title": "Cross-Border Collaboration",
-    "content": "Working alongside universities, hospitals, and nonprofits to advance open-source research.",
+    "content": "Working alongside universities, hospitals, and nonprofits to advance collaborative research.",
     "url": "/en"
   },
   {
@@ -530,6 +530,440 @@
     "title": "Grant Writer",
     "content": "Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.",
     "url": "/en/join-us/27"
+  },
+  {
+    "id": "en-job-us-executive-intern",
+    "lang": "en",
+    "title": "Executive Intern",
+    "content": "Work directly with the Founder and President to keep partnerships and cross-team priorities moving. Support thoughtful preparation and follow-through for meetings that advance Virufy's mission.",
+    "url": "/en/join-us/us-executive-intern"
+  },
+  {
+    "id": "en-job-us-ai-adoption-lead",
+    "lang": "en",
+    "title": "AI Adoption Lead",
+    "content": "Help teams across Virufy use AI tools effectively in their daily work. Build practical habits and simple workflows that save time while protecting sensitive information.",
+    "url": "/en/join-us/us-ai-adoption-lead"
+  },
+  {
+    "id": "en-job-us-web-developer",
+    "lang": "en",
+    "title": "Web Developer (React / PWA)",
+    "content": "Build the web and progressive web apps people use to record coughs and see results. You will work with designers, back-end developers and QA to ship features that are easy to use on any phone.",
+    "url": "/en/join-us/us-web-developer"
+  },
+  {
+    "id": "en-job-us-ux-designer",
+    "lang": "en",
+    "title": "UX Researcher and Designer",
+    "content": "Shape how people around the world use Virufy on web and mobile. You will research users, design flows and work closely with developers so our tools are simple for people with very different levels of digital literacy.",
+    "url": "/en/join-us/us-ux-designer"
+  },
+  {
+    "id": "en-job-us-web-team-project-manager",
+    "lang": "en",
+    "title": "Web Team Project Manager",
+    "content": "Keep the web team on track. You will run sprints with developers, designers and QA, keep the backlog clear and make sure releases reach users on time.",
+    "url": "/en/join-us/us-web-team-project-manager"
+  },
+  {
+    "id": "en-job-us-marketing-associate",
+    "lang": "en",
+    "title": "Marketing Associate",
+    "content": "Seeking an individual to help grow Virufy's reach through social media and content, in support of our global health mission.",
+    "url": "/en/join-us/us-marketing-associate"
+  },
+  {
+    "id": "en-job-us-hr-lead",
+    "lang": "en",
+    "title": "HR Lead (Volunteer)",
+    "content": "Lead Virufy's volunteer HR team across the US, UAE and Japan, and own hiring, onboarding and member care end to end.",
+    "url": "/en/join-us/us-hr-lead"
+  },
+  {
+    "id": "en-job-uae-general-job-application",
+    "lang": "en",
+    "title": "General Volunteer Application",
+    "content": "Seeking individuals who are passionate about global health and want to contribute on a part-time volunteer basis, even if a specific role isn't currently listed. This is your opportunity to tell us how you'd like to support Virufy's mission to harness AI for pandemic detection and response.",
+    "url": "/en/join-us/uae-general-job-application"
+  },
+  {
+    "id": "en-job-uae-software-engineer",
+    "lang": "en",
+    "title": "Software Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/uae-software-engineer"
+  },
+  {
+    "id": "en-job-uae-machine-learning-engineer",
+    "lang": "en",
+    "title": "Machine Learning Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/uae-machine-learning-engineer"
+  },
+  {
+    "id": "en-job-uae-machine-learning-engineer-modeling",
+    "lang": "en",
+    "title": "Machine Learning Engineer (Modeling)",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/uae-machine-learning-engineer-modeling"
+  },
+  {
+    "id": "en-job-uae-audio-signal-processing-engineer",
+    "lang": "en",
+    "title": "Audio Signal Processing Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/uae-audio-signal-processing-engineer"
+  },
+  {
+    "id": "en-job-uae-devops-engineer",
+    "lang": "en",
+    "title": "DevOps Engineer",
+    "content": "Seeking a part-time volunteer to work with machine learning, deep learning, and signal processing for audio analysis in a medical setting. We welcome students and professionals with experience in these domains. The candidate will be immersed in a highly collaborative environment alongside senior AI engineers and mentors.",
+    "url": "/en/join-us/uae-devops-engineer"
+  },
+  {
+    "id": "en-job-uae-infosec-engineer",
+    "lang": "en",
+    "title": "Infosec Engineer",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the management and development team to help manage the internal data privacy concerns, potentially under mentorship from senior licensed lawyers.",
+    "url": "/en/join-us/uae-infosec-engineer"
+  },
+  {
+    "id": "en-job-uae-data-privacy-intern",
+    "lang": "en",
+    "title": "Data Privacy Intern",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with Virufy management and globally-dispersed legal teams to help manage data privacy concerns for their local jurisdictions.",
+    "url": "/en/join-us/uae-data-privacy-intern"
+  },
+  {
+    "id": "en-job-uae-associate-data-scientist",
+    "lang": "en",
+    "title": "Associate Data Scientist",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/uae-associate-data-scientist"
+  },
+  {
+    "id": "en-job-uae-project-manager",
+    "lang": "en",
+    "title": "Project Manager",
+    "content": "We are looking for a Skilled & Talented Project Manager who loves to solve problems on the fly. You will be working with the Company Operations Lead on executing multiple projects & initiatives with Tight deadlines. You will have to step in and create systems & processes for everything to flow smoothly. The work environment is a startup work environment so there will be a lot of “newness” to the job - Which means that you will be creating efficient processes for the organization along with the guidance & direction of the Operations Lead. For more details on the role, see below.",
+    "url": "/en/join-us/uae-project-manager"
+  },
+  {
+    "id": "en-job-uae-executive-intern",
+    "lang": "en",
+    "title": "Executive Intern",
+    "content": "Work directly with the Founder and President to keep partnerships and cross-team priorities moving. Support thoughtful preparation and follow-through for meetings that advance Virufy's mission.",
+    "url": "/en/join-us/uae-executive-intern"
+  },
+  {
+    "id": "en-job-uae-ai-adoption-lead",
+    "lang": "en",
+    "title": "AI Adoption Lead",
+    "content": "Help teams across Virufy use AI tools effectively in their daily work. Build practical habits and simple workflows that save time while protecting sensitive information.",
+    "url": "/en/join-us/uae-ai-adoption-lead"
+  },
+  {
+    "id": "en-job-uae-hr-business-partner",
+    "lang": "en",
+    "title": "HR Business Partner",
+    "content": "Seeking a part-time, volunteer HR Partner to work as part of the management team.",
+    "url": "/en/join-us/uae-hr-business-partner"
+  },
+  {
+    "id": "en-job-uae-hr-administrative-assistant",
+    "lang": "en",
+    "title": "Human Resources Administrative Assistant",
+    "content": "Seeking an individual to assist in all HR-related administrative tasks. This person will report directly to the Human Resources Team Lead.",
+    "url": "/en/join-us/uae-hr-administrative-assistant"
+  },
+  {
+    "id": "en-job-uae-technical-recruiter",
+    "lang": "en",
+    "title": "Technical Recruiter",
+    "content": "Communicate with HR and Virufy leadership for the available positions and their requirements.",
+    "url": "/en/join-us/uae-technical-recruiter"
+  },
+  {
+    "id": "en-job-uae-corporate-attorney-it-oriented",
+    "lang": "en",
+    "title": "Corporate Attorney (IT Oriented)",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with Virufy management and globally-dispersed legal teams to help manage data privacy concerns for their local jurisdictions.",
+    "url": "/en/join-us/uae-corporate-attorney-it-oriented"
+  },
+  {
+    "id": "en-job-uae-paralegal",
+    "lang": "en",
+    "title": "Paralegal",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the Virufy globally-dispersed legal team.",
+    "url": "/en/join-us/uae-paralegal"
+  },
+  {
+    "id": "en-job-uae-business-analyst",
+    "lang": "en",
+    "title": "Business Analyst",
+    "content": "Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.",
+    "url": "/en/join-us/uae-business-analyst"
+  },
+  {
+    "id": "en-job-uae-python-programmer",
+    "lang": "en",
+    "title": "Python Programmer",
+    "content": "Looking for Python Programmers",
+    "url": "/en/join-us/uae-python-programmer"
+  },
+  {
+    "id": "en-job-uae-technical-writer",
+    "lang": "en",
+    "title": "Technical Writer",
+    "content": "Because of our commitment to client satisfaction, Virufy has grown into an industry leader. The driving force behind this commitment is an unwavering belief in clear and effective communications. We’re searching for an experienced technical writer to join our team and help take our client-focused services to new heights. The ideal candidate will have proven success in a highly technical field, such as software development, computer science, or engineering. Also important in this role are an ability to evaluate and analyze complex information and a natural desire to help people understand it.",
+    "url": "/en/join-us/uae-technical-writer"
+  },
+  {
+    "id": "en-job-uae-quality-assurance-engineer",
+    "lang": "en",
+    "title": "Quality Assurance Engineer",
+    "content": "We are a healthcare AI nonprofit startup focused on developing innovative solutions to combat COVID-19. Our mission is to leverage artificial intelligence and machine learning to create a mobile application that can detect the presence of COVID-19 through analysis of cough sounds. We are committed to improving public health and safety by providing accurate and accessible tools for early detection and prevention of infectious diseases.",
+    "url": "/en/join-us/uae-quality-assurance-engineer"
+  },
+  {
+    "id": "en-job-uae-aws-developer",
+    "lang": "en",
+    "title": "AWS Developer",
+    "content": "We are seeking an experienced AWS Developer to join our team. The ideal candidate will possess a strong background in building scalable, reliable, and maintainable services on AWS. You will collaborate with cross-functional teams to design, develop, and deploy applications and services on the AWS platform.",
+    "url": "/en/join-us/uae-aws-developer"
+  },
+  {
+    "id": "en-job-uae-aws-architect",
+    "lang": "en",
+    "title": "AWS Architect",
+    "content": "This Technical Architect will join a modernization effort from Monolithic architecture to Cloud based systems. This Architect will be providing technical leadership across multiple teams within our client’s organization to help establish standards, tools and help other teams gain perspective. They will be collaborating with key stakeholders to outline the design, implementation and adaption of several cloud-based solutions and technologies. This person needs to be comfortable evaluating API Platforms, Event-Based Architectures, Serverless Technologies, and Observability Platforms.",
+    "url": "/en/join-us/uae-aws-architect"
+  },
+  {
+    "id": "en-job-uae-aws-engineer",
+    "lang": "en",
+    "title": "AWS Engineer",
+    "content": "Virufy is on the lookout for an AWS Engineer willing to contribute on a volunteer basis. This role offers the chance to immerse oneself in cloud computing and infrastructure, especially within the Amazon Web Services environment, while making a meaningful impact.",
+    "url": "/en/join-us/uae-aws-engineer"
+  },
+  {
+    "id": "en-job-uae-cloud-engineer",
+    "lang": "en",
+    "title": "Cloud Engineer",
+    "content": "As Virufy expands into multiple countries, we need greater organization of our data. We have more than 700,000 cough samples from disparate sources—and growing. As such, the primary responsibility of this role is to build data pipelines from these external sources to a data warehouse. We’re on AWS, but pivoting towards open-source tooling.",
+    "url": "/en/join-us/uae-cloud-engineer"
+  },
+  {
+    "id": "en-job-uae-unix-administrator",
+    "lang": "en",
+    "title": "Unix Administrator",
+    "content": "Coming soon",
+    "url": "/en/join-us/uae-unix-administrator"
+  },
+  {
+    "id": "en-job-uae-grant-writer",
+    "lang": "en",
+    "title": "Grant Writer",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.",
+    "url": "/en/join-us/uae-grant-writer"
+  },
+  {
+    "id": "en-job-jp-general-job-application",
+    "lang": "en",
+    "title": "General Volunteer Application",
+    "content": "Seeking individuals who are passionate about global health and want to contribute on a part-time volunteer basis, even if a specific role isn't currently listed. This is your opportunity to tell us how you'd like to support Virufy's mission to harness AI for pandemic detection and response.",
+    "url": "/en/join-us/jp-general-job-application"
+  },
+  {
+    "id": "en-job-jp-software-engineer",
+    "lang": "en",
+    "title": "Software Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/jp-software-engineer"
+  },
+  {
+    "id": "en-job-jp-machine-learning-engineer",
+    "lang": "en",
+    "title": "Machine Learning Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/jp-machine-learning-engineer"
+  },
+  {
+    "id": "en-job-jp-machine-learning-engineer-modeling",
+    "lang": "en",
+    "title": "Machine Learning Engineer (Modeling)",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/jp-machine-learning-engineer-modeling"
+  },
+  {
+    "id": "en-job-jp-audio-signal-processing-engineer",
+    "lang": "en",
+    "title": "Audio Signal Processing Engineer",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/jp-audio-signal-processing-engineer"
+  },
+  {
+    "id": "en-job-jp-devops-engineer",
+    "lang": "en",
+    "title": "DevOps Engineer",
+    "content": "Seeking a part-time volunteer to work with machine learning, deep learning, and signal processing for audio analysis in a medical setting. We welcome students and professionals with experience in these domains. The candidate will be immersed in a highly collaborative environment alongside senior AI engineers and mentors.",
+    "url": "/en/join-us/jp-devops-engineer"
+  },
+  {
+    "id": "en-job-jp-infosec-engineer",
+    "lang": "en",
+    "title": "Infosec Engineer",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the management and development team to help manage the internal data privacy concerns, potentially under mentorship from senior licensed lawyers.",
+    "url": "/en/join-us/jp-infosec-engineer"
+  },
+  {
+    "id": "en-job-jp-data-privacy-intern",
+    "lang": "en",
+    "title": "Data Privacy Intern",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with Virufy management and globally-dispersed legal teams to help manage data privacy concerns for their local jurisdictions.",
+    "url": "/en/join-us/jp-data-privacy-intern"
+  },
+  {
+    "id": "en-job-jp-associate-data-scientist",
+    "lang": "en",
+    "title": "Associate Data Scientist",
+    "content": "Our team of part-time volunteers works with machine learning, deep learning, and signal analysis for audio analysis in a medical setting. We welcome individuals with professional experience in these domains to apply. The candidate will be immersed in a collaborative environment alongside AI engineers and mentors.",
+    "url": "/en/join-us/jp-associate-data-scientist"
+  },
+  {
+    "id": "en-job-jp-project-manager",
+    "lang": "en",
+    "title": "Project Manager",
+    "content": "We are looking for a Skilled & Talented Project Manager who loves to solve problems on the fly. You will be working with the Company Operations Lead on executing multiple projects & initiatives with Tight deadlines. You will have to step in and create systems & processes for everything to flow smoothly. The work environment is a startup work environment so there will be a lot of “newness” to the job - Which means that you will be creating efficient processes for the organization along with the guidance & direction of the Operations Lead. For more details on the role, see below.",
+    "url": "/en/join-us/jp-project-manager"
+  },
+  {
+    "id": "en-job-jp-product-manager",
+    "lang": "en",
+    "title": "Product Manager",
+    "content": "This person will contribute on a part-time volunteer basis and collaborate closely with the development team, define the product roadmap, manage development progress and align with stakeholders.",
+    "url": "/en/join-us/jp-product-manager"
+  },
+  {
+    "id": "en-job-jp-executive-intern",
+    "lang": "en",
+    "title": "Executive Intern",
+    "content": "Work directly with the Founder and President to keep partnerships and cross-team priorities moving. Support thoughtful preparation and follow-through for meetings that advance Virufy's mission.",
+    "url": "/en/join-us/jp-executive-intern"
+  },
+  {
+    "id": "en-job-jp-ai-adoption-lead",
+    "lang": "en",
+    "title": "AI Adoption Lead",
+    "content": "Help teams across Virufy use AI tools effectively in their daily work. Build practical habits and simple workflows that save time while protecting sensitive information.",
+    "url": "/en/join-us/jp-ai-adoption-lead"
+  },
+  {
+    "id": "en-job-jp-hr-business-partner",
+    "lang": "en",
+    "title": "HR Business Partner",
+    "content": "Seeking a part-time, volunteer HR Partner to work as part of the management team.",
+    "url": "/en/join-us/jp-hr-business-partner"
+  },
+  {
+    "id": "en-job-jp-hr-administrative-assistant",
+    "lang": "en",
+    "title": "Human Resources Administrative Assistant",
+    "content": "Seeking an individual to assist in all HR-related administrative tasks. This person will report directly to the Human Resources Team Lead.",
+    "url": "/en/join-us/jp-hr-administrative-assistant"
+  },
+  {
+    "id": "en-job-jp-technical-recruiter",
+    "lang": "en",
+    "title": "Technical Recruiter",
+    "content": "Communicate with HR and Virufy leadership for the available positions and their requirements.",
+    "url": "/en/join-us/jp-technical-recruiter"
+  },
+  {
+    "id": "en-job-jp-corporate-attorney-it-oriented",
+    "lang": "en",
+    "title": "Corporate Attorney (IT Oriented)",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with Virufy management and globally-dispersed legal teams to help manage data privacy concerns for their local jurisdictions.",
+    "url": "/en/join-us/jp-corporate-attorney-it-oriented"
+  },
+  {
+    "id": "en-job-jp-paralegal",
+    "lang": "en",
+    "title": "Paralegal",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the Virufy globally-dispersed legal team.",
+    "url": "/en/join-us/jp-paralegal"
+  },
+  {
+    "id": "en-job-jp-business-analyst",
+    "lang": "en",
+    "title": "Business Analyst",
+    "content": "Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.",
+    "url": "/en/join-us/jp-business-analyst"
+  },
+  {
+    "id": "en-job-jp-python-programmer",
+    "lang": "en",
+    "title": "Python Programmer",
+    "content": "Looking for Python Programmers",
+    "url": "/en/join-us/jp-python-programmer"
+  },
+  {
+    "id": "en-job-jp-technical-writer",
+    "lang": "en",
+    "title": "Technical Writer",
+    "content": "Because of our commitment to client satisfaction, Virufy has grown into an industry leader. The driving force behind this commitment is an unwavering belief in clear and effective communications. We’re searching for an experienced technical writer to join our team and help take our client-focused services to new heights. The ideal candidate will have proven success in a highly technical field, such as software development, computer science, or engineering. Also important in this role are an ability to evaluate and analyze complex information and a natural desire to help people understand it.",
+    "url": "/en/join-us/jp-technical-writer"
+  },
+  {
+    "id": "en-job-jp-quality-assurance-engineer",
+    "lang": "en",
+    "title": "Quality Assurance Engineer",
+    "content": "We are a healthcare AI nonprofit startup focused on developing innovative solutions to combat COVID-19. Our mission is to leverage artificial intelligence and machine learning to create a mobile application that can detect the presence of COVID-19 through analysis of cough sounds. We are committed to improving public health and safety by providing accurate and accessible tools for early detection and prevention of infectious diseases.",
+    "url": "/en/join-us/jp-quality-assurance-engineer"
+  },
+  {
+    "id": "en-job-jp-aws-developer",
+    "lang": "en",
+    "title": "AWS Developer",
+    "content": "We are seeking an experienced AWS Developer to join our team. The ideal candidate will possess a strong background in building scalable, reliable, and maintainable services on AWS. You will collaborate with cross-functional teams to design, develop, and deploy applications and services on the AWS platform.",
+    "url": "/en/join-us/jp-aws-developer"
+  },
+  {
+    "id": "en-job-jp-aws-architect",
+    "lang": "en",
+    "title": "AWS Architect",
+    "content": "This Technical Architect will join a modernization effort from Monolithic architecture to Cloud based systems. This Architect will be providing technical leadership across multiple teams within our client’s organization to help establish standards, tools and help other teams gain perspective. They will be collaborating with key stakeholders to outline the design, implementation and adaption of several cloud-based solutions and technologies. This person needs to be comfortable evaluating API Platforms, Event-Based Architectures, Serverless Technologies, and Observability Platforms.",
+    "url": "/en/join-us/jp-aws-architect"
+  },
+  {
+    "id": "en-job-jp-aws-engineer",
+    "lang": "en",
+    "title": "AWS Engineer",
+    "content": "Virufy is on the lookout for an AWS Engineer willing to contribute on a volunteer basis. This role offers the chance to immerse oneself in cloud computing and infrastructure, especially within the Amazon Web Services environment, while making a meaningful impact.",
+    "url": "/en/join-us/jp-aws-engineer"
+  },
+  {
+    "id": "en-job-jp-cloud-engineer",
+    "lang": "en",
+    "title": "Cloud Engineer",
+    "content": "As Virufy expands into multiple countries, we need greater organization of our data. We have more than 700,000 cough samples from disparate sources—and growing. As such, the primary responsibility of this role is to build data pipelines from these external sources to a data warehouse. We’re on AWS, but pivoting towards open-source tooling.",
+    "url": "/en/join-us/jp-cloud-engineer"
+  },
+  {
+    "id": "en-job-jp-unix-administrator",
+    "lang": "en",
+    "title": "Unix Administrator",
+    "content": "Coming soon",
+    "url": "/en/join-us/jp-unix-administrator"
+  },
+  {
+    "id": "en-job-jp-grant-writer",
+    "lang": "en",
+    "title": "Grant Writer",
+    "content": "Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.",
+    "url": "/en/join-us/jp-grant-writer"
   },
   {
     "id": "en-story-intro",
@@ -884,7 +1318,7 @@
   {
     "id": "en-advisors-13",
     "lang": "en",
-    "title": "Faisal Cheema",
+    "title": "Faisal H. Cheema",
     "content": "Executive Clinical Advisor (Associate Professor of Biomedical & Clinical Sciences, Tilman J. Fertitta College of Medicine, University of Houston)",
     "url": "/en/advisors"
   },
@@ -955,7 +1389,7 @@
     "id": "en-advisors-23",
     "lang": "en",
     "title": "Dr. Les Atlas",
-    "content": "Chief Scientist (Professor of Electrical and Computer Engineering - University of Washington | Ph.D. Electrical Engineering, Stanford)",
+    "content": "Chief Scientist (In Memoriam) (Professor of Electrical and Computer Engineering - University of Washington | Ph.D. Electrical Engineering, Stanford)",
     "url": "/en/advisors"
   },
   {
@@ -1347,15 +1781,29 @@
     "id": "en-donate-options",
     "lang": "en",
     "title": "Choose how you’d like to give.",
-    "content": "Your support matters. Select a donation option below to get started. PayPal Contributions are processed directly through Virufy's PayPal account.",
+    "content": "Your support matters. Select a donation option below to get started. One-time gift Make a single gift of any amount. Contributions are processed directly through Virufy’s PayPal account. Monthly gift Give a little each month to support steady research progress. Choose the monthly option on the PayPal page.",
     "url": "/en/donate"
   },
   {
     "id": "en-donate-option-1",
     "lang": "en",
-    "title": "PayPal",
-    "content": "Contributions are processed directly through Virufy's PayPal account. Donate via PayPal",
+    "title": "One-time gift",
+    "content": "Make a single gift of any amount. Contributions are processed directly through Virufy’s PayPal account. Give once",
     "url": "https://www.paypal.com/us/fundraiser/charity/4348461"
+  },
+  {
+    "id": "en-donate-option-2",
+    "lang": "en",
+    "title": "Monthly gift",
+    "content": "Give a little each month to support steady research progress. Choose the monthly option on the PayPal page. Give monthly",
+    "url": "https://www.paypal.com/us/fundraiser/charity/4348461"
+  },
+  {
+    "id": "en-donate-matching",
+    "lang": "en",
+    "title": "Double your gift through your employer.",
+    "content": "Many employers match donations or give grants for volunteer hours. It often takes only a few minutes. 1. Check your employer’s program Ask your HR or community-giving team, or look on your intranet, for a matching-gift or volunteer-grant program. 2. Find Virufy Search your giving portal (for example Benevity, YourCause, Bright Funds or CyberGrants) for “Covid Detection Foundation” or by EIN 85-1865445. Virufy is our trade name. 3. Give and submit the request Donate through the portal, or give here and submit your receipt to the portal. Your employer then reviews the match. 4. Volunteers: request a grant If you volunteer with Virufy, log your hours in the same portal and request a volunteer grant, where your employer offers one.",
+    "url": "/en/donate"
   },
   {
     "id": "en-donate-banner",

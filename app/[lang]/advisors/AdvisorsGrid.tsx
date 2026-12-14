@@ -167,7 +167,11 @@ const AdvisorsGrid = ({ lang, advisorOrder }: AdvisorsGridProps) => {
                 } `}
               >
                 {/* Advisor Headshot */}
-                <div
+                <button
+                  type="button"
+                  className="block w-full"
+                  aria-expanded={isExpanded}
+                  aria-label={name}
                   onClick={() =>
                     setExpandedAdvisorIds((current) =>
                       current.includes(id)
@@ -176,7 +180,7 @@ const AdvisorsGrid = ({ lang, advisorOrder }: AdvisorsGridProps) => {
                     )
                   }
                 >
-                  <div className="mx-auto aspect-[3/4] w-3/4 cursor-pointer overflow-hidden rounded-full">
+                  <span className="mx-auto aspect-[3/4] w-3/4 cursor-pointer overflow-hidden rounded-full block">
                     <ExportedImage
                       className="h-full w-full object-cover"
                       src={img}
@@ -185,8 +189,8 @@ const AdvisorsGrid = ({ lang, advisorOrder }: AdvisorsGridProps) => {
                       width={375}
                       height={450}
                     />
-                  </div>
-                </div>
+                  </span>
+                </button>
 
                 {/* Advisor Information */}
                 <div className="w-full px-1 pb-2 font-bold text-black lg:px-2 lg:pb-2.5">
@@ -214,7 +218,10 @@ const AdvisorsGrid = ({ lang, advisorOrder }: AdvisorsGridProps) => {
                         rel="noopener noreferrer"
                         className="mt-2 inline-flex items-center justify-center self-center rounded-full border border-gray-300 bg-white p-2 text-gray-700 transition hover:bg-gray-100"
                         onClick={(event) => event.stopPropagation()}
-                        aria-label={`Open ${name} profile`}
+                        aria-label={sectionAdvisors.openProfile.replace(
+                          '{name}',
+                          name
+                        )}
                       >
                         <ArrowUpRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                       </a>

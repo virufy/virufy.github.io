@@ -5,6 +5,8 @@ import { resolve } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import {
   COLUMNS,
+  LANGS,
+  TRANSLATABLE,
   ROOT,
   parseCSV,
   encodeCSV,
@@ -15,26 +17,31 @@ import {
 } from './sync-jobs.mjs';
 
 const csv = (rows) =>
-  encodeCSV([COLUMNS, ...rows.map((row) => COLUMNS.map((key) => row[key] ?? ''))]);
+  encodeCSV([
+    COLUMNS,
+    ...rows.map((row) => COLUMNS.map((key) => row[key] ?? '')),
+  ]);
 // Controlled inputs keep sync behavior tests independent of the live Sheet
 // and of the historical seed exports.
 const seeds = Object.fromEntries(
   ['US', 'UAE', 'JP'].map((region) => [
     region,
-    csv([1, 2, 3].map((id) => ({
-      id: region === 'US' ? String(id) : `${region.toLowerCase()}-role-${id}`,
-      status: 'open',
-      title: `Fixture role ${id}`,
-      detail_title: `Fixture role ${id}`,
-      category: 'Fixture category',
-      location: 'Remote',
-      commitment: 'Flexible hours',
-      summary: `Fixture description ${id}`,
-      responsibilities: 'Help the team',
-      qualifications: 'Relevant experience',
-      desired_skills: 'Collaboration',
-      questions: 'Contact hr@virufy.org',
-    }))),
+    csv(
+      [1, 2, 3].map((id) => ({
+        id: region === 'US' ? String(id) : `${region.toLowerCase()}-role-${id}`,
+        status: 'open',
+        title: `Fixture role ${id}`,
+        detail_title: `Fixture role ${id}`,
+        category: 'Fixture category',
+        location: 'Remote',
+        commitment: 'Flexible hours',
+        summary: `Fixture description ${id}`,
+        responsibilities: 'Help the team',
+        qualifications: 'Relevant experience',
+        desired_skills: 'Collaboration',
+        questions: 'Contact hr@virufy.org',
+      }))
+    ),
   ])
 );
 const seed = seeds.US;
@@ -279,9 +286,82 @@ test('English field matches reuse translations across regions and IDs', async (t
   });
 });
 
+test('per-language Sheet columns replace the English fallback', async (t) => {
+  const root = await fixture(t);
+  const localized = TRANSLATABLE.flatMap((key) =>
+    LANGS.map((lang) => `${key}_${lang}`)
+  );
+  const columns = [...COLUMNS, ...localized];
+  const rows = validateCSV(seed);
+  const role = {
+    ...rows[0],
+    id: '77',
+    title: 'Translated role',
+    detail_title: 'Translated role (Volunteer)',
+    summary: 'A new English summary',
+    responsibilities: 'First task | Second task',
+    title_ja: '翻訳済みの役割',
+    summary_ja: '日本語の概要',
+    responsibilities_ja: '最初のタスク | 二番目のタスク',
+  };
+  const input = encodeCSV([
+    columns,
+    ...[...rows, role].map((row) => columns.map((key) => row[key] ?? '')),
+  ]);
+  assert.throws(
+    () => validateCSV(input.replace('title_ja', 'title_fr')),
+    /invalid columns/
+  );
+  await sync(input, root);
+  const ja = (await readData(root, 'ja', 'jobDetails')).data['77'];
+  const jaListing = (await readData(root, 'ja', 'jobListing')).data;
+  assert.equal(ja.description, '日本語の概要');
+  assert.deepEqual(ja.responsibilities, ['最初のタスク', '二番目のタスク']);
+  assert.equal(
+    jaListing.jobList.flatMap((g) => g.positions).find((p) => p.id === 77)
+      .title,
+    '翻訳済みの役割'
+  );
+  // Blank cells fall back to English and keep the role on the TODO list.
+  assert.equal(ja.title, 'Translated role (Volunteer)');
+  const es = (await readData(root, 'es', 'jobDetails')).data['77'];
+  assert.equal(es.description, 'A new English summary');
+  const todo = await readFile(
+    resolve(root, 'scripts/jobs/TRANSLATION_TODO.md'),
+    'utf8'
+  );
+  assert.match(todo, /- 77:/);
+  // Once every field has a translation in every language, the role leaves the TODO.
+  const full = { ...role };
+  for (const lang of LANGS) {
+    for (const key of TRANSLATABLE)
+      full[`${key}_${lang}`] = `${lang}:${role[key]}`;
+  }
+  await sync(
+    encodeCSV([
+      columns,
+      ...[...rows, full].map((row) => columns.map((key) => row[key] ?? '')),
+    ]),
+    root
+  );
+  assert.doesNotMatch(
+    await readFile(resolve(root, 'scripts/jobs/TRANSLATION_TODO.md'), 'utf8'),
+    /- 77:/
+  );
+  assert.equal(
+    (await readData(root, 'ar', 'jobDetails')).data['77'].description,
+    'ar:A new English summary'
+  );
+});
+
 test('published roles have unique IDs, titles, localized data and safe contact text', async () => {
-  const todo = await readFile(resolve(ROOT, 'scripts/jobs/TRANSLATION_TODO.md'), 'utf8');
-  const pending = new Set([...todo.matchAll(/^- ([a-z0-9-]+):/gm)].map((match) => match[1]));
+  const todo = await readFile(
+    resolve(ROOT, 'scripts/jobs/TRANSLATION_TODO.md'),
+    'utf8'
+  );
+  const pending = new Set(
+    [...todo.matchAll(/^- ([a-z0-9-]+):/gm)].map((match) => match[1])
+  );
   const english = (await readData(ROOT, 'en', 'jobDetails')).data;
   const englishIds = Object.keys(english).sort();
   const nonempty = (value, label) => {
@@ -298,9 +378,21 @@ test('published roles have unique IDs, titles, localized data and safe contact t
       return group.positions;
     });
     const ids = positions.map((position) => String(position.id));
-    assert.equal(new Set(ids).size, ids.length, `${lang}: duplicate listing IDs`);
-    assert.deepEqual(ids.slice().sort(), Object.keys(details).sort(), `${lang}: listing/detail IDs`);
-    assert.deepEqual(ids.slice().sort(), englishIds, `${lang}: missing localized roles`);
+    assert.equal(
+      new Set(ids).size,
+      ids.length,
+      `${lang}: duplicate listing IDs`
+    );
+    assert.deepEqual(
+      ids.slice().sort(),
+      Object.keys(details).sort(),
+      `${lang}: listing/detail IDs`
+    );
+    assert.deepEqual(
+      ids.slice().sort(),
+      englishIds,
+      `${lang}: missing localized roles`
+    );
     for (const position of positions) {
       const id = String(position.id);
       assert.match(id, /^(?:[1-9]\d*|[a-z][a-z0-9]*(?:-[a-z0-9]+)+)$/);
@@ -308,22 +400,39 @@ test('published roles have unique IDs, titles, localized data and safe contact t
       const detail = details[id];
       nonempty(detail.title, `${lang}/${id}: detail title`);
       assert.equal(typeof detail.description, 'string');
-      for (const key of ['hours', 'responsibilities', 'minQualifications', 'desiredSkills', 'questions']) {
+      for (const key of [
+        'hours',
+        'responsibilities',
+        'minQualifications',
+        'desiredSkills',
+        'questions',
+      ]) {
         assert.ok(Array.isArray(detail[key]), `${lang}/${id}: ${key}`);
-        for (const item of detail[key]) nonempty(item, `${lang}/${id}: ${key} item`);
+        for (const item of detail[key])
+          nonempty(item, `${lang}/${id}: ${key} item`);
       }
       // A whole English role in a non-English locale must be tracked for review.
       // Individual shared terms (e.g. titles and contact addresses) can be valid translations.
       if (lang !== 'en' && isDeepStrictEqual(detail, english[id])) {
-        assert.ok(pending.has(id), `${lang}/${id}: English fallback missing from TRANSLATION_TODO.md`);
+        assert.ok(
+          pending.has(id),
+          `${lang}/${id}: English fallback missing from TRANSLATION_TODO.md`
+        );
       }
     }
     for (const data of [listing, details]) {
-      const emails = JSON.stringify(data).match(/[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+/gi) ?? [];
-      assert.ok(emails.every((email) => email.toLowerCase() === 'hr@virufy.org'), `${lang}: unapproved email in job text`);
+      const emails =
+        JSON.stringify(data).match(
+          /[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+/gi
+        ) ?? [];
+      assert.ok(
+        emails.every((email) => email.toLowerCase() === 'hr@virufy.org'),
+        `${lang}: unapproved email in job text`
+      );
     }
   }
-  for (const id of pending) assert.ok(Object.hasOwn(english, id), `Stale translation TODO: ${id}`);
+  for (const id of pending)
+    assert.ok(Object.hasOwn(english, id), `Stale translation TODO: ${id}`);
 });
 
 test('invalid final region leaves all outputs unchanged', async (t) => {

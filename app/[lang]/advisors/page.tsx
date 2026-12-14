@@ -86,6 +86,7 @@ const AdvisorsPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
 
           {/* We unite from across the world to defeat... Title */}
           <Title
+            as="p"
             Text={titleImage}
             H="h4"
             TitleClassProps="text-[#151515] text-center text-2xl md:text-4xl max-w-[900px]"

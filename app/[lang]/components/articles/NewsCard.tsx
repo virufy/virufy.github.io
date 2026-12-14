@@ -49,7 +49,7 @@ const NewsCard = ({ image, date, title, subtitle, url }: NewsCardProps) => {
         </time>
 
         {/* Title */}
-        <h3 className="font-montserrat mt-2 text-xl font-semibold leading-[25px] tracking-[0px] text-black">
+        <h2 className="font-montserrat mt-2 text-xl font-semibold leading-[25px] tracking-[0px] text-black">
           <Link
             href={url}
             target="_blank"
@@ -58,7 +58,7 @@ const NewsCard = ({ image, date, title, subtitle, url }: NewsCardProps) => {
           >
             {title}
           </Link>
-        </h3>
+        </h2>
 
         {/* Subtitle */}
         {subtitle && (
