@@ -233,12 +233,6 @@ const jobListing: JobListing = {
       category: 'Management',
       positions: [
         {
-          title: 'Business Manager',
-          remote: 'Remote',
-          id: 9,
-          region: 'US',
-        },
-        {
           title: 'Project Manager',
           remote: 'Remote',
           id: 10,
@@ -422,12 +416,6 @@ const jobListing: JobListing = {
       category: 'Information Technology (IT)',
       positions: [
         {
-          title: 'Business Analyst',
-          remote: 'Remote',
-          id: 17,
-          region: 'US',
-        },
-        {
           title: 'Python Programmer',
           remote: 'Remote',
           id: 18,
@@ -530,12 +518,6 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'Business Analyst',
-          remote: 'Remote or Japan',
-          id: 'jp-business-analyst',
-          region: 'JP',
-        },
-        {
           title: 'Python Programmer',
           remote: 'Remote or Japan',
           id: 'jp-python-programmer',
@@ -586,14 +568,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Fundraising',
+      category: 'Marketing',
       positions: [
         {
-          title: 'Grant Writer',
+          title: 'Marketing Associate',
           remote: 'Remote',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: 'Fundraising',
+      positions: [
         {
           title: 'Grant Writer',
           remote: 'Remote or Dubai, UAE',
@@ -605,17 +592,6 @@ const jobListing: JobListing = {
           remote: 'Remote or Japan',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'Marketing',
-      positions: [
-        {
-          title: 'Marketing Associate',
-          remote: 'Remote',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },
