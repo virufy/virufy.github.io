@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: 'استكشف الفرص',
   tag: 'انضم إلى فريقنا',
   modal: {
+    closeLabel: 'إغلاق النافذة',
     text: 'هل تفهم أن هذه كلها وظائف غير مدفوعة، وظائف تطوعية؟',
     yes: 'نعم',
     no: 'لا',
@@ -232,12 +233,6 @@ const jobListing: JobListing = {
       category: 'الإدارة',
       positions: [
         {
-          title: 'مدير أعمال',
-          remote: 'بعيد',
-          id: 9,
-          region: 'US',
-        },
-        {
           title: 'مدير مشروع',
           remote: 'بعيد',
           id: 10,
@@ -333,7 +328,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'قائد الموارد البشرية',
           remote: 'بعيد',
           id: 'us-hr-lead',
           region: 'US',
@@ -420,12 +415,6 @@ const jobListing: JobListing = {
     {
       category: 'تكنولوجيا المعلومات (IT)',
       positions: [
-        {
-          title: 'محلل أعمال',
-          remote: 'بعيد',
-          id: 17,
-          region: 'US',
-        },
         {
           title: 'مبرمج بايثون',
           remote: 'بعيد',
@@ -529,12 +518,6 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'محلل أعمال',
-          remote: 'عن بُعد أو اليابان',
-          id: 'jp-business-analyst',
-          region: 'JP',
-        },
-        {
           title: 'مبرمج بايثون',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-python-programmer',
@@ -585,29 +568,6 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'جمع التبرعات',
-      positions: [
-        {
-          title: 'الكاتب غرانت',
-          remote: 'بعيد',
-          id: 27,
-          region: 'US',
-        },
-        {
-          title: 'الكاتب غرانت',
-          remote: 'عن بُعد أو دبي، الإمارات',
-          id: 'uae-grant-writer',
-          region: 'UAE',
-        },
-        {
-          title: 'الكاتب غرانت',
-          remote: 'عن بُعد أو اليابان',
-          id: 'jp-grant-writer',
-          region: 'JP',
-        },
-      ],
-    },
-    {
       category: 'التسويق',
       positions: [
         {
@@ -615,6 +575,23 @@ const jobListing: JobListing = {
           remote: 'بعيد',
           id: 'us-marketing-associate',
           region: 'US',
+        },
+      ],
+    },
+    {
+      category: 'جمع التبرعات',
+      positions: [
+        {
+          title: 'كاتب منح',
+          remote: 'عن بُعد أو دبي، الإمارات',
+          id: 'uae-grant-writer',
+          region: 'UAE',
+        },
+        {
+          title: 'كاتب منح',
+          remote: 'عن بُعد أو اليابان',
+          id: 'jp-grant-writer',
+          region: 'JP',
         },
       ],
     },

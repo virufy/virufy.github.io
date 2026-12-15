@@ -10,6 +10,16 @@ columns:
 `summary`, `responsibilities`, `qualifications`, `desired_skills`, `questions`,
 `hiring_manager`.
 
+Optional translation columns can follow at the far right, named
+`<column>_<lang>` for `ja`, `es` and `ar`, for example `title_ja`,
+`summary_es` or `responsibilities_ar`. Any of `title`, `detail_title`,
+`category`, `location`, `commitment`, `summary`, `responsibilities`,
+`qualifications`, `desired_skills` and `questions` can have one. A filled cell
+is used on that language's pages, with the same ` | ` list separator. A blank
+cell reuses an existing reviewed translation of the same English text, else
+shows English and lists the role in `TRANSLATION_TODO.md`. A role leaves the
+TODO once every field has a translation in every language.
+
 `id` and `hiring_manager` are optional columns. Keep existing US numeric IDs to
 preserve their URLs. A blank ID generates a lowercase region-prefixed title slug,
 for example `uae-executive-intern`. IDs must be unique across all tabs, including
@@ -29,6 +39,17 @@ text. Titles, categories, and locations are required, up to 300 characters.
 Other fields allow 20,000 characters, list items 4,000. Each CSV allows up to
 1,000 rows and 2 MB. Existing punctuation can use the literal escape `\u2014`.
 The Unix Administrator placeholder is preserved.
+
+## Google for Jobs
+
+Each role page carries schema.org `JobPosting` JSON-LD built by
+`scripts/jobs/job-posting.mjs` from the same synced data the page shows.
+`datePosted` comes from `app/i18n/jobPostingDates.json`, which the sync keeps:
+a role keeps its first-published date while open, a new role gets the sync
+date, and a closed role drops out (its page and markup go with it). There is
+no salary or closing date in the Sheet, so neither is emitted. Placeholder
+("Coming soon") roles, general applications and untranslated English
+fallbacks outside `/en` carry no markup.
 
 ## Repository configuration
 

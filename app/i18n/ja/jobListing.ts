@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: '募集職種を見る',
   tag: 'チームに参加する',
   modal: {
+    closeLabel: 'ダイアログを閉じる',
     text: 'これらがすべて無給のボランティアポジションであることをご理解いただけますか？',
     yes: 'はい',
     no: 'いいえ',
@@ -232,12 +233,6 @@ const jobListing: JobListing = {
       category: 'マネジメント',
       positions: [
         {
-          title: 'ビジネスマネージャー',
-          remote: 'リモート勤務',
-          id: 9,
-          region: 'US',
-        },
-        {
           title: 'プロジェクトマネージャー',
           remote: 'リモート勤務',
           id: 10,
@@ -333,7 +328,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'HRリード',
           remote: 'リモート勤務',
           id: 'us-hr-lead',
           region: 'US',
@@ -420,12 +415,6 @@ const jobListing: JobListing = {
     {
       category: '情報技術（IT）',
       positions: [
-        {
-          title: 'ビジネスアナリスト',
-          remote: 'リモート勤務',
-          id: 17,
-          region: 'US',
-        },
         {
           title: 'Pythonプログラマー',
           remote: 'リモート勤務',
@@ -529,12 +518,6 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'ビジネスアナリスト',
-          remote: 'リモートまたは日本',
-          id: 'jp-business-analyst',
-          region: 'JP',
-        },
-        {
           title: 'Pythonプログラマー',
           remote: 'リモートまたは日本',
           id: 'jp-python-programmer',
@@ -585,14 +568,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: '資金調達',
+      category: 'マーケティング',
       positions: [
         {
-          title: '助成金ライター',
+          title: 'マーケティング担当者',
           remote: 'リモート勤務',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: '資金調達',
+      positions: [
         {
           title: '助成金ライター',
           remote: 'リモートまたはUAE・ドバイ',
@@ -604,17 +592,6 @@ const jobListing: JobListing = {
           remote: 'リモートまたは日本',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'マーケティング',
-      positions: [
-        {
-          title: 'マーケティング担当者',
-          remote: 'リモート勤務',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },

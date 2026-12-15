@@ -39,8 +39,8 @@ const PublicationsContent: PublicationsPage = {
   newsCards: [
     {
       title:
-        'Soporte organizativo y de liderazgo y su relación con la motivación de los voluntarios en una startup sin fines de lucro con enfoque remoto',
-      date: 'Septiembre 2026',
+        'Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup',
+      date: 'Julio de 2026',
       subText: '',
       url: 'https://link.springer.com/article/10.1186/s43093-026-00914-6',
       contentType: 'publications',
@@ -50,7 +50,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Transformando las Lecciones de Startup en Ciencia: Nuestra Experiencia en NSF I-Corps Es Ahora una Publicación Revisada por Pares. El Descubrimiento de Clientes No Es Solo Validación—Puede Transformar un Negocio Entero',
+        'The Double Pivot: A Mixed-Methods Case Study of the NSF I-Corps Customer Discovery Process in a University-Spun Health AI Venture',
       date: 'Julio de 2026',
       subText: '',
       url: 'https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107',
@@ -81,7 +81,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Mejorando la inscripción en ensayos clínicos para la recolección de datos de IA basada en teléfonos inteligentes: Un análisis metodológico de intervenciones basadas en incentivos conductuales (nudges)',
+        'Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions',
       date: 'Diciembre 2025',
       subText: '',
       url: 'https://sabeconomics.org/ojs/index.php/jbep/article/view/232',
@@ -91,8 +91,8 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Transformador Multimodal Jerárquico para Detección Automática de COVID-19',
-      date: 'Octubre 2022',
+        'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
+      date: 'Agosto 2022',
       subText: '',
       url: 'https://dl.acm.org/doi/10.1145/3556384.3556414',
       contentType: 'publications',
@@ -101,7 +101,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Calculadora de Covid 19: impacto socioeconómico positivo en EE. UU.',
+        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
       date: 'Enero 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.11109',
@@ -111,7 +111,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Uso del aprendizaje profundo con grandes conjuntos de datos agregados para la clasificación de COVID-19 a partir de la tos',
+        'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
       date: 'Enero 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.01669',
@@ -121,7 +121,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Desafíos y oportunidades en la implementación de sistemas de inteligencia artificial para la tos COVID-19',
+        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
       date: 'Septiembre 2021',
       subText: '',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/',
@@ -131,10 +131,10 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: Aplicabilidad global de conjuntos de datos clínicos y de colaboración colectiva para la detección mediante IA de COVID-19 a partir de la tos',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
       date: 'Noviembre 2020',
       subText: '',
-      url: 'https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract',
+      url: 'https://arxiv.org/abs/2011.13320',
       contentType: 'publications',
       image: '/images/sevenNews/publications/November_26_2020.png',
       year: 2020,

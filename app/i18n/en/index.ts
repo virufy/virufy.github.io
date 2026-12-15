@@ -21,6 +21,7 @@ import teamLeads from './teamLeads';
 import donate from './donate';
 import blogPosts, { blogPageContent } from './blogPosts';
 import sevenNews from './news';
+import press from './press';
 
 const enMetadata: I18nData = {
   ai,
@@ -48,6 +49,7 @@ const enMetadata: I18nData = {
     blogPageContent,
   },
   sevenNews,
+  press,
 };
 
 export default enMetadata;

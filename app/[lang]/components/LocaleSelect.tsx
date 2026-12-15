@@ -93,7 +93,7 @@ const LocaleSelect = ({ lang, onDropdownChange }: LocaleSelectProps) => {
     <div className="w-full md:relative md:inline-block" ref={dropdownRef}>
       <button
         onClick={toggleDropdown}
-        className={`flex items-center bg-transparent pb-1 pt-2 text-xl text-black focus:outline-none md:font-bold md:hover:font-bold lg:w-20 lg:border-none lg:p-3 lg:px-0 lg:font-medium lg:text-black ${
+        className={`flex items-center bg-transparent pb-1 pt-2 text-xl text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 md:font-bold md:hover:font-bold lg:w-20 lg:border-none lg:p-3 lg:px-0 lg:font-medium lg:text-black ${
           dropdownOpen
             ? 'rounded-full border-2 border-sky-800 px-4'
             : 'rounded-full'

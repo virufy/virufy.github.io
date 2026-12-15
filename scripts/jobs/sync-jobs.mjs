@@ -20,6 +20,26 @@ export const COLUMNS = [
   'hiring_manager',
 ];
 export const REGIONS = ['US', 'UAE', 'JP'];
+// Optional per-language columns, e.g. title_ja, summary_es, questions_ar. When a
+// cell is filled it is used for that language; blank cells fall back to an existing
+// reviewed translation of the same English text, else to English (listed in the TODO).
+export const LANGS = ['ja', 'es', 'ar'];
+export const TRANSLATABLE = [
+  'title',
+  'detail_title',
+  'category',
+  'location',
+  'commitment',
+  'summary',
+  'responsibilities',
+  'qualifications',
+  'desired_skills',
+  'questions',
+];
+export const LOCALIZED = TRANSLATABLE.flatMap((key) =>
+  LANGS.map((lang) => `${key}_${lang}`)
+);
+const baseKey = (key) => (LOCALIZED.includes(key) ? key.slice(0, -3) : key);
 const LISTS = {
   commitment: 'hours',
   responsibilities: 'responsibilities',
@@ -97,7 +117,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     COLUMNS.filter(
       (key) => !['id', 'hiring_manager', 'location'].includes(key)
     ).some((key) => !header.includes(key)) ||
-    header.some((key) => !COLUMNS.includes(key))
+    header.some((key) => !COLUMNS.includes(key) && !LOCALIZED.includes(key))
   ) {
     throw new Error(
       `CSV has invalid columns. Supported columns: ${COLUMNS.join(', ')}`
@@ -117,7 +137,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     );
     for (const [key, value] of Object.entries(row)) {
       const limit = ['title', 'detail_title', 'category', 'location'].includes(
-        key
+        baseKey(key)
       )
         ? 300
         : 20000;
@@ -156,7 +176,7 @@ export function validateCSV(text, region = 'US', known = new Map()) {
     for (const key of ['title', 'detail_title', 'category', 'location']) {
       if (!row[key].trim()) fail(`${key} is required`);
     }
-    for (const key of Object.keys(LISTS)) {
+    for (const key of header.filter((key) => baseKey(key) in LISTS)) {
       if (
         row[key] &&
         row[key].split(' | ').some((item) => !item.trim() || item.length > 4000)
@@ -355,7 +375,27 @@ function render(module, name, data) {
   );
 }
 
-export async function syncJobs(inputs, root = ROOT) {
+// First date each open role was published, for the JobPosting datePosted field. Kept while the
+// role stays open, dropped when it closes, so a reopened role counts as a new posting.
+export const POSTING_DATES = 'app/i18n/jobPostingDates.json';
+
+export function postingDates(rows, previous, today) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error('Invalid sync date');
+  return Object.fromEntries(
+    rows.map((row) => [
+      row.id,
+      /^\d{4}-\d{2}-\d{2}$/.test(previous?.[row.id] ?? '')
+        ? previous[row.id]
+        : today,
+    ])
+  );
+}
+
+export async function syncJobs(
+  inputs,
+  root = ROOT,
+  { today = new Date().toISOString().slice(0, 10) } = {}
+) {
   if (!inputs || REGIONS.some((region) => typeof inputs[region] !== 'string')) {
     throw new Error('All three regional CSVs are required');
   }
@@ -411,6 +451,9 @@ export async function syncJobs(inputs, root = ROOT) {
       let missing = false;
       const translate = (column, getValue) => {
         if (lang === 'en') return getValue(row.id, row);
+        // A filled per-language column in the Sheet wins.
+        const own = row[`${column}_${lang}`]?.trim();
+        if (own) return column in LISTS ? own.split(' | ') : own;
         const candidates = [...oldRows.values()].filter(
           (old) => old[column] === row[column]
         );
@@ -492,6 +535,17 @@ export async function syncJobs(inputs, root = ROOT) {
         '\n'
       : 'No roles need translation.\n');
   changes.push([todoPath, todo]);
+  const datesPath = resolve(root, POSTING_DATES);
+  let previousDates = {};
+  try {
+    previousDates = JSON.parse(await readFile(datesPath, 'utf8'));
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  changes.push([
+    datesPath,
+    JSON.stringify(postingDates(rows, previousDates, today), null, 2) + '\n',
+  ]);
   // All parsing, validation and rendering finish before any file is changed.
   for (const [path, content] of changes) {
     let current;

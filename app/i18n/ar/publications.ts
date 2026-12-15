@@ -38,8 +38,8 @@ const PublicationsContent: PublicationsPage = {
   newsCards: [
     {
       title:
-        'الدعم التنظيمي والقيادي وعلاقته بدافعية المتطوعين في مؤسسة ناشئة غير ربحية تعتمد نهج العمل عن بُعد كأولوية',
-      date: 'سبتمبر 2026',
+        'Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup',
+      date: 'يوليو 2026',
       subText: '',
       url: 'https://link.springer.com/article/10.1186/s43093-026-00914-6',
       contentType: 'publications',
@@ -49,7 +49,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'تحويل دروس الشركات الناشئة إلى علم: تجربتنا في برنامج NSF I-Corps أصبحت الآن بحثاً منشوراً ومُحكَّماً. إن عملية "استكشاف العملاء" لا تقتصر على مجرد التحقق من الفرضيات، بل يمكنها إحداث تحول جذري في المشروع بأكمله.',
+        'The Double Pivot: A Mixed-Methods Case Study of the NSF I-Corps Customer Discovery Process in a University-Spun Health AI Venture',
       date: 'يوليو 2026',
       subText: '',
       url: 'https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107',
@@ -80,7 +80,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'تحسين التسجيل في التجارب السريرية لجمع البيانات بالذكاء الاصطناعي المعتمد على الهواتف الذكية: تحليل منهجي للتدخلات القائمة على التوجيه السلوكي (Nudge)',
+        'Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions',
       date: 'ديسمبر 2025',
       subText: '',
       url: 'https://sabeconomics.org/ojs/index.php/jbep/article/view/232',
@@ -89,8 +89,9 @@ const PublicationsContent: PublicationsPage = {
       year: 2025,
     },
     {
-      title: 'محول متعدد النماذج الهرمي للكشف التلقائي عن COVID-19',
-      date: 'أكتوبر 2022',
+      title:
+        'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
+      date: 'أغسطس 2022',
       subText: '',
       url: 'https://dl.acm.org/doi/10.1145/3556384.3556414',
       contentType: 'publications',
@@ -99,7 +100,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'آلة حساب COVID-19 -- التأثير الإيجابي على الاقتصاد والمجتمع في الولايات المتحدة',
+        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
       date: 'يناير 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.11109',
@@ -109,7 +110,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'استخدام التعلم العميق مع مجموعات بيانات كبيرة مجمعة لتصنيف COVID-19 من السعال',
+        'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
       date: 'يناير 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.01669',
@@ -119,7 +120,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'التحديات والفرص في نشر أنظمة الذكاء الاصطناعي للكشف عن COVID-19 من السعال',
+        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
       date: 'سبتمبر 2021',
       subText: '',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/',
@@ -129,10 +130,10 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: إمكانية التطبيق العالمي لمجموعات البيانات السريرية والجمعية من أجل اكتشاف الذكاء الاصطناعي لكوفيد-19 من خلال السعال',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
       date: 'نوفمبر 2020',
       subText: '',
-      url: 'https://ui.adsabs.harvard.edu/abs/2020arXiv201113320C/abstract',
+      url: 'https://arxiv.org/abs/2011.13320',
       contentType: 'publications',
       image: '/images/sevenNews/publications/November_26_2020.png',
       year: 2020,

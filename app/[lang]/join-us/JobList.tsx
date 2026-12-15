@@ -110,7 +110,7 @@ const JobList = ({
                 <button
                   className="text-lg font-bold text-black"
                   onClick={closeModalAndGoToPreviousPage}
-                  aria-label="Close modal"
+                  aria-label={modal.closeLabel}
                 >
                   X
                 </button>

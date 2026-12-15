@@ -1,15 +1,6 @@
 import { pageMetadata } from '@/app/i18n/metadata';
-
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
-}) {
-  return pageMetadata(params.lang, 'publications');
-}
-
 import { type Locale } from '@/i18n-config';
-import SevenPublicationsClient from './SevenPublicationsClient';
+import ArticlesClient from '../components/articles/ArticlesClient';
 import enPublicationsContent from '@/app/i18n/en/publications';
 import esPublicationsContent from '@/app/i18n/es/publications';
 import jaPublicationsContent from '@/app/i18n/ja/publications';
@@ -22,10 +13,14 @@ const publicationsContentMap: Record<Locale, typeof enPublicationsContent> = {
   ar: arPublicationsContent,
 };
 
+export function generateMetadata({ params }: { params: { lang: Locale } }) {
+  return pageMetadata(params.lang, 'publications');
+}
 
 export default function Page({ params }: { params: { lang: Locale } }) {
   return (
-    <SevenPublicationsClient
+    <ArticlesClient
+      section="publications"
       params={params}
       content={publicationsContentMap[params.lang]}
     />

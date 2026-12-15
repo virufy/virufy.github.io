@@ -226,34 +226,6 @@ const jobDetails: JobDetails = {
     desiredSkills: [],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
-  '9': {
-    title: 'Business Manager',
-    description:
-      'Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the Virufy management and development team to help manage the overall business, product, and finances.',
-    region: 'US',
-    hours: ['10+ hours per week on a part-time volunteer basis.'],
-    responsibilities: [
-      'Define business funding needs and manage the fundraising process.',
-      'Track our accounts receivable/accounts payable.',
-      'Coordinate the grant writing process with our grants team.',
-      'Prioritize tasks and ensure they are successfully achieved.',
-      'Develop, implement, and maintain budgets and any financial records.',
-      'Product management, where appropriate.',
-      'Communicate with internal team and external stakeholders.',
-    ],
-    minQualifications: [
-      'This position is only open to candidates in the US.',
-      'Academic studies in Business Administration or Finance.',
-      'Organized, collaborative, and detail-oriented.',
-      'Exceptional communication skills.',
-      'Strong sense of responsibility and can carry out tasks independently.',
-    ],
-    desiredSkills: [
-      'Previous experience in non-profit organization (including research or internship).',
-      'Experience living and working in various countries & continents.',
-    ],
-    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
-  },
   '10': {
     title: 'Project Manager',
     description:
@@ -455,43 +427,6 @@ const jobDetails: JobDetails = {
     desiredSkills: [
       'Previous experience in non-profit organizations (including research or internship).',
       'Fluency in Spanish and/or Brazilian Portuguese.',
-    ],
-    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
-  },
-  '17': {
-    title: 'Business Analyst',
-    description:
-      'Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.',
-    region: 'US',
-    hours: [
-      'Time commitment of 10+ hours per week.',
-      'Duration commitment of 6+ months.',
-      'PM will need to set weekly meetings with relevant stakeholders, defined by the availability of all attendees.',
-      'Review and respond to Slack and Email messages daily.',
-    ],
-    responsibilities: [
-      'Partner with stakeholders across business units (ex: sales, finance, security, compliance) to develop analyses and documentation in a collaborative way, communicating effectively and efficiently with production, managerial, and executive teams.',
-      'Evaluate, analyze, and communicate systems requirements on a continuing basis, and maintain systems processes, including the delivery of monthly status reports to all appropriate parties.',
-      'Author and update internal and external documentation, and formally initiate and deliver requirements and documentation, including results into academic formats, e.g. research papers.',
-      'Conduct daily systems analytics to maximize effectiveness and troubleshoot problems.',
-      'Develop meaningful and lasting relationships with partners for optimized systems integration, and respond to questions and concerns from managers and executives with supporting research and recommendations.',
-    ],
-    minQualifications: [
-      'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
-      'High School Graduate or College Degree.',
-      'Valid Photo ID (Drivers License or Passport).',
-      '2 or more years of experience in analytics and systems development.',
-      'Medium proficiency programming Python, SQL and database management.',
-      'Proven analytical abilities.',
-      'Experience in generating process documentation and reports.',
-      'Excellent communication skills, with an ability to translate data into actionable insights.',
-    ],
-    desiredSkills: [
-      'Bachelor’s degree (or equivalent) in information technology or computer science.',
-      'Strong working knowledge of relevant Microsoft applications, including Visio.',
-      'Proven ability to manage projects and user testing.',
-      'Extensive experience with data visualization.',
-      'High proficiency in technical writing.',
     ],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
@@ -779,25 +714,6 @@ const jobDetails: JobDetails = {
       'Exceptional communication skills.',
       'Strong sense of responsibility.',
     ],
-    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
-  },
-  '27': {
-    title: 'Grant Writer',
-    description:
-      'Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.',
-    region: 'US',
-    hours: ['Minimum 5 hours per week (flexible).'],
-    responsibilities: [
-      'Prepare detailed documents on open RFAs and funding opportunities.',
-      'Search relevant scientific literature specific to each grant\'s scope, prepare applications and compile bibliographies.',
-      'Clinical experience is a plus.',
-    ],
-    minQualifications: [
-      'Excellent writing, communication, and organizational skills.',
-      'Familiarity with health technology or related fields is a plus.',
-      'Ability to work independently and as part of a team.',
-    ],
-    desiredSkills: [],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },
   'us-executive-intern': {
@@ -2137,10 +2053,11 @@ const jobDetails: JobDetails = {
       'Experience recruiting talent, especially in a virtual setting.',
     ],
     desiredSkills: [
-      'Non-profit or early stage start-up experience in the US or Latin America.',
+      'Non-profit or early stage start-up experience in Japan.',
       'A minimum of five years of HR experience is desired.',
-      'Latin American cultural empathy and proficiency in Spanish/Portuguese in addition to English.',
-      'Available during several hours of the North / South America time zones (6am - 9pm PT).',
+      'Business-level proficiency in Japanese and English.',
+      'Knowledge of Japanese employment law and labor practices.',
+      'Available during several hours of Japan business hours (JST).',
       'Responsive on weekdays and weekends for quick tasks, e.g. onboarding.',
     ],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
@@ -2253,43 +2170,6 @@ const jobDetails: JobDetails = {
     desiredSkills: [
       'Previous experience in non-profit organizations (including research or internship).',
       'Fluency in Spanish and/or Brazilian Portuguese.',
-    ],
-    questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
-  },
-  'jp-business-analyst': {
-    title: 'Business Analyst',
-    description:
-      'Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.',
-    region: 'JP',
-    hours: [
-      'Time commitment of 10+ hours per week.',
-      'Duration commitment of 6+ months.',
-      'PM will need to set weekly meetings with relevant stakeholders, defined by the availability of all attendees.',
-      'Review and respond to Slack and Email messages daily.',
-    ],
-    responsibilities: [
-      'Partner with stakeholders across business units (ex: sales, finance, security, compliance) to develop analyses and documentation in a collaborative way, communicating effectively and efficiently with production, managerial, and executive teams.',
-      'Evaluate, analyze, and communicate systems requirements on a continuing basis, and maintain systems processes, including the delivery of monthly status reports to all appropriate parties.',
-      'Author and update internal and external documentation, and formally initiate and deliver requirements and documentation, including results into academic formats, e.g. research papers.',
-      'Conduct daily systems analytics to maximize effectiveness and troubleshoot problems.',
-      'Develop meaningful and lasting relationships with partners for optimized systems integration, and respond to questions and concerns from managers and executives with supporting research and recommendations.',
-    ],
-    minQualifications: [
-      'Legally authorized to work in the United States (We do not sponsor H-1B Visas).',
-      'High School Graduate or College Degree.',
-      'Valid Photo ID (Drivers License or Passport).',
-      '2 or more years of experience in analytics and systems development.',
-      'Medium proficiency programming Python, SQL and database management.',
-      'Proven analytical abilities.',
-      'Experience in generating process documentation and reports.',
-      'Excellent communication skills, with an ability to translate data into actionable insights.',
-    ],
-    desiredSkills: [
-      'Bachelor’s degree (or equivalent) in information technology or computer science.',
-      'Strong working knowledge of relevant Microsoft applications, including Visio.',
-      'Proven ability to manage projects and user testing.',
-      'Extensive experience with data visualization.',
-      'High proficiency in technical writing.',
     ],
     questions: ['Reach out to hr@virufy.org and we will get back to you promptly.'],
   },

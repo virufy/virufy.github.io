@@ -24,6 +24,7 @@ interface FAQHeader {
 }
 
 interface FAQInput extends ImageText {
+  searchLabel: string;
   placeholder: string;
 }
 

@@ -43,13 +43,13 @@ jobs:
       - name: Validate and sync
         if: steps.config.outputs.enabled == 'true'
         run: |
-          node --test scripts/jobs/sync-jobs.test.mjs
+          node --test scripts/jobs/sync-jobs.test.mjs scripts/jobs/job-posting.test.mjs
           node scripts/jobs/sync-jobs.mjs
       - name: Open review pull request
         if: steps.config.outputs.enabled == 'true'
         shell: bash
         run: |
-          git add app/i18n/{en,ja,es,ar}/jobListing.ts app/i18n/{en,ja,es,ar}/jobDetails.ts scripts/jobs/TRANSLATION_TODO.md
+          git add app/i18n/{en,ja,es,ar}/jobListing.ts app/i18n/{en,ja,es,ar}/jobDetails.ts app/i18n/jobPostingDates.json scripts/jobs/TRANSLATION_TODO.md
           if git diff --cached --quiet; then
             echo '::notice::No job changes.'
             exit 0

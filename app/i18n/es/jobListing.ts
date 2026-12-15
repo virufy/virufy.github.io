@@ -11,6 +11,7 @@ const jobListing: JobListing = {
   titlebuttonText: 'Explorar oportunidades',
   tag: 'Únete a nuestro equipo',
   modal: {
+    closeLabel: 'Cerrar ventana',
     text:
       '¿Entiendes que todos estos puestos son sin remuneración y voluntarios?',
     yes: 'Sí',
@@ -233,12 +234,6 @@ const jobListing: JobListing = {
       category: 'Gestión',
       positions: [
         {
-          title: 'Gerente de Negocios',
-          remote: 'Remoto',
-          id: 9,
-          region: 'US',
-        },
-        {
           title: 'Gerente de Proyectos',
           remote: 'Remoto',
           id: 10,
@@ -334,7 +329,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'HR Lead',
+          title: 'Líder de Recursos Humanos',
           remote: 'Remoto',
           id: 'us-hr-lead',
           region: 'US',
@@ -421,12 +416,6 @@ const jobListing: JobListing = {
     {
       category: 'Tecnología de la Información (TI)',
       positions: [
-        {
-          title: 'Analista de Negocios',
-          remote: 'Remoto',
-          id: 17,
-          region: 'US',
-        },
         {
           title: 'Programador Python',
           remote: 'Remoto',
@@ -530,12 +519,6 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'Analista de Negocios',
-          remote: 'Remoto o Japón',
-          id: 'jp-business-analyst',
-          region: 'JP',
-        },
-        {
           title: 'Programador Python',
           remote: 'Remoto o Japón',
           id: 'jp-python-programmer',
@@ -586,14 +569,19 @@ const jobListing: JobListing = {
       ],
     },
     {
-      category: 'Recaudación de fondos',
+      category: 'Marketing',
       positions: [
         {
-          title: 'Redactor/a de Subvenciones',
+          title: 'Asistente de marketing',
           remote: 'Remoto',
-          id: 27,
+          id: 'us-marketing-associate',
           region: 'US',
         },
+      ],
+    },
+    {
+      category: 'Recaudación de fondos',
+      positions: [
         {
           title: 'Redactor/a de Subvenciones',
           remote: 'Remoto o Dubái, EAU',
@@ -605,17 +593,6 @@ const jobListing: JobListing = {
           remote: 'Remoto o Japón',
           id: 'jp-grant-writer',
           region: 'JP',
-        },
-      ],
-    },
-    {
-      category: 'Marketing',
-      positions: [
-        {
-          title: 'Asistente de marketing',
-          remote: 'Remoto',
-          id: 'us-marketing-associate',
-          region: 'US',
         },
       ],
     },
