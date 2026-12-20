@@ -10,46 +10,7 @@ export function generateMetadata({
   return pageMetadata(params.lang, 'home');
 }
 
+// Organization and WebSite JSON-LD is rendered site-wide by app/[lang]/layout.tsx.
 export default function HomePage({ params }: { params: { lang: Locale } }) {
-  const structuredData = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': ['Organization', 'NGO'],
-        '@id': 'https://virufy.org/#organization',
-        name: 'Virufy',
-        url: 'https://virufy.org/',
-        logo: 'https://virufy.org/images/logos/virufy.svg',
-        sameAs: [
-          'https://www.linkedin.com/company/virufy/',
-          'https://x.com/VirufyOrg',
-          'https://x.com/virufy_japan',
-          'https://www.instagram.com/virufy/',
-          'https://www.tiktok.com/@virufy',
-          'https://www.youtube.com/@virufy1993',
-        ],
-        description: pageMetadata(params.lang, 'home').description,
-      },
-      {
-        '@type': 'WebSite',
-        '@id': 'https://virufy.org/#website',
-        url: 'https://virufy.org/',
-        name: 'Virufy',
-        inLanguage: params.lang,
-        publisher: { '@id': 'https://virufy.org/#organization' },
-      },
-    ],
-  };
-
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
-        }}
-      />
-      <HomeClient params={params} />
-    </>
-  );
+  return <HomeClient params={params} />;
 }
