@@ -4,8 +4,8 @@ const amilsStory: AmilsStory = {
   heroSection: {
     tag: 'アミルのご紹介',
     title: [
-      { type: 'text', text: '私たちの' },
-      { type: 'span', text: '創業者・CEO について' },
+      { type: 'text', text: '創業者・CEO：' },
+      { type: 'span', text: 'アミル・カンザダ博士' },
     ],
     text: '博士（工学）（福井大学、2026年）。元カリフォルニア大学バークレー校 MBA および工学修士（データサイエンス）ジョイントディグリープログラム学生。福井大学 特任助教。',
   },

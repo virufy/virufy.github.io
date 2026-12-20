@@ -307,7 +307,7 @@ const people: People = {
       shirin: {
         img: '/images/advisors/shirin-hasan.webp',
         name: 'Shirin Hasan',
-        role: 'Asesora de Asuntos Regulatorios',
+        role: 'Asesora de asuntos clínicos, médicos y regulatorios',
         texts: [
           'Ex Directora de Asuntos Clínicos, Medtronic',
           'M.S., Bioquímica, Universidad de Mumbai',
@@ -327,7 +327,7 @@ const people: People = {
       amir: {
         img: '/images/advisors/AmirKhan.webp',
         name: 'Amir Khan',
-        role: 'Asesor ejecutivo de Gravitas',
+        role: 'Asesor ejecutivo (Digital Gravitas)',
         texts: [
           'CEO Digital Gravitas Silicon Valley',
           'Instituto de Moda Burgo, Milán',

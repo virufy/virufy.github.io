@@ -106,7 +106,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'Virufy lanza su app beta en Colombia, brindando detección de COVID-19 en casa a 4.500 usuarios',
+        'Virufy lanza su app beta en Colombia, brindando detección de COVID-19 en casa a 4 500 usuarios',
       date: 'Febrero de 2023',
       subText: '',
       url: '/es/news/beta-app-release-2023',
@@ -126,7 +126,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'Esta app busca diagnosticar Covid-19 con solo toser frente al teléfono',
+        'Esta app busca diagnosticar COVID-19 con solo toser frente al teléfono',
       date: 'Febrero de 2021',
       subText: 'Forbes, México',
       url: 'https://www.forbes.com.mx/emprendedores-app-diagnostico-covid-19-toser-telefono/',

@@ -25,7 +25,7 @@ const press: PressPageContent = {
     short:
       'Virufy is a nonprofit research organization developing AI acoustic screening: cough and breathing sounds, analyzed on any smartphone, as a scalable, noninvasive complement to standard respiratory diagnostics. Founded in 2020 by Stanford students, Virufy is at the research stage and is not a medical test.',
     longLabel: 'Long description (about 150 words)',
-    long: "Virufy is a nonprofit research organization developing AI acoustic screening: cough and breathing sounds, analyzed on any smartphone, as a scalable, noninvasive complement to standard respiratory diagnostics. Our technology is at the research stage and is not a medical test. Virufy was founded in 2020, during the early days of the COVID-19 pandemic, by a group of Stanford students. What began as a student research effort grew into global volunteer recruitment and clinical studies. Our mission is to make early detection accessible, private, and affordable for all, especially in low-income and underserved regions. We work with universities, NGOs, and governments to advance research and maximize global impact. Virufy is building the world's largest open cough audio dataset to advance respiratory health research, with 250,000+ recordings collected, 5+ countries reached, 250+ active volunteers and 10+ research partners.",
+    long: "Virufy is a nonprofit research organization developing AI acoustic screening: cough and breathing sounds, analyzed on any smartphone, as a scalable, noninvasive complement to standard respiratory diagnostics. Our technology is at the research stage and is not a medical test. Virufy was founded in 2020, during the early days of the COVID-19 pandemic, by a group of Stanford students. What began as a student research effort grew into global volunteer recruitment and clinical studies. Our mission is to make early detection accessible, private, and affordable for all, especially in low-income and underserved regions. We work with universities, NGOs, and governments to advance research and maximize global impact. Virufy is building the world's largest open cough audio dataset to advance respiratory health research, with 256,600 PCR-tested patients in clinical studies, 5+ countries reached, 250+ active volunteers and 10+ research partners.",
   },
   facts: {
     title: 'Fact sheet',
@@ -44,8 +44,8 @@ const press: PressPageContent = {
         sourcePath: '',
       },
       {
-        fact: 'Cough recordings collected',
-        value: '250,000+',
+        fact: 'PCR-tested patients in clinical studies',
+        value: '256,600',
         source: 'Home page, Our Impact at a Glance',
         sourcePath: '',
       },

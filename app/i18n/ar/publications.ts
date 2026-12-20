@@ -90,7 +90,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
+        'Hierarchical Multi-modal Transformer for Automatic Detection of كوفيد-19',
       date: 'أغسطس 2022',
       subText: '',
       url: 'https://dl.acm.org/doi/10.1145/3556384.3556414',
@@ -100,7 +100,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
+        'Using a Novel كوفيد-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a كوفيد-19 Pre-Screening Solution (AI/ML)',
       date: 'يناير 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.11109',
@@ -110,7 +110,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
+        'Using Deep Learning with Large Aggregated Datasets for كوفيد-19 Classification from Cough',
       date: 'يناير 2022',
       subText: '',
       url: 'https://arxiv.org/abs/2201.01669',
@@ -120,7 +120,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
+        'Challenges and Opportunities in Deploying كوفيد-19 Cough AI Systems',
       date: 'سبتمبر 2021',
       subText: '',
       url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8421112/',
@@ -130,7 +130,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of كوفيد-19 from Cough',
       date: 'نوفمبر 2020',
       subText: '',
       url: 'https://arxiv.org/abs/2011.13320',

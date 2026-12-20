@@ -265,7 +265,18 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   </p>
                   <p className="text-black">{impactSection.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
-                    {impactSection.cardsubtext[i]}
+                    {i === 0 ? (
+                      <a
+                        href="https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-blue-600"
+                      >
+                        {impactSection.cardsubtext[i]}
+                      </a>
+                    ) : (
+                      impactSection.cardsubtext[i]
+                    )}
                   </span>
                 </div>
               ))}

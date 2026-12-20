@@ -4,8 +4,8 @@ const amilsStory: AmilsStory = {
   heroSection: {
     tag: 'Conoce a Amil',
     title: [
-      { type: 'text', text: 'Conoce a nuestro ' },
-      { type: 'span', text: 'Fundador y CEO' },
+      { type: 'text', text: 'Fundador y CEO: ' },
+      { type: 'span', text: 'Dr. Amil Khanzada' },
     ],
     text: 'Doctor en Ingeniería (Universidad de Fukui, 2026). Exalumno de MBA y Maestría en Ingeniería (Ciencia de Datos) con doble titulación en UC Berkeley. Profesor asistente especialmente designado, Universidad de Fukui, Japón',
   },
@@ -39,7 +39,7 @@ const amilsStory: AmilsStory = {
         date: '2022',
       },
       {
-        title: '2023: Innovación estratégica e NSF I-Corps',
+        title: '2023: Innovación estratégica y NSF I-Corps',
         text: 'Tras la conclusión de la emergencia de salud pública, Amil guió a Virufy a través del programa I-Corps de la National Science Foundation (NSF). Viajó extensamente por los EE. UU. para realizar cientos de entrevistas, definiendo un sólido modelo operativo para que la IA acústica detecte amenazas respiratorias más allá del COVID-19.',
         image: '/images/amilsStory/amil-2023-strategic-innovation.webp',
         date: '2023',
@@ -52,7 +52,7 @@ const amilsStory: AmilsStory = {
       },
       {
         title: '2025: Escala global y detección multipatología',
-        text: 'Amil lanzó operaciones en Dubái, asegurando una asociación crítica con un organismo del ministerio de salud para validar y desplegar tecnología de detección de COVID/Gripe. Esta iniciativa se centró en lograr una vigilancia de salud poblacional a gran escala y fortalecer la infraestructura de salud pública.',
+        text: 'Amil lanzó operaciones en Dubái, asegurando una asociación crítica con un organismo del ministerio de salud para validar y desplegar tecnología de detección de COVID-19/Gripe. Esta iniciativa se centró en lograr una vigilancia de salud poblacional a gran escala y fortalecer la infraestructura de salud pública.',
         image: '/images/amilsStory/amil-2025-middle-east.webp',
         date: '2025',
       },
@@ -75,7 +75,7 @@ const amilsStory: AmilsStory = {
   banner: {
     title: 'Construido en asociación con una red global',
     text: 'Junto con socios académicos, industriales y sin fines de lucro, Amil y el equipo de Virufy están ampliando el acceso al cribado respiratorio impulsado por IA en todo el mundo.',
-    buttonText: 'Ver nuestros patrocinadores',
+    buttonText: 'Ver quiénes nos apoyan',
     url: '/supporters',
   },
 };

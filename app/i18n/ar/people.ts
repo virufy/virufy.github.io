@@ -22,7 +22,7 @@ const people: People = {
   },
   sectionAdvisors: {
     openProfile: 'فتح الملف الشخصي لـ {name}',
-    title: 'المستشارين',
+    title: 'المستشارون',
     advisors: {
       kara: {
         img: '/images/advisors/kara-meister.webp',
@@ -82,7 +82,7 @@ const people: People = {
       },
       madhav: {
         img: '/images/advisors/madhav-datt.webp',
-        name: 'مادهف دات',
+        name: 'مادهاف دات',
         role: 'مستشار تنفيذي غير ربحي',
         texts: [
           'مؤسس - Green the Gene',
@@ -205,7 +205,7 @@ const people: People = {
       khwaja: {
         img: '/images/advisors/khwaja-shaik.webp',
         name: 'خواجة شيك',
-        role: 'الرئيس التنفيذي للتكنولوجيا - IBM',
+        role: 'كبير مسؤولي التكنولوجيا (CTO) - IBM',
         texts: [
           'MOSH، نائب رئيس مجلس الإدارة، عضو مجلس الإدارة',
           'عضو مجلس إدارة - جامعة شمال فلوريدا لتكنولوجيا المعلومات',
@@ -291,7 +291,7 @@ const people: People = {
       shirin: {
         img: '/images/advisors/shirin-hasan.webp',
         name: 'شيرين حسن',
-        role: 'مستشار الشؤون السريرية والطبية والتنظيمية',
+        role: 'مستشارة الشؤون السريرية والطبية والتنظيمية',
         texts: [
           'الرئيس السابق للشؤون السريرية، مدترونيك',
           'ماجستير، الكيمياء الحيوية، جامعة سان خوزيه  / ستانفورد',
@@ -311,7 +311,7 @@ const people: People = {
       amir: {
         img: '/images/advisors/AmirKhan.webp',
         name: 'أمير خان',
-        role: 'مستشار الجاذبية التنفيذية',
+        role: 'مستشار تنفيذي (Digital Gravitas)',
         texts: [
           'الرئيس التنفيذي لشركة Digital Gravitas في وادي السيليكون',
           'معهد مودا بورجو، ميلانو',

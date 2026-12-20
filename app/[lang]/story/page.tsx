@@ -183,7 +183,18 @@ const SevenSupporters = ({
                   </p>
                   <p className="text-black">{section4.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
-                    {section4.cardsubtext[i]}
+                    {i === 0 ? (
+                      <a
+                        href="https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-blue-600"
+                      >
+                        {section4.cardsubtext[i]}
+                      </a>
+                    ) : (
+                      section4.cardsubtext[i]
+                    )}
                   </span>
                 </div>
               ))}

@@ -15,7 +15,7 @@ const footer: Footer = {
             content: [
               {
                 type: 'text',
-                text: 'La Fundación para la Detección del Covid (“Virufy”, “nosotros” o “nuestro”), una corporación sin fines de lucro de California ubicada en 4546, El Camino Real, B10 #614, Los Altos, código postal 94022, Estados Unidos de América, respeta tu privacidad y se compromete a procesar tu información personal de acuerdo con la ley. Esta Política de Cookies (“Política”) explica cómo Virufy utiliza cookies y tecnologías similares para procesar tu información personal que nos proporcionas cuando visitas nuestro sitio web (www.virufy.org) (“Sitio web”) o participas en nuestra encuesta de investigación para la compilación de un conjunto de datos necesario para el desarrollo de algoritmos de inteligencia artificial (IA) para la detección de COVID-19 basada en dispositivos.',
+                text: 'The Covid Detection Foundation (“Virufy”, “nosotros” o “nuestro”), una corporación sin fines de lucro de California ubicada en 4546, El Camino Real, B10 #614, Los Altos, código postal 94022, Estados Unidos de América, respeta tu privacidad y se compromete a procesar tu información personal de acuerdo con la ley. Esta Política de Cookies (“Política”) explica cómo Virufy utiliza cookies y tecnologías similares para procesar tu información personal que nos proporcionas cuando visitas nuestro sitio web (www.virufy.org) (“Sitio web”) o participas en nuestra encuesta de investigación para la compilación de un conjunto de datos necesario para el desarrollo de algoritmos de inteligencia artificial (IA) para la detección de COVID-19 basada en dispositivos.',
               },
             ],
           },
@@ -70,22 +70,22 @@ const footer: Footer = {
               },
               {
                 type: 'text',
-                text: ': Esta política de cookies será tratada bajo la Ley Argentina 25.326 de Protección de Datos Personales.',
+                text: ': Esta política de cookies será tratada bajo la Ley Argentina 25 326 de Protección de Datos Personales.',
               },
             ],
           },
 
-          // Brazil
+          // Brasil
           {
             type: 'list',
             content: [
               {
                 type: 'bold',
-                text: 'Brazil',
+                text: 'Brasil',
               },
               {
                 type: 'text',
-                text: ': Esta política de cookies será tratada bajo la Ley General de Protección de Datos Personales, número 13.709 / 2018 de Brasil (la “LGPD”).',
+                text: ': Esta política de cookies será tratada bajo la Ley General de Protección de Datos Personales, número 13 709 / 2018 de Brasil (la “LGPD”).',
               },
             ],
           },
@@ -472,7 +472,7 @@ const footer: Footer = {
         ],
       },
       {
-        question: 'Brazil',
+        question: 'Brasil',
         answer: [
           {
             type: 'paragraph',
@@ -609,7 +609,7 @@ const footer: Footer = {
     ],
   },
   personalInfo: {
-    title: 'No Vendas Mi Información Personal',
+    title: 'No vendas mi información personal',
     body: [
       {
         question:
@@ -704,7 +704,7 @@ const footer: Footer = {
   IntellectualProperty: {
     title: 'Propiedad intelectual ',
     body: 'La tecnología y los servicios que ofrece Virufy están protegidos por patentes en Estados Unidos y otras jurisdicciones.',
-    patentTitle: 'Protegido por la patente estadounidense n.° 12.444.502.',
+    patentTitle: 'Protegido por la patente estadounidense n.º 12,444,502.',
     addpatentpending: 'Patentes adicionales pendientes.',
   },
 };
