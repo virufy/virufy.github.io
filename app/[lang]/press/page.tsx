@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../i18n';
+import { withSeo } from '@/app/i18n/metadata';
 import { ColorProps, TextSizeProps } from '../themes';
 
 export async function generateStaticParams() {
@@ -14,7 +15,7 @@ export function generateMetadata({
   params: { lang: Locale };
 }): Metadata {
   const { press } = usei18n(lang);
-  return { title: press.meta.title, description: press.meta.description };
+  return withSeo(lang, 'press', press.meta.title, press.meta.description);
 }
 
 // Internal links in the shared data are written as /en/...; point them at the current language.

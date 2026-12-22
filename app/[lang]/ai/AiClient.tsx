@@ -71,7 +71,7 @@ export default function AiPage({
           </div>
           <div className="relative flex justify-center pb-10 pt-10 md:pt-0">
             <a
-              href="/demo"
+              href="/demo/"
               className={`inline-block rounded-full px-6 py-3 text-white ${TextSizeProps.p} ${ColorProps.bgGradientReverse}`}
             >
               {heroSection.demoApp}

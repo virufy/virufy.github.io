@@ -35,7 +35,7 @@ const TopicCard = ({
         selectedTopic === title ? ColorProps.bgGradientReverse : 'bg-white'
       }`}
     >
-      <h3
+      <span
         className={
           selectedTopic === title
             ? 'text-xs text-white sm:text-sm md:text-base'
@@ -43,7 +43,7 @@ const TopicCard = ({
         }
       >
         {title}
-      </h3>
+      </span>
     </button>
   );
 };
