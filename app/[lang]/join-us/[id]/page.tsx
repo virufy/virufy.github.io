@@ -194,6 +194,7 @@ const JobDetailPage = ({
                       Text={jobDetailSectionTitles.responsibilities}
                       H={'h4'}
                       TitleClassProps={'w-[97%] lg:mb-3 text-start '}
+                      as="h2"
                     />
                   </div>
                 </div>
@@ -221,6 +222,7 @@ const JobDetailPage = ({
                       Text={jobDetailSectionTitles.minQualifications}
                       H={'h4'}
                       TitleClassProps={'w-[97%] lg:mb-3 text-start '}
+                      as="h2"
                     />
                   </div>
                 </div>
@@ -248,6 +250,7 @@ const JobDetailPage = ({
                       Text={jobDetailSectionTitles.desiredSkills}
                       H={'h4'}
                       TitleClassProps={'w-[97%] lg:mb-3 text-start '}
+                      as="h2"
                     />
                   </div>
                 </div>
@@ -275,6 +278,7 @@ const JobDetailPage = ({
                       Text={jobDetailSectionTitles.hours}
                       H={'h4'}
                       TitleClassProps={'w-[97%] lg:mb-3 text-start '}
+                      as="h2"
                     />
                   </div>
                 </div>
@@ -302,6 +306,7 @@ const JobDetailPage = ({
                       Text={jobDetailSectionTitles.questions}
                       H={'h4'}
                       TitleClassProps={'w-[97%] lg:mb-3 text-start '}
+                      as="h2"
                     />
                   </div>
                 </div>
