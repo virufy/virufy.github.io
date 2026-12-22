@@ -1,20 +1,17 @@
 'use client';
 
-import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import { VirufyLogo } from '@/public/images/jobListing';
 import ExportedImage from 'next-image-export-optimizer';
 import { useState, useEffect, useRef } from 'react';
-import { usei18n } from '@/app/i18n';
+import type { CookieModal } from '@/app/i18n/types/cookiemodal';
 import ReactGA from 'react-ga4';
 import { usePathname } from 'next/navigation';
 
-const CookieBanner = ({ lang }: { lang: Locale }) => {
+const CookieBanner = ({ cookieModal }: { cookieModal: CookieModal }) => {
   const pathname = usePathname();
 
-  const {
-    cookieModal: { text, yes, no },
-  } = usei18n(lang);
+  const { text, yes, no } = cookieModal;
 
   const [showBanner, setShowBanner] = useState(false);
   const [hasConsent, setHasConsent] = useState(false);

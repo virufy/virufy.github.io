@@ -1,6 +1,6 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 import type { Locale } from '@/i18n-config';
-import HomeClient from './HomeClient';
+import HomeClient from './HomeServer'; // wraps HomeClient, passes only the home strings
 
 export function generateMetadata({
   params,

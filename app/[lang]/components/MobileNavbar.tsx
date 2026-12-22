@@ -8,7 +8,7 @@ import ExportedImage from 'next-image-export-optimizer';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useState, useRef, useMemo } from 'react';
-import { usei18n } from '../../i18n';
+import type { NavbarType } from '@/app/i18n/types/navbar';
 import LocaleSelect from './LocaleSelect';
 import useSearch from '@/utils/useSearch';
 import debounce from 'lodash.debounce';
@@ -18,24 +18,28 @@ interface AccordionItem {
   links: { label: string; href: string }[];
 }
 
-export default function MobileNavbar({ lang }: { lang: Locale }) {
+export default function MobileNavbar({
+  lang,
+  navbar: labels,
+}: {
+  lang: Locale;
+  navbar: NavbarType;
+}) {
   const {
-    navbar: {
-      home,
-      ourTechnology,
-      aboutUs,
-      media,
-      faq,
-      donate,
-      joinUs,
-      searchPlaceholder,
-      openMenu,
-      closeMenu,
-      openSearch,
-      closeSearch,
-      noResultsPlaceholder,
-    },
-  } = usei18n(lang);
+    home,
+    ourTechnology,
+    aboutUs,
+    media,
+    faq,
+    donate,
+    joinUs,
+    searchPlaceholder,
+    openMenu,
+    closeMenu,
+    openSearch,
+    closeSearch,
+    noResultsPlaceholder,
+  } = labels;
 
   const [navbarOpen, setNavbarOpen] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
@@ -251,7 +255,10 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
       links: [
         { label: aboutUs?.section || '', href: `/${lang}/story` },
         { label: aboutUs?.advisors || '', href: `/${lang}/advisors` },
-        { label: aboutUs?.leadership || 'Leadership Team', href: `/${lang}/leadership` },
+        {
+          label: aboutUs?.leadership || 'Leadership Team',
+          href: `/${lang}/leadership`,
+        },
         { label: aboutUs?.ourFounder || '', href: `/${lang}/amils-story` },
         { label: aboutUs?.ourSupporters || '', href: `/${lang}/supporters` },
         {
