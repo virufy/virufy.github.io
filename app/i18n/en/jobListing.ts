@@ -44,19 +44,19 @@ const jobListing: JobListing = {
       category: 'General',
       positions: [
         {
-          title: 'General Volunteer Application',
+          title: 'General Job Application',
           remote: 'Remote',
           id: 26,
           region: 'US',
         },
         {
-          title: 'General Volunteer Application',
+          title: 'General Job Application',
           remote: 'Remote or Dubai, UAE',
           id: 'uae-general-job-application',
           region: 'UAE',
         },
         {
-          title: 'General Volunteer Application',
+          title: 'General Job Application',
           remote: 'Remote or Japan',
           id: 'jp-general-job-application',
           region: 'JP',
