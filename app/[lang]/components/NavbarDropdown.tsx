@@ -8,12 +8,14 @@ interface NavbarDropdownProps {
   subtext?: string[];
   links: { label: string; href: string; subtext?: string }[];
   activePath?: string;
+  textSize?: string;
 }
 
 export default function NavbarDropdown({
   label,
   links,
   activePath = '',
+  textSize = 'lg:text-[18px]',
 }: NavbarDropdownProps) {
   const [open, setOpen] = useState(false);
   const [isMobileView, setIsMobileView] = useState(false);
@@ -63,7 +65,9 @@ export default function NavbarDropdown({
         onMouseEnter={() => !isMobileView && setOpen(true)}
         onMouseLeave={() => !isMobileView && setOpen(false)}
         onClick={() => setOpen((prev) => !prev)}
-        className={`flex cursor-pointer items-center gap-1 py-2 text-[16px] font-semibold lg:text-[18px] ${
+        aria-expanded={open}
+        aria-haspopup="true"
+        className={`flex cursor-pointer items-center gap-1 py-2 text-[16px] font-semibold ${textSize} ${
           isParentActive ? 'text-blue-600' : 'text-black hover:text-blue-600'
         }`}
       >

@@ -51,6 +51,11 @@ export default function Navbar({ lang }: { lang: Locale }) {
 
   const { results, performSearch, clearResults, isReady } = useSearch(lang);
 
+  /** Spanish labels are long enough to collide with the logo and search
+   * icon between 1265px and 1440px, so tighten spacing there. */
+  const compactNav = lang === 'es';
+  const navTextSize = compactNav ? 'xl:text-[18px]' : 'lg:text-[18px]';
+
   /** Constants */
   const SCREEN_SIZE = 1265;
   const DEBOUNCE_DELAY = 400;
@@ -229,7 +234,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
             debouncedSearch(value);
           }
         }}
-        className="h-[40px] w-full rounded-full bg-white px-4 pr-10 text-[14px] text-[#26364b] outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition placeholder:text-[#64748b]"
+        className="h-[40px] w-full rounded-full bg-white px-4 pe-10 text-[14px] text-[#26364b] outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition placeholder:text-[#64748b]"
       />
 
       {query && (
@@ -240,7 +245,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
             clearResults();
             setHasSearched(false);
           }}
-          className="absolute right-3 top-1/2 flex -translate-y-1/2 items-center justify-center text-[#64748b] transition-colors hover:text-blue-500"
+          className="absolute end-3 top-1/2 flex -translate-y-1/2 items-center justify-center text-[#64748b] transition-colors hover:text-blue-500"
           aria-label={clearSearch}
         >
           <svg
@@ -267,7 +272,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
     return (
       <ul
         ref={dropdownRef}
-        className="absolute right-[42px] top-[48px] z-[200] max-h-96 w-[400px] max-w-[90vw] overflow-y-auto rounded-md border border-gray-200 bg-white p-2 shadow-xl"
+        className="absolute end-[42px] top-[48px] z-[200] max-h-96 w-[400px] max-w-[90vw] overflow-y-auto rounded-md border border-gray-200 bg-white p-2 shadow-xl"
         onClick={(event) => event.stopPropagation()}
       >
         {results.filter((result) => result.url).length > 0 ? (
@@ -347,7 +352,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
           <Link
             href={`/${lang}`}
             onClick={handleNavClick}
-            className="absolute left-8 top-1/2 -translate-y-1/2 transition-opacity hover:opacity-90"
+            className="absolute start-8 top-1/2 -translate-y-1/2 transition-opacity hover:opacity-90"
           >
             <ExportedImage
               src={VirufyLogo}
@@ -366,13 +371,17 @@ export default function Navbar({ lang }: { lang: Locale }) {
               'left-1/2'
             } -translate-x-1/2`}
           >
-            <ul className="flex items-center gap-[29px] whitespace-nowrap">
+            <ul
+              className={`flex items-center whitespace-nowrap ${
+                compactNav ? 'gap-4 xl:gap-[29px]' : 'gap-[29px]'
+              }`}
+            >
               {/* Home */}
               <li>
                 <Link
                   href={`/${lang}`}
                   onClick={handleNavClick}
-                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 lg:text-[18px] ${
+                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 ${navTextSize} ${
                     activeLink === 'Home'
                       ? 'text-blue-600'
                       : 'text-black hover:text-blue-600'
@@ -387,7 +396,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                 <Link
                   href={`/${lang}/ai`}
                   onClick={handleNavClick}
-                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 lg:text-[18px] ${
+                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 ${navTextSize} ${
                     activeLink === 'Technology'
                       ? 'text-blue-600'
                       : 'text-black hover:text-blue-600'
@@ -434,6 +443,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                     },
                   ]}
                   activePath={currPathname}
+                  textSize={navTextSize}
                 />
               </li>
 
@@ -459,6 +469,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                     },
                   ]}
                   activePath={currPathname}
+                  textSize={navTextSize}
                 />
               </li>
 
@@ -467,7 +478,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                 <Link
                   href={`/${lang}/faq`}
                   onClick={handleNavClick}
-                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 lg:text-[18px] ${
+                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 ${navTextSize} ${
                     activeLink === 'FAQ'
                       ? 'text-blue-600'
                       : 'text-black hover:text-blue-600'
@@ -482,7 +493,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                 <Link
                   href={`/${lang}/join-us`}
                   onClick={handleNavClick}
-                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 lg:text-[18px] ${
+                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 ${navTextSize} ${
                     activeLink === 'Join Us'
                       ? 'text-blue-600'
                       : 'text-black hover:text-blue-600'
@@ -497,7 +508,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                 <Link
                   href={`/${lang}/donate`}
                   onClick={handleNavClick}
-                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 lg:text-[18px] ${
+                  className={`py-2 text-[16px] font-semibold transition-colors duration-200 ${navTextSize} ${
                     activeLink === 'Donate'
                       ? 'text-blue-600'
                       : 'text-black hover:text-blue-600'
@@ -513,7 +524,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
           {/* RIGHT SIDE                                             */}
           {/* ===================================================== */}
 
-          <div className="absolute right-8 top-1/2 flex -translate-y-1/2 items-center gap-4">
+          <div className="absolute end-8 top-1/2 flex -translate-y-1/2 items-center gap-4">
             {/* ================================================= */}
             {/* SEARCH                                             */}
             {/* ================================================= */}
@@ -566,7 +577,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
 
             <div className="rounded-full bg-gradient-to-b from-[#2a9d8f] to-[#0e72c9] p-[1px]">
               <div
-                className={`flex h-[42px] items-center rounded-full border border-[#0879d1] pl-4 text-[14px] font-medium text-[#26364b] ${
+                className={`flex h-[42px] items-center rounded-full border border-[#0879d1] ps-4 text-[14px] font-medium text-[#26364b] ${
                   localeOpen ? 'bg-white' : 'bg-[#f5f8fa]'
                 } `}
               >
@@ -825,7 +836,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
               {/* Mobile locale */}
               <div className="mt-2 flex justify-start">
                 <div className="rounded-full bg-gradient-to-b from-[#2a9d8f] to-[#0e72c9] p-[1px]">
-                  <div className="flex h-[42px] items-center rounded-full border border-[#0879d1] bg-white pl-4 pr-2 text-sm font-semibold text-[#26364b]">
+                  <div className="flex h-[42px] items-center rounded-full border border-[#0879d1] bg-white pe-2 ps-4 text-sm font-semibold text-[#26364b]">
                     <LocaleSelect
                       lang={lang}
                       onDropdownChange={(open) => setLocaleOpen(open)}

@@ -144,7 +144,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
   };
 
   const renderSearchInput = () => (
-    <div className="relative ml-2">
+    <div className="relative ms-2">
       <input
         ref={inputRef}
         type="text"
@@ -163,7 +163,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
         className="w-40 rounded-full border border-black px-10 py-1 text-black placeholder-black focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 sm:w-52"
       />
       {/* Search icon inside input */}
-      <div className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-black">
+      <div className="pointer-events-none absolute start-3 top-1/2 -translate-y-1/2 text-black">
         <svg
           className="h-4 w-4"
           fill="none"
@@ -185,7 +185,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
           clearResults();
           setHasSearched(false);
         }}
-        className="absolute right-2 top-1/2 -translate-y-1/2 cursor-pointer text-black"
+        className="absolute end-2 top-1/2 -translate-y-1/2 cursor-pointer text-black"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -391,7 +391,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
                   </button>
 
                   {openAccordion === section.label && (
-                    <ul className="ml-4 mt-1 flex flex-col gap-2">
+                    <ul className="ms-4 mt-1 flex flex-col gap-2">
                       {section.links.map((link) => (
                         <li key={link.href}>
                           <Link
@@ -400,7 +400,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
                             className={`block w-full ${
                               normalizePath(link.href) ===
                               normalizePath(currPathname)
-                                ? 'border-l-2 border-blue-600 pl-2 font-semibold text-blue-600'
+                                ? 'border-s-2 border-blue-600 ps-2 font-semibold text-blue-600'
                                 : 'text-black'
                             }`}
                           >
@@ -450,7 +450,7 @@ export default function MobileNavbar({ lang }: { lang: Locale }) {
               }
             >
               <li
-                className={`w-full text-sm font-semibold text-black ${localeOpen ? 'bg-white' : 'rounded-full bg-white pl-4'}`}
+                className={`w-full text-sm font-semibold text-black ${localeOpen ? 'bg-white' : 'rounded-full bg-white ps-4'}`}
                 //make sure to match locale select styles when open vs closed
               >
                 <LocaleSelect
