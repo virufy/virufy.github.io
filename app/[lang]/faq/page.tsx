@@ -9,9 +9,9 @@ export function generateMetadata({
 }
 
 import FAQClient from './FAQClient';
+import { usei18n } from '../../i18n';
 import { type Locale } from '@/i18n-config';
 
-
 export default function Page({ params }: { params: { lang: Locale } }) {
-  return <FAQClient params={params} />;
+  return <FAQClient params={params} faq={usei18n(params.lang).faq} />;
 }

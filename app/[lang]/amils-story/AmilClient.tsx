@@ -2,7 +2,7 @@
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import ExportedImage from 'next-image-export-optimizer';
-import { usei18n } from '../../i18n';
+import type { AmilsStory } from '@/app/i18n/types/amilsStory';
 import { BgHeader, AmilHeadshot } from '@/public/images/amilsStory/index';
 import InfoIcon from '@/public/images/icons/icon-info-blue-tag.png';
 import { ColorProps, TextSizeProps } from '../themes';
@@ -13,18 +13,13 @@ import ArrowDownIcon from '@/public/images/icons/icon-arrow-down.png';
 
 export default function AmilsStoryPage({
   params: { lang },
+  amilsStory,
 }: {
   params: { lang: Locale };
+  amilsStory: AmilsStory;
 }) {
-  const {
-    amilsStory: {
-      heroSection,
-      storySection,
-      milestoneSection,
-      oywSection,
-      banner,
-    },
-  } = usei18n(lang);
+  const { heroSection, storySection, milestoneSection, oywSection, banner } =
+    amilsStory;
 
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
