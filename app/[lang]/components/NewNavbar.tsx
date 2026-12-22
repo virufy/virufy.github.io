@@ -233,7 +233,7 @@ export default function Navbar({
             debouncedSearch(value);
           }
         }}
-        className="h-[40px] w-full rounded-full bg-white px-4 pr-10 text-[14px] text-[#26364b] outline-none transition placeholder:text-[#64748b] focus-visible:ring-2 focus-visible:ring-blue-600"
+        className="h-[40px] w-full rounded-full bg-white px-4 pr-10 text-[14px] text-[#26364b] outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition placeholder:text-[#64748b]"
       />
 
       {query && (

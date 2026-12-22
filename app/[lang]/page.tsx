@@ -1,7 +1,6 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 import type { Locale } from '@/i18n-config';
-import HomeClient from './HomeClient';
-import { usei18n } from '../i18n';
+import HomeClient from './HomeServer'; // wraps HomeClient, passes only the home strings
 
 export function generateMetadata({
   params,
@@ -50,7 +49,7 @@ export default function HomePage({ params }: { params: { lang: Locale } }) {
           __html: JSON.stringify(structuredData).replace(/</g, '\\u003c'),
         }}
       />
-      <HomeClient params={params} home={usei18n(params.lang).home} />
+      <HomeClient params={params} />
     </>
   );
 }
