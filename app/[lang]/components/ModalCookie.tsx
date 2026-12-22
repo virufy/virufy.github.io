@@ -7,6 +7,7 @@ import ExportedImage from 'next-image-export-optimizer';
 import { useState, useEffect, useRef } from 'react';
 import { usei18n } from '@/app/i18n';
 import ReactGA from 'react-ga4';
+import { loadHotjar } from '@/utils/loadHotjar';
 import { usePathname } from 'next/navigation';
 
 const CookieBanner = ({ lang }: { lang: Locale }) => {
@@ -59,6 +60,7 @@ const CookieBanner = ({ lang }: { lang: Locale }) => {
           send_page_view: false,
         },
       });
+      loadHotjar();
       analyticsInitialized.current = true;
     }
 
