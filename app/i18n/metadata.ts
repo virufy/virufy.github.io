@@ -88,5 +88,29 @@ export function blogContent(lang: Locale, slug: string) {
 
 export function blogMetadata(lang: Locale, slug: string): Metadata {
   const { title, description } = blogContent(lang, slug);
-  return withSeo(lang, `blog/${slug}`, `${title} | Virufy`, description);
+  const metadata = withSeo(
+    lang,
+    `blog/${slug}`,
+    `${title} | Virufy`,
+    description
+  );
+  // Post bodies exist only in English (every locale renders
+  // app/i18n/en/blogPosts), so all four URLs point search engines at the
+  // English original instead of competing as duplicates.
+  return {
+    ...metadata,
+    alternates: { canonical: `https://virufy.org/en/blog/${slug}/` },
+  };
+}
+
+// Pages that only forward visitors elsewhere (short bio links, application
+// forms) should not be indexed or listed in the sitemap.
+export function redirectStubMetadata(
+  lang: Locale,
+  page: MetadataPage
+): Metadata {
+  return {
+    ...pageMetadata(lang, page),
+    robots: { index: false, follow: true },
+  };
 }
