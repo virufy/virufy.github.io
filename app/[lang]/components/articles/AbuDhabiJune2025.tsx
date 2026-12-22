@@ -83,6 +83,7 @@ const AbuDhabiJune2025 = () => {
           </div>
           <div>
             <h1 className="font-bold">Key Moments</h1>
+            <ul className="list-disc ps-6">
             <li>
               Closed-door workshop with DoH Abu Dhabi leadership on April 16.
             </li>
@@ -94,6 +95,7 @@ const AbuDhabiJune2025 = () => {
               Visit to RAK Hospital and RAKMHSU for clinical research talks on
               April 18.
             </li>
+            </ul>
           </div>
           <div>
             <p>
