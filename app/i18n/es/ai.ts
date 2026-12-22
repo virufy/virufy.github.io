@@ -14,7 +14,7 @@ const Ai: Ai = {
     aiSlides: [
       {
         title: 'Recopilación de datos',
-        text: 'Simplemente registre una tos breve usando nuestra aplicación web fácil de usar. La interfaz lo guía para capturar una muestra de tos natural de alta calidad en condiciones constantes, lo que garantiza un audio óptimo para un análisis respiratorio preciso.',
+        text: 'Simplemente registra una tos breve usando nuestra aplicación web fácil de usar. La interfaz te guía para capturar una muestra de tos natural de alta calidad en condiciones constantes, lo que garantiza un audio óptimo para un análisis respiratorio preciso.',
         image: '/images/ai/carousel-image-1.webp',
       },
       {

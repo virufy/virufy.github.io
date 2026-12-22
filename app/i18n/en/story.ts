@@ -54,15 +54,15 @@ const story: Story = {
     title: 'Our Impact at a Glance',
     subtitle:
       "Building the world's largest open cough audio dataset to advance respiratory health research globally.",
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256,600', '5+', '250+', '10+'],
     cardtext: [
-      'Cough Samples Collected',
+      'PCR-Tested Patients in Clinical Studies',
       'Countries Reached',
       'Active Volunteers',
       'Research Partners',
     ],
     cardsubtext: [
-      'Contributing to global research',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Building a truly global dataset',
       'Student and researchers',
       'Universities and institutions',

@@ -12,12 +12,12 @@ const jobListing: JobListing = {
   tag: 'انضم إلى فريقنا',
   modal: {
     closeLabel: 'إغلاق النافذة',
-    text: 'هل تفهم أن هذه كلها وظائف غير مدفوعة، وظائف تطوعية؟',
+    text: 'هل تفهم أن هذه كلها أدوار تطوعية غير مدفوعة الأجر؟',
     yes: 'نعم',
     no: 'لا',
   },
-  placeholder: 'ابحث عن وظيفة...',
-  positiontitle: 'الوظائف الشاغرة',
+  placeholder: 'ابحث عن دور تطوعي...',
+  positiontitle: 'الأدوار التطوعية المتاحة',
   positionsubtitle:
     'إذا كان هناك دور يروق لك، فنحن نود أن نسمع منك. نحن نرحب بالمساهمين من جميع الخلفيات ونقدر التجارب المتنوعة.',
   Banner: {
@@ -28,7 +28,7 @@ const jobListing: JobListing = {
     contactTitle: 'تواصل معنا',
     emailText: 'راسلنا عبر البريد الإلكتروني على',
     closeText: 'إغلاق',
-    url: '/donate',
+    url: '',
   },
   applyButtonText: 'التقديم',
   jobDetailSectionTitles: {
@@ -44,19 +44,19 @@ const jobListing: JobListing = {
       category: 'عام',
       positions: [
         {
-          title: 'طلب وظيفة عامة',
+          title: 'طلب التطوع العام',
           remote: 'بعيد',
           id: 26,
           region: 'US',
         },
         {
-          title: 'طلب وظيفة عامة',
+          title: 'طلب التطوع العام',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-general-job-application',
           region: 'UAE',
         },
         {
-          title: 'طلب وظيفة عامة',
+          title: 'طلب التطوع العام',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-general-job-application',
           region: 'JP',
@@ -73,25 +73,25 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'مهندس تعلم الآلة',
+          title: 'مهندس التعلم الآلي',
           remote: 'بعيد',
           id: 2,
           region: 'US',
         },
         {
-          title: 'مهندس تعلم الآلة (النمذجة)',
+          title: 'مهندس التعلم الآلي (النمذجة)',
           remote: 'بعيد',
           id: 3,
           region: 'US',
         },
         {
-          title: 'مهندس معالجة الإشارة الصوتية',
+          title: 'مهندس معالجة الإشارات الصوتية',
           remote: 'بعيد',
           id: 4,
           region: 'US',
         },
         {
-          title: 'مهندس ديف أوبس',
+          title: 'مهندس DevOps',
           remote: 'بعيد',
           id: 5,
           region: 'US',
@@ -121,25 +121,25 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'مهندس تعلم الآلة',
+          title: 'مهندس التعلم الآلي',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-machine-learning-engineer',
           region: 'UAE',
         },
         {
-          title: 'مهندس تعلم الآلة (النمذجة)',
+          title: 'مهندس التعلم الآلي (النمذجة)',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-machine-learning-engineer-modeling',
           region: 'UAE',
         },
         {
-          title: 'مهندس معالجة الإشارة الصوتية',
+          title: 'مهندس معالجة الإشارات الصوتية',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-audio-signal-processing-engineer',
           region: 'UAE',
         },
         {
-          title: 'مهندس ديف أوبس',
+          title: 'مهندس DevOps',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-devops-engineer',
           region: 'UAE',
@@ -157,25 +157,25 @@ const jobListing: JobListing = {
           region: 'JP',
         },
         {
-          title: 'مهندس تعلم الآلة',
+          title: 'مهندس التعلم الآلي',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-machine-learning-engineer',
           region: 'JP',
         },
         {
-          title: 'مهندس تعلم الآلة (النمذجة)',
+          title: 'مهندس التعلم الآلي (النمذجة)',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-machine-learning-engineer-modeling',
           region: 'JP',
         },
         {
-          title: 'مهندس معالجة الإشارة الصوتية',
+          title: 'مهندس معالجة الإشارات الصوتية',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-audio-signal-processing-engineer',
           region: 'JP',
         },
         {
-          title: 'مهندس ديف أوبس',
+          title: 'مهندس DevOps',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-devops-engineer',
           region: 'JP',
@@ -416,7 +416,7 @@ const jobListing: JobListing = {
       category: 'تكنولوجيا المعلومات (IT)',
       positions: [
         {
-          title: 'مبرمج بايثون',
+          title: 'مبرمج Python',
           remote: 'بعيد',
           id: 18,
           region: 'US',
@@ -440,7 +440,7 @@ const jobListing: JobListing = {
           region: 'US',
         },
         {
-          title: 'معماري AWS',
+          title: 'مهندس معماري لـ AWS',
           remote: 'بعيد',
           id: 22,
           region: 'US',
@@ -470,7 +470,7 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'مبرمج بايثون',
+          title: 'مبرمج Python',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-python-programmer',
           region: 'UAE',
@@ -494,7 +494,7 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'معماري AWS',
+          title: 'مهندس معماري لـ AWS',
           remote: 'عن بُعد أو دبي، الإمارات',
           id: 'uae-aws-architect',
           region: 'UAE',
@@ -518,7 +518,7 @@ const jobListing: JobListing = {
           region: 'UAE',
         },
         {
-          title: 'مبرمج بايثون',
+          title: 'مبرمج Python',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-python-programmer',
           region: 'JP',
@@ -542,7 +542,7 @@ const jobListing: JobListing = {
           region: 'JP',
         },
         {
-          title: 'معماري AWS',
+          title: 'مهندس معماري لـ AWS',
           remote: 'عن بُعد أو اليابان',
           id: 'jp-aws-architect',
           region: 'JP',

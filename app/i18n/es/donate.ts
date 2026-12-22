@@ -2,22 +2,22 @@ import type { Donate } from '../types/donate';
 
 const donate: Donate = {
   introSection: {
-    tag: 'Apoye nuestra misión',
+    tag: 'Apoya nuestra misión',
     title: ['Juntos podemos revolucionar', 'salud respiratoria global'],
     text: 'Cada contribución nos acerca a la entrega de herramientas de diagnóstico basadas en inteligencia artificial a pacientes y comunidades de todo el mundo que ofrecen equidad en salud.',
     buttonText: 'Cómo contribuir',
   },
   impactSection: {
-    title: 'Su donación crea un impacto duradero.',
+    title: 'Tu donación crea un impacto duradero.',
     description:
-      'Cada donación ayuda a Virufy a llevar tecnología de salud digital accesible a comunidades desatendidas. Al apoyarnos, está acelerando la innovación y brindando a los pacientes las herramientas para proteger su salud.',
+      'Cada donación ayuda a Virufy a llevar tecnología de salud digital accesible a comunidades desatendidas. Al apoyarnos, estás acelerando la innovación y brindando a los pacientes las herramientas para proteger su salud.',
   },
 
   pillars: [
     {
       title: 'Ampliar acceso',
       description:
-        'Lleve herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo.',
+        'Lleva herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo.',
       icon: '/images/icons/icon-expand-access.png',
     },
     {
@@ -29,14 +29,14 @@ const donate: Donate = {
     {
       title: 'Empoderar a los pacientes',
       description:
-        'Ayude a las personas a tomar el control de su salud con información accesible y basada en la ciencia.',
+        'Ayuda a las personas a tomar el control de su salud con información accesible y basada en la ciencia.',
       icon: '/images/icons/icon-empower-patients.png',
     },
   ],
   donateOptions: {
     title: 'Elige cómo te gustaría donar.',
     subtitle:
-      'Tu apoyo importa. Seleccione una de las opciones de donación a continuación para comenzar.',
+      'Tu apoyo importa. Selecciona una de las opciones de donación a continuación para comenzar.',
     options: [
       {
         name: 'Donación única',
@@ -64,7 +64,7 @@ const donate: Donate = {
   banner: {
     title: 'Transparencia en la que puedes confiar.',
     text: [
-      'Virufy es una organización sin fines de lucro 501(c)(3). Sus donaciones son deducibles de impuestos cuando corresponda. Estamos comprometidos con la transparencia y la responsabilidad, garantizando que su donación apoye directamente la investigación, la innovación y el acceso de los pacientes.',
+      'Virufy es una organización sin fines de lucro 501(c)(3). Tus donaciones son deducibles de impuestos cuando corresponda. Estamos comprometidos con la transparencia y la responsabilidad, garantizando que tu donación apoye directamente la investigación, la innovación y el acceso de los pacientes.',
     ],
   },
   matching: {

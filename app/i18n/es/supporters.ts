@@ -3,7 +3,7 @@ import type { supporters } from '../types/supporters';
 const supporters: supporters = {
   introSection: {
     tag: 'Alianzas Globales',
-    title: ['Nuestros', 'Patrocinadores'],
+    title: ['Quiénes nos', 'apoyan'],
     text: 'Virufy colabora con instituciones académicas líderes, innovadores de la industria y organizaciones sin fines de lucro en todo el mundo para avanzar en el cribado de salud respiratoria impulsado por inteligencia artificial y hacer que la detección temprana sea accesible para todos.',
   },
   banner: {

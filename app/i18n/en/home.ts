@@ -41,15 +41,15 @@ const HomePage: homepage = {
     title: 'Our Impact at a Glance',
     subtitle:
       "Building the world's largest open cough audio dataset to advance respiratory health research globally.",
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256,600', '5+', '250+', '10+'],
     cardtext: [
-      'Cough Samples Collected',
+      'PCR-Tested Patients in Clinical Studies',
       'Countries Reached',
       'Active Volunteers',
       'Research Partners',
     ],
     cardsubtext: [
-      'Contributing to global research',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Building a truly global dataset',
       'Student and researchers',
       'Universities and institutions',
@@ -66,7 +66,7 @@ const HomePage: homepage = {
       'Published work',
     ],
     cardtext: [
-      'Our models are trained on data from 200,000+ patients, drawn from clinical studies with hospital partners, phone-based collection campaigns and public datasets.',
+      'Our models are trained on data from 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India (Khanzada et al., 2025, Journal of Behavioral Economics for Policy).',
       'Clinical studies are needed to validate the AI in local conditions before any predictive result is released.',
       'Clinical availability will depend on the applicable regulatory requirements and supporting evidence in each jurisdiction.',
       'Our research is described in peer-reviewed papers and preprints, and a U.S. patent has been granted.',
