@@ -1,15 +1,13 @@
 'use client';
+import { use } from 'react';
 
 import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../i18n';
 import Title from '../components/Title';
 import AccordionItem from '../components/AccordionItem';
 
-const DoNotSellMyDataPage = ({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}) => {
+const DoNotSellMyDataPage = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const {
     footer: { personalInfo },
   } = usei18n(lang);

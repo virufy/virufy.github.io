@@ -1,14 +1,14 @@
 'use client';
+import { use } from 'react';
 
 import Image from 'next-image-export-optimizer';
 import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../../i18n';
 
-export default function AmilJune2026({
-  params: { lang },
-}: {
-  params: { lang: Locale };
+export default function AmilJune2026(props: {
+  params: Promise<{ lang: Locale }>;
 }) {
+  const { lang } = use(props.params);
   const {} = usei18n(lang);
 
   return (

@@ -3,7 +3,7 @@
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
 import ExportedImage from 'next-image-export-optimizer';
-import { useState } from 'react';
+import { useState, use } from 'react';
 import { usei18n } from '../../i18n';
 import Text from '../components/Text';
 import Title from '../components/Title';
@@ -14,7 +14,8 @@ import { ColorProps, TextSizeProps } from '../themes';
 
 const CONTACT_EMAIL = 'hr@virufy.org';
 
-const JobListingPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const JobListingPage = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const {
     jobListing: {
       title,
