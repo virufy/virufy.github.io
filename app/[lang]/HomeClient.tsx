@@ -296,7 +296,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 {i === validationSection.cardtitle.length - 1 && (
                   <Link
                     href={`/${lang}/publications`}
-                    className="mt-3 inline-block font-semibold text-blue-500 underline"
+                    className="mt-3 inline-block font-semibold text-blue-700 underline"
                   >
                     {validationSection.link}
                   </Link>
