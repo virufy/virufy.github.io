@@ -39,7 +39,7 @@ export default function Page({
         {/* Background image */}
         <ExportedImage
           src={paperBackground}
-          alt="paper background"
+          alt=""
           fill
           className="object-cover object-bottom"
           priority

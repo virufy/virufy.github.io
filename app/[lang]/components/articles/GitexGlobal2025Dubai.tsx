@@ -32,6 +32,7 @@ const GitexGlobal2025Dubai = () => {
             <h2>
               <strong>Why the Virufy Partnership Matters:</strong>
             </h2>
+            <ul className="list-disc ps-6">
             <li>
               It marks a significant step in adopting cough-sound analysis for 
               population-scale health screening, enabling the potential for early 
@@ -45,6 +46,7 @@ const GitexGlobal2025Dubai = () => {
               The tool could become part of a scalable, first-line screening ecosystem 
               that complements traditional diagnostics and broadens public access to care.
             </li>
+            </ul>
           </div>
           <div>
             <p>
