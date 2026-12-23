@@ -6,7 +6,7 @@ import { basePath } from '@/next.config.mjs';
 import debounce from 'lodash.debounce';
 import ExportedImage from 'next-image-export-optimizer';
 import { useEffect, useMemo, useState } from 'react';
-import { usei18n } from '../../i18n';
+import type { FAQ } from '@/app/i18n/types/faq';
 import AccordionItem from '../components/AccordionItem';
 import TopicCard from './TopicCard';
 import Head from 'next/head';
@@ -15,15 +15,19 @@ import { ColorProps, TextSizeProps } from '../themes';
 
 const DEBOUNCE_TIME_MS = 300;
 
-const FAQPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const FAQPage = ({
+  params: { lang },
+  faq,
+}: {
+  params: { lang: Locale };
+  faq: FAQ;
+}) => {
   const {
-    faq: {
-      headerSection,
-      topicsSection,
-      questionsSection: { topicTitle, questionsByTopic },
-      banner,
-    },
-  } = usei18n(lang);
+    headerSection,
+    topicsSection,
+    questionsSection: { topicTitle, questionsByTopic },
+    banner,
+  } = faq;
 
   // prevent recomputation after every re-render
   type QAWithTopic = QA & {

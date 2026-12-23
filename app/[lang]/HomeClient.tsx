@@ -1,6 +1,6 @@
 'use client';
 import { type Locale } from '@/i18n-config';
-import { usei18n } from '../i18n';
+import type { homepage } from '@/app/i18n/types/home';
 import ExportedImage from 'next-image-export-optimizer';
 import Link from 'next/link';
 import { useState, useRef } from 'react';
@@ -44,7 +44,7 @@ interface CardProps {
 
 const Card: React.FC<CardProps> = ({ title, text, icon, first }) => (
   <div
-    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} md:border-b-4 md:border-blue-300 md:gap-6 md:px-6 md:py-4`}
+    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} md:gap-6 md:border-b-4 md:border-blue-300 md:px-6 md:py-4`}
   >
     {/* Icon */}
     {icon && (
@@ -63,20 +63,24 @@ const Card: React.FC<CardProps> = ({ title, text, icon, first }) => (
   </div>
 );
 
-const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const SevenHomepage = ({
+  params: { lang },
+  home,
+}: {
+  params: { lang: Locale };
+  home: homepage;
+}) => {
   const {
-    home: {
-      phoneAlt,
-      heartAlt,
-      introSection,
-      section2,
-      section3,
-      impactSection,
-      validationSection,
-      section4,
-      section5,
-    },
-  } = usei18n(lang);
+    phoneAlt,
+    heartAlt,
+    introSection,
+    section2,
+    section3,
+    impactSection,
+    validationSection,
+    section4,
+    section5,
+  } = home;
 
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -152,6 +156,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 alt={heartAlt}
                 width={600}
                 height={600}
+                sizes="(max-width: 767px) 90vw, 600px"
                 className="scale-150 object-contain object-center md:hidden"
               />
             </div>

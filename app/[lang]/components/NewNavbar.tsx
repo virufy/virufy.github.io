@@ -7,30 +7,34 @@ import ExportedImage from 'next-image-export-optimizer';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useCallback, useEffect, useState, useRef, useMemo } from 'react';
-import { usei18n } from '../../i18n';
+import type { NavbarType } from '@/app/i18n/types/navbar';
 import LocaleSelect from './LocaleSelect';
 import useSearch from '@/utils/useSearch';
 import debounce from 'lodash.debounce';
 import NavbarDropdown from './NavbarDropdown';
 
-export default function Navbar({ lang }: { lang: Locale }) {
+export default function Navbar({
+  lang,
+  navbar: labels,
+}: {
+  lang: Locale;
+  navbar: NavbarType;
+}) {
   const {
-    navbar: {
-      toggleNavigation,
-      search,
-      openSearch,
-      clearSearch,
-      home,
-      ourTechnology,
-      aboutUs,
-      media,
-      faq,
-      donate,
-      joinUs,
-      searchPlaceholder,
-      noResultsPlaceholder,
-    },
-  } = usei18n(lang);
+    toggleNavigation,
+    search,
+    openSearch,
+    clearSearch,
+    home,
+    ourTechnology,
+    aboutUs,
+    media,
+    faq,
+    donate,
+    joinUs,
+    searchPlaceholder,
+    noResultsPlaceholder,
+  } = labels;
 
   /** State */
   const [localeOpen, setLocaleOpen] = useState(false);
@@ -367,9 +371,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
           {/* ===================================================== */}
 
           <div
-            className={`absolute top-1/2 hidden -translate-y-1/2 lg:block ${
-              'left-1/2'
-            } -translate-x-1/2`}
+            className={`absolute top-1/2 hidden -translate-y-1/2 lg:block ${'left-1/2'} -translate-x-1/2`}
           >
             <ul
               className={`flex items-center whitespace-nowrap ${
@@ -813,7 +815,7 @@ export default function Navbar({ lang }: { lang: Locale }) {
                           debouncedSearch(value);
                         }
                       }}
-                      className="h-[44px] w-full rounded-full border border-[#4fa8d8] bg-white px-4 text-sm outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus:border-[#0879d1]"
+                      className="h-[44px] w-full rounded-full border border-[#4fa8d8] bg-white px-4 text-sm outline-none focus:border-[#0879d1] focus-visible:ring-2 focus-visible:ring-blue-600"
                     />
                   </div>
 
