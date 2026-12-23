@@ -95,7 +95,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Hierarchical Multi-modal Transformer for Automatic Detection of كوفيد-19',
+        'Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19',
       date: 'أغسطس 2022',
       subText:
         'تعرض ورقة المؤتمر هذه نموذج ذكاء اصطناعي يحلل تسجيلات السعال مع معلومات المريض بحثًا عن علامات كوفيد-19. ويذكر المؤلفون أن نتائجه كانت من بين الأفضل في وقتها على مجموعتين عامتين من التسجيلات، هما Coswara وCOUGHVID. استخدمت الاختبارات تسجيلات موجودة مسبقًا، ولذلك لا تبيّن كيف سيكون أداء النموذج في الرعاية الصحية اليومية.',
@@ -106,7 +106,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Using a Novel كوفيد-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a كوفيد-19 Pre-Screening Solution (AI/ML)',
+        'Using a Novel COVID-19 Calculator to Measure Positive U.S. Socio-Economic Impact of a COVID-19 Pre-Screening Solution (AI/ML)',
       date: 'يناير 2022',
       subText:
         'تعرض هذه النسخة الأولية (preprint) حاسبة لتقدير القيمة التي قد تحققها للولايات المتحدة أداة ذكاء اصطناعي للفحص المسبق لكوفيد-19 من السعال، في مجالات مثل تكاليف الصحة والوظائف والأرواح. ويمكن للمستخدمين إدخال أرقامهم الخاصة. تفترض الأرقام الواردة كمثال تحسنًا بنسبة 0.1% أو 1% ولا تمثل نتائج مقيسة، ولم تخضع الورقة بعد لتحكيم علمي.',
@@ -117,7 +117,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Using Deep Learning with Large Aggregated Datasets for كوفيد-19 Classification from Cough',
+        'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
       date: 'يناير 2022',
       subText:
         'اختبرت هذه النسخة الأولية (preprint) ما إذا كان الذكاء الاصطناعي قادرًا على تمييز سعال المصابين بكوفيد-19 من غيره، باستخدام نحو 16,000 سعلة مصنفة من مجموعات عامة وسريرية. وعلى تسجيلات خُصصت للاختبار، سجل أفضل نموذج 0.79، حيث تعني 0.5 الصدفة و1.0 الدقة التامة، ومالت النماذج إلى التحسن مع زيادة البيانات. لم يُتحقق من معظم تصنيفات بيانات التدريب، ولم تخضع الورقة بعد لتحكيم علمي.',
@@ -128,7 +128,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Challenges and Opportunities in Deploying كوفيد-19 Cough AI Systems',
+        'Challenges and Opportunities in Deploying COVID-19 Cough AI Systems',
       date: 'سبتمبر 2021',
       subText:
         'توضح هذه الرسالة إلى المحرر لماذا لم تكن أدوات الذكاء الاصطناعي التي تبحث عن كوفيد-19 في السعال واسعة الاستخدام في عام 2021. وتشير إلى صغر مجموعات التسجيلات أو ضعف جودتها، وقواعد الخصوصية، وصعوبة الموافقات التنظيمية، وتدعو إلى بيانات مفتوحة ومعايير مشتركة. وهي تعليق من المؤلفين وليست دراسة ذات نتائج جديدة.',
@@ -139,7 +139,7 @@ const PublicationsContent: PublicationsPage = {
     },
     {
       title:
-        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of كوفيد-19 from Cough',
+        'Virufy: Global Applicability of Crowdsourced and Clinical Datasets for AI Detection of COVID-19 from Cough',
       date: 'نوفمبر 2020',
       subText:
         'درّبت هذه النسخة الأولية (preprint) نموذج ذكاء اصطناعي على تسجيلات سعال متاحة للعموم، ثم جرّبته على سعال من أمريكا اللاتينية ومن عيادتين في جنوب آسيا. وعلى مقياس تعني فيه 0.5 الصدفة و1.0 الدقة التامة، سجل النموذج 0.77 على تسجيلات من المجموعات الأصلية، ونحو 0.72 في أمريكا اللاتينية وإحدى العيادتين، و0.59 في عيادة أكثر ضجيجًا. ويشير المؤلفون إلى صغر مجموعات بياناتهم، ولم تخضع الورقة بعد لتحكيم علمي.',
