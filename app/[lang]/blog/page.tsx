@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useMemo, useState, use } from 'react';
 import { Search } from 'lucide-react';
 import { type Locale } from '@/i18n-config';
 import ExportedImage from 'next-image-export-optimizer';
@@ -71,11 +71,10 @@ const getSortableDate = (dateValue?: string): string => {
   return '2000-01-01';
 };
 
-export default function BlogPage({
-  params: { lang },
-}: {
-  params: { lang: Locale };
+export default function BlogPage(props: {
+  params: Promise<{ lang: Locale }>;
 }) {
+  const { lang } = use(props.params);
   const {
     blogPosts: { blogPosts: posts, blogPageContent: content },
   } = usei18n(lang);

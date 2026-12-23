@@ -1,15 +1,13 @@
 'use client';
+import { use } from 'react';
 
 import { type Locale } from '@/i18n-config.ts';
 import { usei18n } from '../../i18n';
 import Title from '../components/Title';
 import AccordionItem from '../components/AccordionItem';
 
-const CookiePolicyPage = ({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}) => {
+const CookiePolicyPage = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const {
     footer: { cookiePolicy },
   } = usei18n(lang);

@@ -2,7 +2,7 @@
 
 import { type Locale } from '@/i18n-config.ts';
 
-const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
+const PrivacyPolicyPage = ({}: { params: Promise<{ lang: Locale }> }) => {
   return (
     <>
       <div className="relative flex justify-center overflow-hidden bg-gradient-to-b from-[#FBFEFF] to-[#EEF8FD] pt-24 text-[#16223A]">

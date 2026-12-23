@@ -1,6 +1,9 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 import Link from 'next/link';
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'donate');
 }
 
@@ -21,7 +24,8 @@ import {
 
 const unoptimized = process.env.NODE_ENV !== 'production';
 
-const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const SevenSupportUs = async (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = await props.params;
   const {
     donate: {
       introSection,

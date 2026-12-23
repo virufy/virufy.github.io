@@ -1,10 +1,9 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale }>;
 }) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'fukuoka');
 }
 
@@ -21,7 +20,8 @@ import { usei18n } from '../../i18n';
 import Text from '../components/Text';
 import Title from '../components/Title';
 
-const FukuokaPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const FukuokaPage = async (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = await props.params;
   const {
     fukuoka: { teamMembers, ...content },
   } = usei18n(lang);

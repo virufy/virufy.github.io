@@ -4,13 +4,10 @@ import { usei18n } from '../../i18n';
 import ActionBanner from '../components/ActionBanner';
 import ExportedImage from 'next-image-export-optimizer';
 import StoryCard from './storycard';
-import React, { useRef, useState } from 'react'; // Fix React import and add useState
+import { useRef, useState, use } from 'react';
 
-const SevenSupporters = ({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}) => {
+const SevenSupporters = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const {
     story: { awardAlt, labAlt, introSection, banner, section2, section3, section4 },
   } = usei18n(lang);

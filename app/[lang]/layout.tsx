@@ -14,11 +14,12 @@ export async function generateStaticParams() {
 
 export default async function LangLayout({
   children,
-  params: { lang },
+  params,
 }: Readonly<{
   children: React.ReactNode;
-  params: { lang: Locale };
+  params: Promise<{ lang: string }>;
 }>) {
+  const lang = (await params).lang as Locale;
   // Resolve the dictionary on the server and hand client components only the
   // slice they render, so the browser does not download every language.
   const { navbar, footer, cookieModal } = usei18n(lang);

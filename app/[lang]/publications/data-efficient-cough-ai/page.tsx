@@ -1,14 +1,12 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale }>;
 }) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'publications/data-efficient-cough-ai');
 }
 
-import React from 'react';
 
 export default function DataEfficientCoughAI() {
   return (

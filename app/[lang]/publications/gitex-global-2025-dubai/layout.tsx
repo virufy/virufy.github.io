@@ -1,17 +1,18 @@
 import { PublicationJsonLd } from '../../components/JsonLd';
 import type { Locale } from '@/i18n-config';
 
-export default function Layout({
+export default async function Layout({
   children,
   params,
 }: {
   children: React.ReactNode;
-  params: { lang: Locale };
+  params: Promise<{ lang: string }>;
 }) {
+  const lang = (await params).lang as Locale;
   return (
     <>
       <PublicationJsonLd
-        lang={params.lang}
+        lang={lang}
         slug="gitex-global-2025-dubai"
         page="publications/gitex-global-2025-dubai"
       />

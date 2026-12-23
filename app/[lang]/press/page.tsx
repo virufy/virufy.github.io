@@ -9,11 +9,10 @@ export async function generateStaticParams() {
   return [{ lang: 'en' }, { lang: 'es' }, { lang: 'ar' }, { lang: 'ja' }];
 }
 
-export function generateMetadata({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}): Metadata {
+export async function generateMetadata(props: {
+  params: Promise<{ lang: Locale }>;
+}): Promise<Metadata> {
+  const { lang } = await props.params;
   const { press } = usei18n(lang);
   return withSeo(lang, 'press', press.meta.title, press.meta.description);
 }
@@ -24,7 +23,8 @@ const localize = (url: string, lang: Locale) =>
 
 const sectionTitle = `mb-6 ${TextSizeProps.h2} ${ColorProps.textGreenDark}`;
 
-const PressPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const PressPage = async (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = await props.params;
   const { press, publications } = usei18n(lang);
   const { hero, logo, boilerplate, facts, papers, talks, contact } = press;
   const paperItems = publications.newsCards.filter(

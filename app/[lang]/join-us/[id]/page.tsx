@@ -1,10 +1,9 @@
 import { roleMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale; id: string };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale; id: string }>;
 }) {
+  const params = await props.params;
   return roleMetadata(params.lang, params.id);
 }
 
@@ -60,11 +59,10 @@ export function generateStaticParams() {
   return staticParams;
 }
 
-const JobDetailPage = ({
-  params: { lang, id },
-}: {
-  params: { lang: Locale; id: string };
+const JobDetailPage = async (props: {
+  params: Promise<{ lang: Locale; id: string }>;
 }) => {
+  const { lang, id } = await props.params;
   const {
     jobDetails,
     jobListing: { jobDetailSectionTitles, regions, jobList },

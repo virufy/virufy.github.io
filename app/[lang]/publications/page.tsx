@@ -14,7 +14,10 @@ const publicationsContentMap: Record<Locale, typeof enPublicationsContent> = {
   ar: arPublicationsContent,
 };
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'publications');
 }
 
@@ -33,7 +36,10 @@ function isoDate(text: string): string | undefined {
   return m[2] ? `${m[3]}-${mm}-${m[2].padStart(2, '0')}` : `${m[3]}-${mm}`;
 }
 
-export default function Page({ params }: { params: { lang: Locale } }) {
+export default async function Page(props: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const params = await props.params;
   const list = enPublicationsContent.newsCards
     .filter((card) => card.contentType === 'publications')
     .map((card, i) => {
