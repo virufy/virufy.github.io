@@ -341,7 +341,7 @@ const footer: Footer = {
               {
                 type: 'link',
                 text: 'Microsoft Edge',
-                href: 'https://support.microsoft.com/en-us/help/10607/microsoft-edge-view-delete-browser-history',
+                href: 'https://support.microsoft.com/en-us/edge/view-and-delete-browser-history-in-microsoft-edge',
               },
               {
                 type: 'text',
@@ -350,7 +350,7 @@ const footer: Footer = {
               {
                 type: 'link',
                 text: 'Microsoft Internet Explorer',
-                href: 'https://support.microsoft.com/en-gb/help/17442/windows-internet-explorer-delete-manage-cookies',
+                href: 'https://support.microsoft.com/en-gb/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use',
               },
               {
                 type: 'text',
