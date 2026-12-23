@@ -965,7 +965,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 , and{' '}
                 <a
                   className="text-blue-500 underline"
-                  href="https://www.networkadvertising.org/mobile-choice/"
+                  href="https://thenai.org/opt-out/mobile-opt-out/"
                 >
                   others
                 </a>
@@ -978,7 +978,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 learn more, visit the{' '}
                 <a
                   className="text-blue-500 underline"
-                  href="http://www.networkadvertising.org/managing/opt_out.asp"
+                  href="https://thenai.org/opt-out/"
                 >
                   Network Advertising Initiative
                 </a>
@@ -1520,7 +1520,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               ,{' '}
               <a
                 className="text-blue-500 underline"
-                href="http://www.openwellhealth.com"
+                href="https://openwellhealth.com/"
               >
                 Supplemental Consumer Health Data Privacy Statement
               </a>

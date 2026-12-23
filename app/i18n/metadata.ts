@@ -9,7 +9,7 @@ import ar from './ar/metadata';
 const dictionaries = { en, ja, es, ar };
 export type MetadataPage = keyof typeof en;
 
-function withSeo(
+export function withSeo(
   lang: Locale,
   path: string,
   title: string,
