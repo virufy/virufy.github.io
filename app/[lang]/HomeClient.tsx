@@ -21,6 +21,14 @@ const Container: React.FC<ContainerProps> = ({
     {children}
   </div>
 );
+// Labels for the mobile "read more" toggle (previously English in every language).
+const readMoreLabels: Record<Locale, { more: string; less: string }> = {
+  en: { more: 'Read More ▼', less: 'See Less ▲' },
+  ja: { more: 'もっと見る ▼', less: '閉じる ▲' },
+  es: { more: 'Leer más ▼', less: 'Ver menos ▲' },
+  ar: { more: 'اقرأ المزيد ▼', less: 'عرض أقل ▲' },
+};
+
 const titlestyle =
   'mb-6 w-full text-4xl font-semibold text-[#1B6E64] md:text-4xl';
 const subtitlestyle = 'mb-6 w-full text-xl font-bold text-gray-700 md:text-3xl';
@@ -89,7 +97,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
         <section className="relative my-24 overflow-hidden py-24">
           <Container transparent>
-            <div className="mx-auto items-center gap-12 text-center md:grid md:grid-cols-2 md:text-left">
+            <div className="mx-auto items-center gap-12 text-center md:grid md:grid-cols-2 md:text-start">
               <div className="space-y-6">
                 <h1 className="mb-6 w-full bg-gradient-to-b from-blue-500 to-emerald-500 bg-clip-text text-2xl font-bold text-sky-700 text-transparent md:text-5xl">
                   {introSection.title}
@@ -113,7 +121,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   </Link>
                 </div>
               </div>
-              <div className="relative mt-12 flex hidden h-full w-full items-center justify-center md:mt-0 md:block lg:ml-10">
+              <div className="relative mt-12 flex hidden h-full w-full items-center justify-center md:mt-0 md:block lg:ms-10">
                 <ExportedImage
                   src="/images/sevenhome/PhoneHero.png"
                   alt={phoneAlt}
@@ -130,7 +138,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       <section className="relative w-full overflow-hidden border-y-[1.5px] border-[#BCC7D4] bg-gradient-to-br from-white to-[#dbeef3]">
         {/* Text Content */}
         <div className="relative mx-auto flex min-h-[700px] max-w-7xl py-20">
-          <div className="flex-1 items-center px-5 text-center md:px-20 md:text-left">
+          <div className="flex-1 items-center px-5 text-center md:px-20 md:text-start">
             <h2 className="mb-6 w-full text-4xl font-semibold text-[#1B6E64] md:text-4xl">
               {section2.title}
             </h2>
@@ -161,14 +169,14 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
               onClick={() => setOpen(!open)}
               className="rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-700 shadow-sm transition hover:bg-gray-100 md:hidden"
             >
-              {open ? 'See Less ▲' : 'Read More ▼'}
+              {open ? readMoreLabels[lang].less : readMoreLabels[lang].more}
             </button>
           </div>
         </div>
         {/* Background Image */}
 
         <div
-          className={`z-0 -my-9 hidden overflow-hidden md:relative md:mx-auto md:block lg:absolute lg:bottom-0 lg:right-0 lg:mt-12 lg:translate-x-20`}
+          className={`z-0 -my-9 hidden overflow-hidden md:relative md:mx-auto md:block lg:absolute lg:bottom-0 lg:end-0 lg:mt-12 lg:translate-x-20 rtl:lg:-translate-x-20`}
           style={{
             width: 'clamp(0px, 70vw, 1100px)',
           }}
@@ -197,9 +205,9 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             className="object-contain object-cover object-center"
           />
         </div>
-        <section className="relative z-10 mx-auto w-full max-w-7xl rounded-3xl border border-[#BCC7D4] bg-white py-20 text-left">
+        <section className="relative z-10 mx-auto w-full max-w-7xl rounded-3xl border border-[#BCC7D4] bg-white py-20 text-start">
           <Container>
-            <div className="items-center p-2 md:text-left">
+            <div className="items-center p-2 md:text-start">
               <h2 className={titlestyle}>{section3.title}</h2>
               <p className={`${textstyle} font-normal lg:max-w-4xl`}>
                 {section3.subtitle}
@@ -230,7 +238,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 </p>
               </div>
 
-              <div className="ml-10 flex hidden items-center justify-center pl-10 md:mt-12 md:w-[30%] lg:block lg:w-[40%]">
+              <div className="ms-10 flex hidden items-center justify-center ps-10 md:mt-12 md:w-[30%] lg:block lg:w-[40%]">
                 <ExportedImage
                   src="/images/sevenhome/HealthPhone.png"
                   alt={phoneAlt}
@@ -331,7 +339,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
         <section className="relative z-10 mx-auto w-full max-w-7xl py-20 md:rounded-3xl md:border md:border-[#BCC7D4] md:bg-white">
           <Container transparent>
-            <div className="w-full md:text-left">
+            <div className="w-full md:text-start">
               <h2 className={titlestyle}>{section4.title}</h2>
               <p className={`${subtitlestyle} font-normal`}>
                 {section4.subtitle}
@@ -354,7 +362,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       </div>
 
       {/* CTA */}
-      <div className="w-full border border-y-2 border-[#BCC7D4] text-center md:text-left">
+      <div className="w-full border border-y-2 border-[#BCC7D4] text-center md:text-start">
         <section className="border-y-1 relative z-10 mx-auto w-full max-w-7xl border-[#BCC7D4] py-24">
           <Container transparent>
             {/* Title */}
