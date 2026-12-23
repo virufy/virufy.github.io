@@ -34,6 +34,14 @@ function addPage(file, locale, segments) {
   const url = locale
     ? `${baseUrl}${locale}/${pagePath ? `${pagePath}/` : ''}`
     : baseUrl;
+  // Skip duplicates whose canonical points at another URL (e.g. blog posts in
+  // ja/es/ar, which canonicalize to the English original).
+  const canonical = html.match(
+    /<link\b[^>]*\brel=["']canonical["'][^>]*\bhref=["']([^"']+)["']/i
+  );
+  if (canonical && canonical[1] !== url) {
+    return;
+  }
   pages.push({ url, pagePath });
   if (locale) {
     if (!translations.has(pagePath)) translations.set(pagePath, new Map());
@@ -80,7 +88,8 @@ const entries = pages
       .filter((locale) => available.has(locale))
       .map((locale) => [locale, available.get(locale)]);
     // Never point an alternate at an absent or excluded English page.
-    if (available.has('en')) alternates.push(['x-default', available.get('en')]);
+    if (available.has('en'))
+      alternates.push(['x-default', available.get('en')]);
     const links = alternates.map(
       ([locale, href]) =>
         `    <xhtml:link rel="alternate" hreflang="${locale}" href="${escapeXml(href)}"/>`
