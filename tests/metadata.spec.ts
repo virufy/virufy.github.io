@@ -16,7 +16,7 @@ for (const [lang, homeTitle, roleTitle, menuLabel] of [
   [
     'es',
     'Cribado de la salud respiratoria con IA',
-    'Ingeniero de Software',
+    'Ingeniero/a de Software',
     'Abrir o cerrar el menú',
   ],
   [

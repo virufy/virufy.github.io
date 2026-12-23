@@ -53,7 +53,12 @@ test('dictionary coverage includes every localized static page', () => {
       const owner = source.includes('generateMetadata')
         ? source
         : readFileSync(join(directory, 'layout.tsx'), 'utf8');
-      expect(owner).toContain(`pageMetadata(params.lang, '${route}')`);
+      // Pages use one of the shared helpers in app/i18n/metadata.ts.
+      expect(owner.replace(/\s+/g, ' ')).toMatch(
+        new RegExp(
+          `(pageMetadata|redirectStubMetadata|withSeo)\\( ?(params\\.)?lang, '${route}'`
+        )
+      );
     }
   }
   check(root);
