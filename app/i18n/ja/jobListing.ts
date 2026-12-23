@@ -29,7 +29,7 @@ const jobListing: JobListing = {
     contactTitle: 'お問い合わせ',
     emailText: 'メールでお問い合わせください',
     closeText: '閉じる',
-    url: '/donate',
+    url: '',
   },
   jobDetailSectionTitles: {
     responsibilities: '職務内容',
@@ -37,26 +37,26 @@ const jobListing: JobListing = {
     minQualifications: '基本条件',
     hours: '勤務時間',
     questions: 'ご質問',
-    applyButtonText: 'この役職に応募する',
+    applyButtonText: 'このポジションに応募する',
   },
   jobList: [
     {
-      category: '一般的な',
+      category: '一般',
       positions: [
         {
-          title: '一般的な求人応募',
+          title: '一般ボランティア応募',
           remote: 'リモート勤務',
           id: 26,
           region: 'US',
         },
         {
-          title: '一般的な求人応募',
+          title: '一般ボランティア応募',
           remote: 'リモートまたはUAE・ドバイ',
           id: 'uae-general-job-application',
           region: 'UAE',
         },
         {
-          title: '一般的な求人応募',
+          title: '一般ボランティア応募',
           remote: 'リモートまたは日本',
           id: 'jp-general-job-application',
           region: 'JP',

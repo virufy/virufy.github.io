@@ -176,14 +176,25 @@ const SevenSupporters = ({
               {section4.cardtitle.map((title, i) => (
                 <div
                   key={i}
-                  className="flex flex-col rounded-2xl border border-[#bcc7d4] p-2 text-center shadow-sm shadow-xl md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
+                  className="flex flex-col rounded-2xl border border-[#bcc7d4] p-2 text-center shadow-sm shadow-xl [container-type:inline-size] md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
                 >
-                  <p className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
+                  <p className="whitespace-nowrap bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[length:min(42px,23cqi)] font-semibold text-transparent md:text-left md:text-[length:min(48px,23cqi)] [&:lang(ja)]:text-[length:min(42px,19cqi)]">
                     {title}
                   </p>
                   <p className="text-black">{section4.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
-                    {section4.cardsubtext[i]}
+                    {i === 0 ? (
+                      <a
+                        href="https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-blue-600"
+                      >
+                        {section4.cardsubtext[i]}
+                      </a>
+                    ) : (
+                      section4.cardsubtext[i]
+                    )}
                   </span>
                 </div>
               ))}

@@ -150,7 +150,7 @@
     "id": "es-faq-5",
     "lang": "es",
     "title": "¿Cómo se creó la iniciativa?",
-    "content": "Cuando la pandemia golpeó, el fundador de Virufy, Amil, sabía que los smartphones estaban presentes en todas partes y que el COVID afectaba la nariz, la garganta y los pulmones. Hipotetizó que los sonidos de la respiración y la tos podrían analizarse con aprendizaje automático para detectar patrones de COVID. Querido hacer un impacto positivo, orquestó un estudio clínico con 362 pacientes en un hospital universitario de renombre. El equipo original de Virufy, comenzando con estudiantes de AI graduados de Stanford, se expandió a voluntarios de universidades de todo el mundo. Como embajador de One Young World Japón, que ha viajado a más de 25 países, Amil entiende la perspectiva global y cómo una solución basada en smartphone puede ser utilizada por personas de todo el mundo.",
+    "content": "Cuando la pandemia golpeó, el fundador de Virufy, Amil, sabía que los smartphones estaban presentes en todas partes y que el COVID-19 afectaba la nariz, la garganta y los pulmones. Hipotetizó que los sonidos de la respiración y la tos podrían analizarse con aprendizaje automático para detectar patrones de COVID-19. Querido hacer un impacto positivo, orquestó un estudio clínico con 362 pacientes en un hospital universitario de renombre. El equipo original de Virufy, comenzando con estudiantes de posgrado en IA de Stanford, se expandió a voluntarios de universidades de todo el mundo. Como embajador de One Young World Japón, que ha viajado a más de 25 países, Amil entiende la perspectiva global y cómo una solución basada en smartphone puede ser utilizada por personas de todo el mundo.",
     "url": "/es/faq"
   },
   {
@@ -164,7 +164,7 @@
     "id": "es-faq-7",
     "lang": "es",
     "title": "¿En qué fase de la investigación se encuentran? ¿Hay una fecha límite para participar?",
-    "content": "Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos recolectado grandes volúmenes de datos, superando los 200,000 pacientes, y con la ayuda de IA estamos construyendo la solución. No hay fecha límite, y siempre damos la bienvenida a socios que puedan proporcionar financiamiento de subvenciones, servicios voluntarios y recolección de datos clínicos.",
+    "content": "Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos recolectado grandes volúmenes de datos, superando los 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ), y con la ayuda de IA estamos construyendo la solución. No hay fecha límite, y siempre damos la bienvenida a socios que puedan proporcionar financiamiento de subvenciones, servicios voluntarios y recolección de datos clínicos.",
     "url": "/es/faq"
   },
   {
@@ -178,7 +178,7 @@
     "id": "es-faq-9",
     "lang": "es",
     "title": "¿Cuánta inversión se realizó para hacer posible la iniciativa Virufy?",
-    "content": "Más de 1,000 voluntarios han invertido miles de horas para hacer posible el proyecto. Varias empresas nos han apoyado con software gratuito, incluyendo plataformas de correo electrónico, almacenamiento y mensajería, junto con computación en la nube. Algunos softwares como videoconferencias y herramientas de gestión de proyectos no han sido gratuitos, por lo que, lamentablemente, deben ser pagados con los limitados ahorros del fundador Amil. Creemos que si tenemos éxito, nuestros costos de computación en la nube aumentarán, pero podremos atraer financiamiento amplio de",
+    "content": "Más de 1 000 voluntarios han invertido miles de horas para hacer posible el proyecto. Varias empresas nos han apoyado con software gratuito, incluyendo plataformas de correo electrónico, almacenamiento y mensajería, junto con computación en la nube. Algunos softwares como videoconferencias y herramientas de gestión de proyectos no han sido gratuitos, por lo que, lamentablemente, deben ser pagados con los limitados ahorros del fundador Amil. Creemos que si tenemos éxito, nuestros costos de computación en la nube aumentarán, pero podremos atraer financiamiento amplio de",
     "url": "/es/faq"
   },
   {
@@ -192,7 +192,7 @@
     "id": "es-faq-11",
     "lang": "es",
     "title": "¿Cuál fue la principal dificultad al recopilar y procesar los datos? ¿Hubo alguna región donde la inteligencia artificial fuera menos precisa, por ejemplo?",
-    "content": "El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, incluidos de Harvard y Stanford, hemos inscrito a más de 200,000 pacientes en nuestros estudios clínicos. Para recopilar directamente de los usuarios, dedicamos importantes esfuerzos con abogados expertos pro bono para garantizar el cumplimiento de las leyes de privacidad de datos, incluidas la LGPD, GDPR y CCPA. Como se describe en nuestro artículo de investigación, algunas de las dificultades que encontramos al procesar los datos incluyeron ruidos de fondo excesivos y grabaciones incorrectas de tos enviadas por los usuarios, lo que requirió que los desarrolladores de IA limpiaran manualmente las muestras de audio antes de entrenar los modelos de IA.",
+    "content": "El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, incluidos de Harvard y Stanford, hemos inscrito a 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ). Para recopilar directamente de los usuarios, dedicamos importantes esfuerzos con abogados expertos pro bono para garantizar el cumplimiento de las leyes de privacidad de datos, incluidas la LGPD, GDPR y CCPA. Como se describe en nuestro artículo de investigación, algunas de las dificultades que encontramos al procesar los datos incluyeron ruidos de fondo excesivos y grabaciones incorrectas de tos enviadas por los usuarios, lo que requirió que los desarrolladores de IA limpiaran manualmente las muestras de audio antes de entrenar los modelos de IA.",
     "url": "/es/faq"
   },
   {
@@ -213,7 +213,7 @@
     "id": "es-faq-14",
     "lang": "es",
     "title": "¿Cuántos donantes han tenido en total?",
-    "content": "Tenemos más de 5,000 grabaciones de tos de más de 10 países, principalmente en Sudamérica y el sur de Asia. Algunas de estas son clínicas y otras han sido aportadas directamente por individuos a través de nuestra app.",
+    "content": "Tenemos datos de 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India, recopilados entre abril de 2020 y marzo de 2024 ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ).",
     "url": "/es/faq"
   },
   {
@@ -338,14 +338,14 @@
   {
     "id": "es-job-1",
     "lang": "es",
-    "title": "Ingeniero de Software",
+    "title": "Ingeniero/a de Software",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/1"
   },
   {
     "id": "es-job-2",
     "lang": "es",
-    "title": "Ingeniero de Aprendizaje Automático",
+    "title": "Ingeniero/a de Aprendizaje Automático",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/2"
   },
@@ -373,42 +373,35 @@
   {
     "id": "es-job-6",
     "lang": "es",
-    "title": "Ingeniero/a de Seguridad Informática (Infosec Engineer)",
+    "title": "Ingeniero/a de Seguridad Informática",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.",
     "url": "/es/join-us/6"
   },
   {
     "id": "es-job-7",
     "lang": "es",
-    "title": "Pasante en Privacidad de Datos (Data Privacy Intern)",
+    "title": "Pasante en Privacidad de Datos",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.",
     "url": "/es/join-us/7"
   },
   {
     "id": "es-job-8",
     "lang": "es",
-    "title": "Científico/a de Datos Asociado/a (Associate Data Scientist)",
+    "title": "Científico/a de Datos Asociado/a",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/8"
   },
   {
-    "id": "es-job-9",
-    "lang": "es",
-    "title": "Gerente de Negocios (Business Manager)",
-    "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la gestión de Virufy y el equipo de desarrollo para ayudar a gestionar el negocio, producto y finanzas en general.",
-    "url": "/es/join-us/9"
-  },
-  {
     "id": "es-job-10",
     "lang": "es",
-    "title": "Gerente de Proyecto (Project Manager)",
+    "title": "Gerente de proyecto",
     "content": "Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.",
     "url": "/es/join-us/10"
   },
   {
     "id": "es-job-11",
     "lang": "es",
-    "title": "Gerente de Producto (Product Manager)",
+    "title": "Gerente de Producto",
     "content": "Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.",
     "url": "/es/join-us/11"
   },
@@ -443,16 +436,9 @@
   {
     "id": "es-job-16",
     "lang": "es",
-    "title": "Asistente Legal (Paralegal)",
+    "title": "Asistente Legal",
     "content": "Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.",
     "url": "/es/join-us/16"
-  },
-  {
-    "id": "es-job-17",
-    "lang": "es",
-    "title": "Analista de Negocios",
-    "content": "Los analistas de negocios son los impulsores de nuestro crecimiento y éxito continuo. Con su compromiso con la innovación, estos analistas buscan, desarrollan e implementan iniciativas estratégicas para mejorar la eficiencia y productividad. Actualmente estamos buscando un analista de negocios con experiencia para guiar a nuestra organización hacia el futuro. Desde investigar soluciones de sistemas progresivos hasta evaluar su impacto, el candidato ideal será un planificador detallado, comunicador experto y analista de primer nivel. Esta persona también debe estar completamente comprometida con el descubrimiento y desarrollo de soluciones innovadoras en un panorama digital en constante cambio.",
-    "url": "/es/join-us/17"
   },
   {
     "id": "es-job-18",
@@ -471,7 +457,7 @@
   {
     "id": "es-job-20",
     "lang": "es",
-    "title": "Ingeniero de Aseguramiento de Calidad",
+    "title": "Ingeniero/a de Aseguramiento de Calidad",
     "content": "Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.",
     "url": "/es/join-us/20"
   },
@@ -492,14 +478,14 @@
   {
     "id": "es-job-23",
     "lang": "es",
-    "title": "Ingeniero de AWS",
+    "title": "Ingeniero/a de AWS",
     "content": "Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.",
     "url": "/es/join-us/23"
   },
   {
     "id": "es-job-24",
     "lang": "es",
-    "title": "Ingeniero de Nube",
+    "title": "Ingeniero/a de la nube",
     "content": "A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas—y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.",
     "url": "/es/join-us/24"
   },
@@ -516,13 +502,6 @@
     "title": "Solicitud general de voluntariado",
     "content": "Buscando personas apasionadas por la salud global y que quieran contribuir como voluntarios a tiempo parcial, incluso si una función específica no figura actualmente en la lista. Esta es su oportunidad para decirnos cómo le gustaría apoyar la misión de Virufy de aprovechar la IA para la detección y respuesta a pandemias.",
     "url": "/es/join-us/26"
-  },
-  {
-    "id": "es-job-27",
-    "lang": "es",
-    "title": "Redactor/a de Subvenciones",
-    "content": "Buscamos a una persona que quiera contribuir de forma voluntaria a tiempo parcial y que sea responsable de redactar propuestas de subvenciones en nombre de Virufy para ayudar a asegurar financiamiento de fundaciones, corporaciones, donantes privados y patrocinadores sin fines de lucro. Buscamos a un/a redactor/a con buenas habilidades para crear una narrativa convincente sobre la misión y el plan de negocios de Virufy, para que nuestro grupo sea competitivo entre miles de otras solicitudes de subvención.",
-    "url": "/es/join-us/27"
   },
   {
     "id": "es-job-us-executive-intern",
@@ -569,8 +548,8 @@
   {
     "id": "es-job-us-hr-lead",
     "lang": "es",
-    "title": "HR Lead (Volunteer)",
-    "content": "Lead Virufy's volunteer HR team across the US, UAE and Japan, and own hiring, onboarding and member care end to end.",
+    "title": "Líder de Recursos Humanos (Voluntario)",
+    "content": "Lidera el equipo voluntario de RRHH de Virufy en EE. UU., los EAU y Japón, y asume de principio a fin la contratación, la incorporación y el cuidado de los miembros.",
     "url": "/es/join-us/us-hr-lead"
   },
   {
@@ -583,14 +562,14 @@
   {
     "id": "es-job-uae-software-engineer",
     "lang": "es",
-    "title": "Ingeniero de Software",
+    "title": "Ingeniero/a de Software",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/uae-software-engineer"
   },
   {
     "id": "es-job-uae-machine-learning-engineer",
     "lang": "es",
-    "title": "Ingeniero de Aprendizaje Automático",
+    "title": "Ingeniero/a de Aprendizaje Automático",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/uae-machine-learning-engineer"
   },
@@ -618,28 +597,28 @@
   {
     "id": "es-job-uae-infosec-engineer",
     "lang": "es",
-    "title": "Ingeniero/a de Seguridad Informática (Infosec Engineer)",
+    "title": "Ingeniero/a de Seguridad Informática",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.",
     "url": "/es/join-us/uae-infosec-engineer"
   },
   {
     "id": "es-job-uae-data-privacy-intern",
     "lang": "es",
-    "title": "Pasante en Privacidad de Datos (Data Privacy Intern)",
+    "title": "Pasante en Privacidad de Datos",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.",
     "url": "/es/join-us/uae-data-privacy-intern"
   },
   {
     "id": "es-job-uae-associate-data-scientist",
     "lang": "es",
-    "title": "Científico/a de Datos Asociado/a (Associate Data Scientist)",
+    "title": "Científico/a de Datos Asociado/a",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/uae-associate-data-scientist"
   },
   {
     "id": "es-job-uae-project-manager",
     "lang": "es",
-    "title": "Gerente de Proyecto (Project Manager)",
+    "title": "Gerente de proyecto",
     "content": "Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.",
     "url": "/es/join-us/uae-project-manager"
   },
@@ -688,7 +667,7 @@
   {
     "id": "es-job-uae-paralegal",
     "lang": "es",
-    "title": "Asistente Legal (Paralegal)",
+    "title": "Asistente Legal",
     "content": "Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.",
     "url": "/es/join-us/uae-paralegal"
   },
@@ -716,7 +695,7 @@
   {
     "id": "es-job-uae-quality-assurance-engineer",
     "lang": "es",
-    "title": "Ingeniero de Aseguramiento de Calidad",
+    "title": "Ingeniero/a de Aseguramiento de Calidad",
     "content": "Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.",
     "url": "/es/join-us/uae-quality-assurance-engineer"
   },
@@ -737,14 +716,14 @@
   {
     "id": "es-job-uae-aws-engineer",
     "lang": "es",
-    "title": "Ingeniero de AWS",
+    "title": "Ingeniero/a de AWS",
     "content": "Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.",
     "url": "/es/join-us/uae-aws-engineer"
   },
   {
     "id": "es-job-uae-cloud-engineer",
     "lang": "es",
-    "title": "Ingeniero de Nube",
+    "title": "Ingeniero/a de la nube",
     "content": "A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas—y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.",
     "url": "/es/join-us/uae-cloud-engineer"
   },
@@ -772,14 +751,14 @@
   {
     "id": "es-job-jp-software-engineer",
     "lang": "es",
-    "title": "Ingeniero de Software",
+    "title": "Ingeniero/a de Software",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/jp-software-engineer"
   },
   {
     "id": "es-job-jp-machine-learning-engineer",
     "lang": "es",
-    "title": "Ingeniero de Aprendizaje Automático",
+    "title": "Ingeniero/a de Aprendizaje Automático",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/jp-machine-learning-engineer"
   },
@@ -807,35 +786,35 @@
   {
     "id": "es-job-jp-infosec-engineer",
     "lang": "es",
-    "title": "Ingeniero/a de Seguridad Informática (Infosec Engineer)",
+    "title": "Ingeniero/a de Seguridad Informática",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.",
     "url": "/es/join-us/jp-infosec-engineer"
   },
   {
     "id": "es-job-jp-data-privacy-intern",
     "lang": "es",
-    "title": "Pasante en Privacidad de Datos (Data Privacy Intern)",
+    "title": "Pasante en Privacidad de Datos",
     "content": "Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.",
     "url": "/es/join-us/jp-data-privacy-intern"
   },
   {
     "id": "es-job-jp-associate-data-scientist",
     "lang": "es",
-    "title": "Científico/a de Datos Asociado/a (Associate Data Scientist)",
+    "title": "Científico/a de Datos Asociado/a",
     "content": "Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.",
     "url": "/es/join-us/jp-associate-data-scientist"
   },
   {
     "id": "es-job-jp-project-manager",
     "lang": "es",
-    "title": "Gerente de Proyecto (Project Manager)",
+    "title": "Gerente de proyecto",
     "content": "Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.",
     "url": "/es/join-us/jp-project-manager"
   },
   {
     "id": "es-job-jp-product-manager",
     "lang": "es",
-    "title": "Gerente de Producto (Product Manager)",
+    "title": "Gerente de Producto",
     "content": "Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.",
     "url": "/es/join-us/jp-product-manager"
   },
@@ -884,16 +863,9 @@
   {
     "id": "es-job-jp-paralegal",
     "lang": "es",
-    "title": "Asistente Legal (Paralegal)",
+    "title": "Asistente Legal",
     "content": "Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.",
     "url": "/es/join-us/jp-paralegal"
-  },
-  {
-    "id": "es-job-jp-business-analyst",
-    "lang": "es",
-    "title": "Analista de Negocios",
-    "content": "Los analistas de negocios son los impulsores de nuestro crecimiento y éxito continuo. Con su compromiso con la innovación, estos analistas buscan, desarrollan e implementan iniciativas estratégicas para mejorar la eficiencia y productividad. Actualmente estamos buscando un analista de negocios con experiencia para guiar a nuestra organización hacia el futuro. Desde investigar soluciones de sistemas progresivos hasta evaluar su impacto, el candidato ideal será un planificador detallado, comunicador experto y analista de primer nivel. Esta persona también debe estar completamente comprometida con el descubrimiento y desarrollo de soluciones innovadoras en un panorama digital en constante cambio.",
-    "url": "/es/join-us/jp-business-analyst"
   },
   {
     "id": "es-job-jp-python-programmer",
@@ -912,7 +884,7 @@
   {
     "id": "es-job-jp-quality-assurance-engineer",
     "lang": "es",
-    "title": "Ingeniero de Aseguramiento de Calidad",
+    "title": "Ingeniero/a de Aseguramiento de Calidad",
     "content": "Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.",
     "url": "/es/join-us/jp-quality-assurance-engineer"
   },
@@ -933,14 +905,14 @@
   {
     "id": "es-job-jp-aws-engineer",
     "lang": "es",
-    "title": "Ingeniero de AWS",
+    "title": "Ingeniero/a de AWS",
     "content": "Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.",
     "url": "/es/join-us/jp-aws-engineer"
   },
   {
     "id": "es-job-jp-cloud-engineer",
     "lang": "es",
-    "title": "Ingeniero de Nube",
+    "title": "Ingeniero/a de la nube",
     "content": "A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas—y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.",
     "url": "/es/join-us/jp-cloud-engineer"
   },
@@ -1017,8 +989,8 @@
   {
     "id": "es-story-section4-card-1",
     "lang": "es",
-    "title": "250K+",
-    "content": "Muestras de tos recopiladas Contribuyendo a la investigación global",
+    "title": "256 600",
+    "content": "Pacientes con prueba PCR en estudios clínicos Khanzada et al., 2025, Journal of Behavioral Economics for Policy",
     "url": "/es/story"
   },
   {
@@ -1045,7 +1017,7 @@
   {
     "id": "es-supporters-intro",
     "lang": "es",
-    "title": "Nuestros Patrocinadores",
+    "title": "Quiénes nos apoyan",
     "content": "Alianzas Globales Virufy colabora con instituciones académicas líderes, innovadores de la industria y organizaciones sin fines de lucro en todo el mundo para avanzar en el cribado de salud respiratoria impulsado por inteligencia artificial y hacer que la detección temprana sea accesible para todos.",
     "url": "/es/supporters"
   },
@@ -1431,7 +1403,7 @@
     "id": "es-advisors-30",
     "lang": "es",
     "title": "Shirin Hasan",
-    "content": "Asesora de Asuntos Regulatorios (Ex Directora de Asuntos Clínicos, Medtronic | M.S., Bioquímica, Universidad de Mumbai)",
+    "content": "Asesora de asuntos clínicos, médicos y regulatorios (Ex Directora de Asuntos Clínicos, Medtronic | M.S., Bioquímica, Universidad de Mumbai)",
     "url": "/es/advisors"
   },
   {
@@ -1445,7 +1417,7 @@
     "id": "es-advisors-32",
     "lang": "es",
     "title": "Amir Khan",
-    "content": "Asesor ejecutivo de Gravitas (CEO Digital Gravitas Silicon Valley | Instituto de Moda Burgo, Milán)",
+    "content": "Asesor ejecutivo (Digital Gravitas) (CEO Digital Gravitas Silicon Valley | Instituto de Moda Burgo, Milán)",
     "url": "/es/advisors"
   },
   {
@@ -1549,7 +1521,7 @@
   {
     "id": "es-news-8",
     "lang": "es",
-    "title": "Virufy lanza su app beta en Colombia, brindando detección de COVID-19 en casa a 4.500 usuarios",
+    "title": "Virufy lanza su app beta en Colombia, brindando detección de COVID-19 en casa a 4 500 usuarios",
     "content": "Febrero de 2023",
     "url": "/es/news/beta-app-release-2023"
   },
@@ -1563,7 +1535,7 @@
   {
     "id": "es-news-10",
     "lang": "es",
-    "title": "Esta app busca diagnosticar Covid-19 con solo toser frente al teléfono",
+    "title": "Esta app busca diagnosticar COVID-19 con solo toser frente al teléfono",
     "content": "Forbes, México",
     "url": "https://www.forbes.com.mx/emprendedores-app-diagnostico-covid-19-toser-telefono/"
   },
@@ -1584,33 +1556,12 @@
   {
     "id": "es-news-13",
     "lang": "es",
-    "title": "Embajadores del mes de julio",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/news-item/july-2020-ambassadors-month"
-  },
-  {
-    "id": "es-news-14",
-    "lang": "es",
     "title": "Embajador de One Young World Japón combate el COVID-19 con IA",
     "content": "One Young World, Tokio, Japón",
     "url": "https://oywj.org/ambassadors-in-action/2020/05/oywj-ambassador-targets-covid-19-using-ai/"
   },
   {
-    "id": "es-news-15",
-    "lang": "es",
-    "title": "Embajadores de Norteamérica en la primera línea de la respuesta al COVID-19",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/north-american-ambassadors-frontlines-covid-19-response"
-  },
-  {
-    "id": "es-news-16",
-    "lang": "es",
-    "title": "Caucus de One Young World Tokio 2020",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/event/one-young-world-tokyo-caucus-2020"
-  },
-  {
-    "id": "es-news-17",
+    "id": "es-news-14",
     "lang": "es",
     "title": "Presentación de Virufy en One Young World Tokio 2020 Caucus",
     "content": "One Young World, Tokio, Japón",
@@ -1619,7 +1570,7 @@
   {
     "id": "es-amilsStory-hero",
     "lang": "es",
-    "title": "Conoce a nuestro  Fundador y CEO",
+    "title": "Fundador y CEO:  Dr. Amil Khanzada",
     "content": "Conoce a Amil Doctor en Ingeniería (Universidad de Fukui, 2026). Exalumno de MBA y Maestría en Ingeniería (Ciencia de Datos) con doble titulación en UC Berkeley. Profesor asistente especialmente designado, Universidad de Fukui, Japón",
     "url": "/es/amils-story"
   },
@@ -1661,7 +1612,7 @@
   {
     "id": "es-amilsStory-milestone-4",
     "lang": "es",
-    "title": "2023: Innovación estratégica e NSF I-Corps",
+    "title": "2023: Innovación estratégica y NSF I-Corps",
     "content": "2023 Tras la conclusión de la emergencia de salud pública, Amil guió a Virufy a través del programa I-Corps de la National Science Foundation (NSF). Viajó extensamente por los EE. UU. para realizar cientos de entrevistas, definiendo un sólido modelo operativo para que la IA acústica detecte amenazas respiratorias más allá del COVID-19.",
     "url": "/es/amils-story"
   },
@@ -1676,7 +1627,7 @@
     "id": "es-amilsStory-milestone-6",
     "lang": "es",
     "title": "2025: Escala global y detección multipatología",
-    "content": "2025 Amil lanzó operaciones en Dubái, asegurando una asociación crítica con un organismo del ministerio de salud para validar y desplegar tecnología de detección de COVID/Gripe. Esta iniciativa se centró en lograr una vigilancia de salud poblacional a gran escala y fortalecer la infraestructura de salud pública.",
+    "content": "2025 Amil lanzó operaciones en Dubái, asegurando una asociación crítica con un organismo del ministerio de salud para validar y desplegar tecnología de detección de COVID-19/Gripe. Esta iniciativa se centró en lograr una vigilancia de salud poblacional a gran escala y fortalecer la infraestructura de salud pública.",
     "url": "/es/amils-story"
   },
   {
@@ -1697,7 +1648,7 @@
     "id": "es-amilsStory-banner",
     "lang": "es",
     "title": "Construido en asociación con una red global",
-    "content": "Junto con socios académicos, industriales y sin fines de lucro, Amil y el equipo de Virufy están ampliando el acceso al cribado respiratorio impulsado por IA en todo el mundo. Ver nuestros patrocinadores",
+    "content": "Junto con socios académicos, industriales y sin fines de lucro, Amil y el equipo de Virufy están ampliando el acceso al cribado respiratorio impulsado por IA en todo el mundo. Ver quiénes nos apoyan",
     "url": "/supporters"
   },
   {
@@ -1724,7 +1675,7 @@
   {
     "id": "es-share-your-cough",
     "lang": "es",
-    "title": "Estudio de recopilación de datos sobre la tos de Covid-19",
+    "title": "Estudio de recopilación de datos sobre la tos de COVID-19",
     "content": "Una organización de investigación independiente sin fines de lucro",
     "url": "/es/study/welcome"
   },
@@ -1732,28 +1683,28 @@
     "id": "es-donate-intro",
     "lang": "es",
     "title": "Juntos podemos revolucionar salud respiratoria global",
-    "content": "Apoye nuestra misión Cada contribución nos acerca a la entrega de herramientas de diagnóstico basadas en inteligencia artificial a pacientes y comunidades de todo el mundo que ofrecen equidad en salud.",
+    "content": "Apoya nuestra misión Cada contribución nos acerca a la entrega de herramientas de diagnóstico basadas en inteligencia artificial a pacientes y comunidades de todo el mundo que ofrecen equidad en salud.",
     "url": "/es/donate"
   },
   {
     "id": "es-donate-impact",
     "lang": "es",
-    "title": "Su donación crea un impacto duradero.",
-    "content": "Cada donación ayuda a Virufy a llevar tecnología de salud digital accesible a comunidades desatendidas. Al apoyarnos, está acelerando la innovación y brindando a los pacientes las herramientas para proteger su salud.",
+    "title": "Tu donación crea un impacto duradero.",
+    "content": "Cada donación ayuda a Virufy a llevar tecnología de salud digital accesible a comunidades desatendidas. Al apoyarnos, estás acelerando la innovación y brindando a los pacientes las herramientas para proteger su salud.",
     "url": "/es/donate"
   },
   {
     "id": "es-donate-pillars",
     "lang": "es",
     "title": "Impact Pillars",
-    "content": "Ampliar acceso Lleve herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo. Investigación avanzada Apoyar estudios de vanguardia que mejoren la detección temprana de enfermedades respiratorias. Empoderar a los pacientes Ayude a las personas a tomar el control de su salud con información accesible y basada en la ciencia.",
+    "content": "Ampliar acceso Lleva herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo. Investigación avanzada Apoyar estudios de vanguardia que mejoren la detección temprana de enfermedades respiratorias. Empoderar a los pacientes Ayuda a las personas a tomar el control de su salud con información accesible y basada en la ciencia.",
     "url": "/es/donate"
   },
   {
     "id": "es-donate-pillar-1",
     "lang": "es",
     "title": "Ampliar acceso",
-    "content": "Lleve herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo.",
+    "content": "Lleva herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo.",
     "url": "/es/donate"
   },
   {
@@ -1767,14 +1718,14 @@
     "id": "es-donate-pillar-3",
     "lang": "es",
     "title": "Empoderar a los pacientes",
-    "content": "Ayude a las personas a tomar el control de su salud con información accesible y basada en la ciencia.",
+    "content": "Ayuda a las personas a tomar el control de su salud con información accesible y basada en la ciencia.",
     "url": "/es/donate"
   },
   {
     "id": "es-donate-options",
     "lang": "es",
     "title": "Elige cómo te gustaría donar.",
-    "content": "Tu apoyo importa. Seleccione una de las opciones de donación a continuación para comenzar. Donación única Haz una sola donación del monto que quieras. Las contribuciones se procesan directamente a través de la cuenta de PayPal de Virufy. Donación mensual Aporta un poco cada mes para sostener el avance constante de la investigación. Elige la opción mensual en la página de PayPal.",
+    "content": "Tu apoyo importa. Selecciona una de las opciones de donación a continuación para comenzar. Donación única Haz una sola donación del monto que quieras. Las contribuciones se procesan directamente a través de la cuenta de PayPal de Virufy. Donación mensual Aporta un poco cada mes para sostener el avance constante de la investigación. Elige la opción mensual en la página de PayPal.",
     "url": "/es/donate"
   },
   {
@@ -1802,7 +1753,7 @@
     "id": "es-donate-banner",
     "lang": "es",
     "title": "Transparencia en la que puedes confiar.",
-    "content": "Virufy es una organización sin fines de lucro 501(c)(3). Sus donaciones son deducibles de impuestos cuando corresponda. Estamos comprometidos con la transparencia y la responsabilidad, garantizando que su donación apoye directamente la investigación, la innovación y el acceso de los pacientes.",
+    "content": "Virufy es una organización sin fines de lucro 501(c)(3). Tus donaciones son deducibles de impuestos cuando corresponda. Estamos comprometidos con la transparencia y la responsabilidad, garantizando que tu donación apoye directamente la investigación, la innovación y el acceso de los pacientes.",
     "url": "/es/donate"
   },
   {

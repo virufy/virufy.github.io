@@ -60,9 +60,9 @@ const metadata = {
       'Virufyの「ニュースとお知らせ」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
   },
   publications: {
-    title: '研究論文・出版物',
+    title: '論文・出版物',
     description:
-      'Virufyの「研究論文・出版物」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
+      'Virufyの「論文・出版物」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
   },
   blog: {
     title: 'ブログ・研究の話題',
@@ -75,9 +75,9 @@ const metadata = {
       'Virufyの「One Young Worldとの連携」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
   },
   'cookie-policy': {
-    title: 'Cookieポリシー',
+    title: 'クッキーポリシー',
     description:
-      'Virufyの「Cookieポリシー」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
+      'Virufyの「クッキーポリシー」をご紹介します。呼吸器の健康スクリーニングの普及に取り組む非営利団体Virufyの情報をご覧ください。',
   },
   'privacy-policy': {
     title: 'プライバシーポリシー',

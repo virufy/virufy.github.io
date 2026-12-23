@@ -5,49 +5,49 @@ const teamLeads: TeamLeadsType = {
   cards: [
     {
       name: 'أميل خانزادا',
-      texts: ['سفير OYW، اليابان', 'مؤسس فيروفي والقائد'],
+      texts: ['سفير OYW، اليابان', 'مؤسس Virufy والقائد'],
       image: '../../images/oneYoungWorld/teamLeads/amil.webp',
       altText: 'صورة لأميل خانزادا',
     },
     {
       name: 'مادهاف دات',
-      texts: ['سفير OYW، الهند', 'مستشار فيروفي'],
+      texts: ['سفير OYW، الهند', 'مستشار Virufy'],
       image: '../../images/oneYoungWorld/teamLeads/madhav.webp',
       altText: 'صورة لمادهاف دات',
     },
     {
       name: 'شريا سريرام، MD',
-      texts: ['مندوبة فيروفي لعام 2021، الهند', 'البحث السريري في فيروفي'],
+      texts: ['مندوبة Virufy لعام 2021، الهند', 'البحث السريري في Virufy'],
       image: '../../images/oneYoungWorld/teamLeads/shreya.webp',
       altText: 'صورة لشريا سريرام',
     },
     {
       name: 'ماركوس ديزا',
-      texts: ['سفير OYW، الأرجنتين', 'الاتصالات الرقمية في فيروفي'],
+      texts: ['سفير OYW، الأرجنتين', 'الاتصالات الرقمية في Virufy'],
       image: '../../images/oneYoungWorld/teamLeads/marcos.webp',
       altText: 'صورة لماركو ديزا',
     },
     {
       name: 'يولي قاو',
-      texts: ['مندوبة OYW لعام 2021', 'عمليات فيروفي'],
+      texts: ['مندوبة OYW لعام 2021', 'عمليات Virufy'],
       image: '../../images/oneYoungWorld/teamLeads/yulie.webp',
       altText: 'صورة ليولي قاو',
     },
     {
-      name: 'أويميد أووييمي، MD',
+      name: 'أيومي دي أووييمي، MD',
       texts: [
         'مندوب OYW نوفارتيس لعام 2021، نيجيريا',
-        'الإحصائيات السريرية للتعلم الآلي في فيروفي',
+        'الإحصائيات السريرية للتعلم الآلي في Virufy',
       ],
       image: '../../images/oneYoungWorld/teamLeads/ayomide.webp',
-      altText: 'صورة لأويميد أووييمي',
+      altText: 'صورة لأيومي دي أووييمي',
     },
     {
       name: 'لاورا فيلاسكيز',
       texts: [
         'مندوبة OYW من جونسون وجونسون، كولومبيا',
         'الشريك المؤسس والرئيس في Arkangel AI',
-        'شريك في فيروفي',
+        'شريك في Virufy',
       ],
       image: '../../images/oneYoungWorld/teamLeads/laura.webp',
       altText: 'صورة للاورا فيلاسكيز',

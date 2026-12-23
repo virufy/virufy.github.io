@@ -10,10 +10,10 @@ const teamLeads: TeamLeadsType = {
       altText: 'アミル・カンザダの画像',
     },
     {
-      name: 'マダヴ・ダット',
+      name: 'マダフ・ダット',
       texts: ['OYW大使、インド', 'Virufyアドバイザー'],
       image: '../../images/oneYoungWorld/teamLeads/madhav.webp',
-      altText: 'マダヴ・ダットの画像',
+      altText: 'マダフ・ダットの画像',
     },
     {
       name: 'シュレヤ・スリラム、MD',

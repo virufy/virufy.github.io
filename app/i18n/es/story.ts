@@ -58,15 +58,15 @@ const sevenwhoweare: Story = {
     title: 'Nuestro Impacto en un Vistazo',
     subtitle:
       'Construyendo el conjunto de datos abiertos de audio de tos más grande del mundo para avanzar en la investigación de la salud respiratoria a nivel global.',
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256 600', '5+', '250+', '10+'],
     cardtext: [
-      'Muestras de tos recopiladas',
+      'Pacientes con prueba PCR en estudios clínicos',
       'Países alcanzados',
       'Voluntarios activos',
       'Socios de investigación',
     ],
     cardsubtext: [
-      'Contribuyendo a la investigación global',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Construyendo un conjunto de datos verdaderamente global',
       'Estudiantes e investigadores',
       'Universidades e instituciones',

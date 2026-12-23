@@ -25,7 +25,7 @@ const press: PressPageContent = {
     short:
       'Virufy es una organización de investigación sin fines de lucro que desarrolla cribado acústico con IA: sonidos de tos y respiración, analizados en cualquier teléfono inteligente, como complemento escalable y no invasivo de los diagnósticos respiratorios habituales. Fundada en 2020 por estudiantes de Stanford, Virufy está en fase de investigación y no es una prueba médica.',
     longLabel: 'Descripción larga (unas 150 palabras)',
-    long: 'Virufy es una organización de investigación sin fines de lucro que desarrolla cribado acústico con IA: sonidos de tos y respiración, analizados en cualquier teléfono inteligente, como complemento escalable y no invasivo de los diagnósticos respiratorios habituales. Nuestra tecnología está en fase de investigación y no es una prueba médica. Virufy fue fundada en 2020, en los primeros días de la pandemia de COVID-19, por un grupo de estudiantes de Stanford. Lo que empezó como un esfuerzo de investigación estudiantil creció hasta convertirse en un reclutamiento mundial de voluntarios y en estudios clínicos. Nuestra misión es lograr que la detección temprana sea accesible, privada y asequible para todos, en especial en regiones de bajos ingresos y poco atendidas. Colaboramos con universidades, ONG y gobiernos para impulsar la investigación y maximizar el impacto global. Virufy está construyendo el mayor conjunto de datos abierto de audios de tos del mundo para avanzar en la investigación en salud respiratoria, con más de 250.000 grabaciones recopiladas, más de 5 países alcanzados, más de 250 voluntarios activos y más de 10 socios de investigación.',
+    long: 'Virufy es una organización de investigación sin fines de lucro que desarrolla cribado acústico con IA: sonidos de tos y respiración, analizados en cualquier teléfono inteligente, como complemento escalable y no invasivo de los diagnósticos respiratorios habituales. Nuestra tecnología está en fase de investigación y no es una prueba médica. Virufy fue fundada en 2020, en los primeros días de la pandemia de COVID-19, por un grupo de estudiantes de Stanford. Lo que empezó como un esfuerzo de investigación estudiantil creció hasta convertirse en un reclutamiento mundial de voluntarios y en estudios clínicos. Nuestra misión es lograr que la detección temprana sea accesible, privada y asequible para todos, en especial en regiones de bajos ingresos y poco atendidas. Colaboramos con universidades, ONG y gobiernos para impulsar la investigación y maximizar el impacto global. Virufy está construyendo el mayor conjunto de datos abierto de audios de tos del mundo para avanzar en la investigación en salud respiratoria, con 256 600 pacientes con prueba PCR en estudios clínicos, más de 5 países alcanzados, más de 250 voluntarios activos y más de 10 socios de investigación.',
   },
   facts: {
     title: 'Ficha de datos',
@@ -44,8 +44,8 @@ const press: PressPageContent = {
         sourcePath: '',
       },
       {
-        fact: 'Grabaciones de tos recopiladas',
-        value: 'Más de 250.000',
+        fact: 'Pacientes con prueba PCR en estudios clínicos',
+        value: '256 600',
         source: 'Página de inicio, Nuestro impacto de un vistazo',
         sourcePath: '',
       },

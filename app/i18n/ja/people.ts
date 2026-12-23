@@ -185,7 +185,7 @@ const people: People = {
       richard: {
         img: '/images/advisors/richard-nall.webp',
         name: 'リチャード・ナル',
-        role: 'マーケティイングアドバイザー',
+        role: 'マーケティングアドバイザー',
         texts: [
           'The Brand Garden 最高経営責任者（CEO）',
           'ヘンリー大学 組織リーダーシップ 修士（M.A.）',
@@ -233,7 +233,7 @@ const people: People = {
       les: {
         img: '/images/advisors/les-atlas.webp',
         name: '故 レス・アトラス博士',
-        role: '主任研究者',
+        role: '主席科学者（故人）',
         texts: [
           'ワシントン大学 教授（電気・コンピュータ工学）',
           'スタンフォード大学 博士（電気工学）',
@@ -311,7 +311,7 @@ const people: People = {
       amir: {
         img: '/images/advisors/AmirKhan.webp',
         name: 'アミール・カーン',
-        role: 'エグゼクティブ・グラヴィタスアドバイザー',
+        role: 'エグゼクティブアドバイザー（Digital Gravitas）',
         texts: [
           'Digital Gravitas Silicon Valley 最高経営責任者（CEO）',
           'イタリア モーダ・ブルゴ学院（ミラノ）',

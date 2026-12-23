@@ -2,7 +2,7 @@ import { type JobDetails } from '../types/jobDetails';
 
 const jobDetails: JobDetails = {
   '1': {
-    title: 'Ingeniero de Software',
+    title: 'Ingeniero/a de Software',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'US',
@@ -30,7 +30,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '2': {
-    title: 'Ingeniero de Aprendizaje Automático',
+    title: 'Ingeniero/a de Aprendizaje Automático',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'US',
@@ -145,7 +145,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '6': {
-    title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
+    title: 'Ingeniero/a de Seguridad Informática',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
     region: 'US',
@@ -175,7 +175,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '7': {
-    title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
+    title: 'Pasante en Privacidad de Datos',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
     region: 'US',
@@ -200,7 +200,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '8': {
-    title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
+    title: 'Científico/a de Datos Asociado/a',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'US',
@@ -227,7 +227,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '10': {
-    title: 'Gerente de Proyecto (Project Manager)',
+    title: 'Gerente de proyecto',
     description:
       'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
     region: 'US',
@@ -257,7 +257,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '11': {
-    title: 'Gerente de Producto (Product Manager)',
+    title: 'Gerente de Producto',
     description:
       'Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.',
     region: 'US',
@@ -404,7 +404,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '16': {
-    title: 'Asistente Legal (Paralegal)',
+    title: 'Asistente Legal',
     description:
       'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
     region: 'US',
@@ -493,7 +493,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '20': {
-    title: 'Ingeniero de Aseguramiento de Calidad',
+    title: 'Ingeniero/a de Aseguramiento de Calidad',
     description:
       'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
     region: 'US',
@@ -617,7 +617,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '23': {
-    title: 'Ingeniero de AWS',
+    title: 'Ingeniero/a de AWS',
     description:
       'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
     region: 'US',
@@ -647,7 +647,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   '24': {
-    title: 'Ingeniero de Nube',
+    title: 'Ingeniero/a de la nube',
     description:
       'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
     region: 'US',
@@ -933,7 +933,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-software-engineer': {
-    title: 'Ingeniero de Software',
+    title: 'Ingeniero/a de Software',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'UAE',
@@ -961,7 +961,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-machine-learning-engineer': {
-    title: 'Ingeniero de Aprendizaje Automático',
+    title: 'Ingeniero/a de Aprendizaje Automático',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'UAE',
@@ -1076,7 +1076,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-infosec-engineer': {
-    title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
+    title: 'Ingeniero/a de Seguridad Informática',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
     region: 'UAE',
@@ -1106,7 +1106,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-data-privacy-intern': {
-    title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
+    title: 'Pasante en Privacidad de Datos',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
     region: 'UAE',
@@ -1131,7 +1131,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-associate-data-scientist': {
-    title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
+    title: 'Científico/a de Datos Asociado/a',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'UAE',
@@ -1158,7 +1158,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-project-manager': {
-    title: 'Gerente de Proyecto (Project Manager)',
+    title: 'Gerente de proyecto',
     description:
       'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
     region: 'UAE',
@@ -1353,7 +1353,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-paralegal': {
-    title: 'Asistente Legal (Paralegal)',
+    title: 'Asistente Legal',
     description:
       'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
     region: 'UAE',
@@ -1479,7 +1479,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-quality-assurance-engineer': {
-    title: 'Ingeniero de Aseguramiento de Calidad',
+    title: 'Ingeniero/a de Aseguramiento de Calidad',
     description:
       'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
     region: 'UAE',
@@ -1603,7 +1603,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-aws-engineer': {
-    title: 'Ingeniero de AWS',
+    title: 'Ingeniero/a de AWS',
     description:
       'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
     region: 'UAE',
@@ -1633,7 +1633,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'uae-cloud-engineer': {
-    title: 'Ingeniero de Nube',
+    title: 'Ingeniero/a de la nube',
     description:
       'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
     region: 'UAE',
@@ -1728,7 +1728,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-software-engineer': {
-    title: 'Ingeniero de Software',
+    title: 'Ingeniero/a de Software',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'JP',
@@ -1756,7 +1756,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-machine-learning-engineer': {
-    title: 'Ingeniero de Aprendizaje Automático',
+    title: 'Ingeniero/a de Aprendizaje Automático',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'JP',
@@ -1871,7 +1871,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-infosec-engineer': {
-    title: 'Ingeniero/a de Seguridad Informática (Infosec Engineer)',
+    title: 'Ingeniero/a de Seguridad Informática',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con el equipo de gestión y desarrollo para ayudar a gestionar preocupaciones internas sobre privacidad de datos, potencialmente bajo mentoría de abogados con licencia.',
     region: 'JP',
@@ -1901,7 +1901,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-data-privacy-intern': {
-    title: 'Pasante en Privacidad de Datos (Data Privacy Intern)',
+    title: 'Pasante en Privacidad de Datos',
     description:
       'Buscamos una persona para contribuir de forma voluntaria a tiempo parcial y colaborar estrechamente con la dirección de Virufy y equipos legales globales para ayudar a gestionar preocupaciones de privacidad de datos según las normativas locales.',
     region: 'JP',
@@ -1926,7 +1926,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-associate-data-scientist': {
-    title: 'Científico/a de Datos Asociado/a (Associate Data Scientist)',
+    title: 'Científico/a de Datos Asociado/a',
     description:
       'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
     region: 'JP',
@@ -1953,7 +1953,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-project-manager': {
-    title: 'Gerente de Proyecto (Project Manager)',
+    title: 'Gerente de proyecto',
     description:
       'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
     region: 'JP',
@@ -1983,7 +1983,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-product-manager': {
-    title: 'Gerente de Producto (Product Manager)',
+    title: 'Gerente de Producto',
     description:
       'Esta persona contribuirá de forma voluntaria a tiempo parcial y colaborará estrechamente con el equipo de desarrollo para definir el roadmap del producto, gestionar el avance del desarrollo y alinear con las partes interesadas.',
     region: 'JP',
@@ -2179,7 +2179,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-paralegal': {
-    title: 'Asistente Legal (Paralegal)',
+    title: 'Asistente Legal',
     description:
       'Buscamos a una persona para colaborar en forma voluntaria y a tiempo parcial con el equipo legal global de Virufy.',
     region: 'JP',
@@ -2268,7 +2268,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-quality-assurance-engineer': {
-    title: 'Ingeniero de Aseguramiento de Calidad',
+    title: 'Ingeniero/a de Aseguramiento de Calidad',
     description:
       'Somos una startup sin fines de lucro en el sector de IA para salud, enfocada en desarrollar soluciones innovadoras para combatir el COVID-19. Nuestra misión es aprovechar la inteligencia artificial y el aprendizaje automático para crear una aplicación móvil que detecte la presencia de COVID-19 mediante el análisis de sonidos de tos. Estamos comprometidos con mejorar la salud pública y la seguridad, proporcionando herramientas precisas y accesibles para la detección temprana y prevención de enfermedades infecciosas.',
     region: 'JP',
@@ -2392,7 +2392,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-aws-engineer': {
-    title: 'Ingeniero de AWS',
+    title: 'Ingeniero/a de AWS',
     description:
       'Virufy está en busca de un Ingeniero de AWS dispuesto a contribuir de forma voluntaria. Este rol ofrece la oportunidad de sumergirse en la computación en la nube e infraestructura, especialmente dentro del entorno de Amazon Web Services, mientras se genera un impacto significativo.',
     region: 'JP',
@@ -2422,7 +2422,7 @@ const jobDetails: JobDetails = {
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
   'jp-cloud-engineer': {
-    title: 'Ingeniero de Nube',
+    title: 'Ingeniero/a de la nube',
     description:
       'A medida que Virufy se expande a múltiples países, necesitamos una mejor organización de nuestros datos. Contamos con más de 700,000 muestras de tos de fuentes diversas\u2014y en crecimiento. Por lo tanto, la responsabilidad principal de este rol es construir canalizaciones de datos desde estas fuentes externas hacia un almacén de datos. Estamos en AWS, pero nos estamos orientando hacia herramientas de código abierto.',
     region: 'JP',
