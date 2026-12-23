@@ -406,7 +406,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'We have put considerable effort to form partnerships, build our mobile app, register our California non-profit entity, and build our policies for compliance with data privacy laws across dozens of countries. Our data collection app is at the breakthrough stage, as have addressed the majority of healthcare data privacy and technical concerns to allow for launch. We have already gotten data privacy, information security, and UI/UX in place for our data collection mobile app, along with a scalable backend AWS infrastructure. We had large volumes of data collection from 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India (',
+                  text: 'We have put considerable effort to form partnerships, build our mobile app, register our California non-profit entity, and build our policies for compliance with data privacy laws across dozens of countries. Our data collection app is at the breakthrough stage, as we have addressed the majority of healthcare data privacy and technical concerns to allow for launch. We have already gotten data privacy, information security, and UI/UX in place for our data collection mobile app, along with a scalable backend AWS infrastructure. We had large volumes of data collection from 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India (',
                 },
                 {
                   type: 'link',

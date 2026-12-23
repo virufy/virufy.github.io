@@ -135,7 +135,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'Cuando la pandemia golpeó, el fundador de Virufy, Amil, sabía que los smartphones estaban presentes en todas partes y que el COVID-19 afectaba la nariz, la garganta y los pulmones. Hipotetizó que los sonidos de la respiración y la tos podrían analizarse con aprendizaje automático para detectar patrones de COVID-19. Querido hacer un impacto positivo, orquestó un estudio clínico con 362 pacientes en un hospital universitario de renombre. El equipo original de Virufy, comenzando con estudiantes de posgrado en IA de Stanford, se expandió a voluntarios de universidades de todo el mundo. Como embajador de One Young World Japón, que ha viajado a más de 25 países, Amil entiende la perspectiva global y cómo una solución basada en smartphone puede ser utilizada por personas de todo el mundo.',
+                  text: 'Cuando la pandemia golpeó, el fundador de Virufy, Amil, sabía que los smartphones estaban presentes en todas partes y que el COVID-19 afectaba la nariz, la garganta y los pulmones. Hipotetizó que los sonidos de la respiración y la tos podrían analizarse con aprendizaje automático para detectar patrones de COVID-19. Con el deseo de generar un impacto positivo, orquestó un estudio clínico con 362 pacientes en un hospital universitario de renombre. El equipo original de Virufy, comenzando con estudiantes de posgrado en IA de Stanford, se expandió a voluntarios de universidades de todo el mundo. Como embajador de One Young World Japón, que ha viajado a más de 25 países, Amil entiende la perspectiva global y cómo una solución basada en smartphone puede ser utilizada por personas de todo el mundo.',
                 },
               ],
             },
@@ -165,7 +165,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos recolectado grandes volúmenes de datos, superando los 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India (',
+                  text: 'Hemos puesto un esfuerzo considerable para formar asociaciones, construir nuestra aplicación móvil, registrar nuestra entidad sin fines de lucro en California y construir nuestras políticas para cumplir con las leyes de privacidad de datos en docenas de países. Nuestra aplicación de recolección de datos está en la etapa de avances, ya que hemos abordado la mayoría de las preocupaciones sobre la privacidad de los datos en la atención médica y los aspectos técnicos para permitir el lanzamiento. Ya hemos implementado privacidad de datos, seguridad de la información y UI/UX para nuestra aplicación móvil de recolección de datos, junto con una infraestructura backend escalable en AWS. Ya hemos recolectado grandes volúmenes de datos de 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India (',
                 },
                 {
                   type: 'link',
@@ -204,7 +204,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'Más de 1 000 voluntarios han invertido miles de horas para hacer posible el proyecto. Varias empresas nos han apoyado con software gratuito, incluyendo plataformas de correo electrónico, almacenamiento y mensajería, junto con computación en la nube. Algunos softwares como videoconferencias y herramientas de gestión de proyectos no han sido gratuitos, por lo que, lamentablemente, deben ser pagados con los limitados ahorros del fundador Amil. Creemos que si tenemos éxito, nuestros costos de computación en la nube aumentarán, pero podremos atraer financiamiento amplio de',
+                  text: 'Más de 1 000 voluntarios han invertido miles de horas para hacer posible el proyecto. Varias empresas nos han apoyado con software gratuito, incluyendo plataformas de correo electrónico, almacenamiento y mensajería, junto con computación en la nube. Algunos softwares como videoconferencias y herramientas de gestión de proyectos no han sido gratuitos, por lo que, lamentablemente, deben ser pagados con los limitados ahorros del fundador Amil. Creemos que si tenemos éxito, nuestros costos de computación en la nube aumentarán, pero podremos atraer un amplio financiamiento mediante subvenciones y donaciones privadas, además de apoyo gubernamental, para mantener nuestro sistema en funcionamiento.',
                 },
               ],
             },
@@ -236,7 +236,7 @@ const faq: FAQ = {
               content: [
                 {
                   type: 'text',
-                  text: 'El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, incluidos de Harvard y Stanford, hemos inscrito a 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India (',
+                  text: 'El proceso es lento y engorroso al recopilar datos de hospitales, ya que requiere formularios de estudios clínicos y aprobaciones del IRB. Con la supervisión de varios asesores médicos, entre ellos algunos de Harvard y Stanford, hemos inscrito a 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India (',
                 },
                 {
                   type: 'link',

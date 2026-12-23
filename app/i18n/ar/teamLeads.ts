@@ -29,7 +29,7 @@ const teamLeads: TeamLeadsType = {
     },
     {
       name: 'يولي قاو',
-      texts: ['مندوبة OYW لعام 2021', 'عمليات Virufy'],
+      texts: ['مندوبة bp لدى OYW لعام 2021، الولايات المتحدة الأمريكية', 'عمليات Virufy'],
       image: '../../images/oneYoungWorld/teamLeads/yulie.webp',
       altText: 'صورة ليولي قاو',
     },
@@ -47,7 +47,7 @@ const teamLeads: TeamLeadsType = {
       texts: [
         'مندوبة OYW من جونسون وجونسون، كولومبيا',
         'الشريك المؤسس والرئيس في Arkangel AI',
-        'شريك في Virufy',
+        'شريكة في Virufy',
       ],
       image: '../../images/oneYoungWorld/teamLeads/laura.webp',
       altText: 'صورة للاورا فيلاسكيز',

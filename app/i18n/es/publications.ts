@@ -88,7 +88,7 @@ const PublicationsContent: PublicationsPage = {
         'Improving Clinical Trial Enrollment for Smartphone-Based AI Data Collection: A Methodological Analysis of Nudge-Based Interventions',
       date: 'Diciembre 2025',
       subText:
-        'Este estudio comparó tres formas de invitar a pacientes a compartir grabaciones de tos para investigar la COVID-19. Las llamadas automáticas inscribieron a 247,450 de los 256,600 pacientes con prueba PCR; la invitación en persona logró una tasa de inscripción mayor, pero exigió mucho más tiempo del personal, y los folletos atrajeron a muy pocas personas. Aún se necesitan ensayos controlados para confirmar qué método funciona mejor.',
+        'Este estudio comparó tres formas de invitar a pacientes a compartir grabaciones de tos para investigar la COVID-19. Las llamadas automáticas inscribieron a 247 450 de los 256 600 pacientes con prueba PCR; la invitación en persona logró una tasa de inscripción mayor, pero exigió mucho más tiempo del personal, y los folletos atrajeron a muy pocas personas. Aún se necesitan ensayos controlados para confirmar qué método funciona mejor.',
       url: 'https://sabeconomics.org/ojs/index.php/jbep/article/view/232',
       contentType: 'publications',
       image: '/images/sevenNews/publications/December_21_2025.png',
@@ -121,7 +121,7 @@ const PublicationsContent: PublicationsPage = {
         'Using Deep Learning with Large Aggregated Datasets for COVID-19 Classification from Cough',
       date: 'Enero 2022',
       subText:
-        'Este preprint evaluó si la IA puede distinguir la tos de personas con COVID-19 de otras toses, con unas 16,000 toses etiquetadas de colecciones públicas y clínicas. En grabaciones reservadas para la prueba, el mejor modelo obtuvo 0.79, donde 0.5 equivale al azar y 1.0 es perfecto, y los modelos tendieron a mejorar con más datos. La mayoría de las etiquetas de entrenamiento no estaban verificadas, y el artículo aún no ha sido revisado por pares.',
+        'Este preprint evaluó si la IA puede distinguir la tos de personas con COVID-19 de otras toses, con unas 16 000 toses etiquetadas de colecciones públicas y clínicas. En grabaciones reservadas para la prueba, el mejor modelo obtuvo 0.79, donde 0.5 equivale al azar y 1.0 es perfecto, y los modelos tendieron a mejorar con más datos. La mayoría de las etiquetas de entrenamiento no estaban verificadas, y el artículo aún no ha sido revisado por pares.',
       url: 'https://arxiv.org/abs/2201.01669',
       contentType: 'publications',
       image: '/images/sevenNews/publications/January_5_2022.png',

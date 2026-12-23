@@ -17,7 +17,7 @@ const donate: Donate = {
     {
       title: 'Ampliar acceso',
       description:
-        'Lleva herramientas y ventajas de detección de salud impulsadas por IA a comunidades desatendidas en todo el mundo.',
+        'Lleva herramientas de cribado de salud impulsadas por IA y sus beneficios a comunidades desatendidas en todo el mundo.',
       icon: '/images/icons/icon-expand-access.png',
     },
     {
