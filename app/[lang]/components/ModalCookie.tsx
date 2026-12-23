@@ -6,6 +6,7 @@ import ExportedImage from 'next-image-export-optimizer';
 import { useState, useEffect, useRef } from 'react';
 import type { CookieModal } from '@/app/i18n/types/cookiemodal';
 import ReactGA from 'react-ga4';
+import { loadHotjar } from '@/utils/loadHotjar';
 import { usePathname } from 'next/navigation';
 
 const CookieBanner = ({ cookieModal }: { cookieModal: CookieModal }) => {
@@ -56,6 +57,7 @@ const CookieBanner = ({ cookieModal }: { cookieModal: CookieModal }) => {
           send_page_view: false,
         },
       });
+      loadHotjar();
       analyticsInitialized.current = true;
     }
 

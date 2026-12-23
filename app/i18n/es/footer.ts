@@ -3,9 +3,9 @@ import { type Footer } from '../types/footer';
 const footer: Footer = {
   cookiePolicy: {
     title: 'Política de Cookies',
-    lastUpdated: 'Última actualización: 12 de noviembre de 2026',
+    lastUpdated: 'Última actualización: 23 de diciembre de 2026',
     analyticsNotice:
-      'Usamos Google Analytics 4 solo después de que aceptes las cookies. Google Signals y la personalización de anuncios están desactivados. Respetamos Global Privacy Control (GPC) como una denegación. No usamos Hotjar, Meta Pixel, X Pixel ni etiquetas de Google Ads.',
+      'En el sitio web principal usamos Google Analytics 4 y Hotjar (mapas de calor y grabaciones de visitas, cookies que empiezan por «_hj») solo después de que aceptes las cookies. Google Signals y la personalización de anuncios están desactivados. Respetamos Global Privacy Control (GPC) como una denegación. No usamos Meta Pixel, X Pixel ni etiquetas de Google Ads.',
     body: [
       {
         question: 'Preguntas generales',
