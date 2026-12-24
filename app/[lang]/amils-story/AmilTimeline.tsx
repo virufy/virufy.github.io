@@ -84,6 +84,29 @@ const AmilTimeline = ({ cards }: { cards: Card[] }) => {
             right: 106.5% !important;
             top: 60px !important;
           }
+          /* Arabic: first card on the right, so its year goes to the left, and the reverse */
+          [dir=rtl]
+          .vertical-timeline--two-columns
+          .vertical-timeline-element:nth-child(odd)
+          .vertical-timeline-element-content
+          .vertical-timeline-element-date {
+            left: auto !important;
+            right: 106.5% !important;
+          }
+          [dir=rtl]
+          .vertical-timeline--two-columns
+          .vertical-timeline-element:nth-child(even)
+          .vertical-timeline-element-content {
+            float: left !important;
+          }
+          [dir=rtl]
+          .vertical-timeline--two-columns
+          .vertical-timeline-element:nth-child(even)
+          .vertical-timeline-element-content
+          .vertical-timeline-element-date {
+            left: 106.5% !important;
+            right: auto !important;
+          }
         }
         .vertical-timeline--two-columns
         .vertical-timeline-element
