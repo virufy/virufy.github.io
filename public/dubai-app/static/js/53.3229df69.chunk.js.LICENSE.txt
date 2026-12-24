@@ -1,0 +1,16 @@
+/*!
+ * Converts CSS stylesheets between left-to-right and right-to-left.
+ * https://github.com/cssjanus/cssjanus
+ *
+ * Copyright 2008 Google Inc.
+ * Copyright 2010 Trevor Parscal
+ */
+
+/*!@license
+ * UAParser.js v0.7.28
+ * Lightweight JavaScript-based User-Agent string parser
+ * https://github.com/faisalman/ua-parser-js
+ *
+ * Copyright © 2012-2021 Faisal Salman <f@faisalman.com>
+ * Licensed under MIT License
+ */
