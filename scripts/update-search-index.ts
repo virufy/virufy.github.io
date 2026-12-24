@@ -52,7 +52,6 @@ let data: {
     await parseNews(lang);
     await parseAmilsStory(lang);
     await parseOneYoungWorld(lang);
-    await parseShareYourCough(lang);
     await parseDonate(lang);
     await parseBlog(lang);
 
@@ -89,7 +88,7 @@ async function loadFile(lang: string, file: string) {
  * Below are all the functions for parsing every langauge's .ts files:
  *
  * ai, faq, home, publications, story, jobDetails,
- * supporters, people, news, amilsStory, oneYoungWorld, shareYourCough
+ * supporters, people, news, amilsStory, oneYoungWorld
  */
 async function parseAi(lang: string) {
   const content = await loadFile(lang, 'ai');
@@ -557,17 +556,6 @@ async function parseOneYoungWorld(lang: string) {
   });
 }
 
-async function parseShareYourCough(lang: string) {
-  const content = await loadFile(lang, 'shareYourCough');
-
-  data.push({
-    id: `${lang}-share-your-cough`,
-    lang: lang,
-    title: content.title,
-    content: content.text,
-    url: `/${lang}/study/welcome`,
-  });
-}
 async function parseBlog(lang: string) {
   // blogPosts.ts default-exports the posts map, but the page hero is a named
   // export, so import the whole module instead of using loadFile().

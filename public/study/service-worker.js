@@ -1,39 +1,32 @@
-/**
- * Welcome to your Workbox-powered service worker!
+/*
+ * The study has closed. This replaces the old app's service worker: it removes the
+ * app's cached files from returning visitors' browsers, removes itself, and reloads
+ * open study tabs so they show the closed page. Other parts of the site are untouched.
  *
- * You'll need to register this file in your web app and you should
- * disable HTTP caching for this file too.
- * See https://goo.gl/nhQhGp
- *
- * The rest of the code is auto-generated. Please don't update this file
- * directly; instead, make changes to your Workbox build configuration
- * and re-run your build process.
- * See https://goo.gl/2aRDsh
+ * The cleanup runs on install, because the old app unregisters its worker as soon as
+ * an update is installed, and "activate" may then never run.
  */
+async function deleteStudyCaches() {
+  const names = await caches.keys();
+  await Promise.all(
+    names
+      .filter((name) => name.endsWith(self.registration.scope))
+      .map((name) => caches.delete(name))
+  );
+}
 
-importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
-
-importScripts(
-  "/study/precache-manifest.5c5bb4fe662e202f591d0a9b66d67e8b.js"
-);
-
-self.addEventListener('message', (event) => {
-  if (event.data && event.data.type === 'SKIP_WAITING') {
-    self.skipWaiting();
-  }
+self.addEventListener('install', (event) => {
+  event.waitUntil(deleteStudyCaches().then(() => self.skipWaiting()));
 });
 
-workbox.core.clientsClaim();
-
-/**
- * The workboxSW.precacheAndRoute() method efficiently caches and responds to
- * requests for URLs in the manifest.
- * See https://goo.gl/S9QRab
- */
-self.__precacheManifest = [].concat(self.__precacheManifest || []);
-workbox.precaching.precacheAndRoute(self.__precacheManifest, {});
-
-workbox.routing.registerNavigationRoute(workbox.precaching.getCacheKeyForURL("/study/index.html"), {
-  
-  blacklist: [/^\/_/,/\/[^/?]+\.[^/]+$/],
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    (async () => {
+      await self.clients.claim();
+      await deleteStudyCaches();
+      const tabs = await self.clients.matchAll({ type: 'window' });
+      await self.registration.unregister();
+      await Promise.all(tabs.map((tab) => tab.navigate(tab.url).catch(() => null)));
+    })()
+  );
 });
