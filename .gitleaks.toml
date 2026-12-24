@@ -1,0 +1,11 @@
+# Settings for the secret scan (.github/workflows/secret-scan.yml) and the optional pre-commit check.
+# All default gitleaks rules stay on.
+[extend]
+useDefault = true
+
+# Only this exact value is allowed: the public reCAPTCHA site key built into /dubai-app and /madinah-app.
+# Browsers need a site key to show the reCAPTCHA box, so every visitor already receives it.
+# Never add a reCAPTCHA secret key, or any other secret, to this list.
+[allowlist]
+description = "Public reCAPTCHA site key of /dubai-app and /madinah-app"
+regexes = ['''^6Lf1Ex4uAAAAACHnozXXqUx3bU-5d-uV0zXSaO1W$''']
