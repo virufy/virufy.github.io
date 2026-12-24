@@ -1,6 +1,10 @@
 'use client';
 
 import { type Locale } from '@/i18n-config.ts';
+import CountryAnnexes, {
+  CountryAnnexLinks,
+  CountryAnnexNotes,
+} from './CountryAnnexes';
 
 const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
   return (
@@ -86,6 +90,8 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             Privacy Policy.
           </p>
 
+          <CountryAnnexNotes />
+
           <div>
             <ol className="mx-10 my-2 list-decimal">
               <li>
@@ -163,6 +169,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                   ANNEX B – CONSUMER HEALTH DATA AUTHORIZATION
                 </a>
               </li>
+              <CountryAnnexLinks />
             </ul>
           </div>
 
@@ -1564,6 +1571,8 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             </ul>
 
           </section>
+
+          <CountryAnnexes />
         </div>
       </div>
     </>
