@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/dubai-app/precache-manifest.acbc30572f6f667403f1199b961d5612.js"
+  "/dubai-app/precache-manifest.328f96550335bd5c7c3b116879403b31.js"
 );
 
 self.addEventListener('message', (event) => {
