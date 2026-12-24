@@ -1,0 +1,8 @@
+body { margin: 0; background: #fff; color: #1f2937; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans", sans-serif; }
+main { max-width: 36rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+section { padding: 1.25rem 0; border-top: 1px solid #e5e7eb; }
+img + section { border-top: 0; }
+h1, h2 { margin: 0 0 .5rem; font-size: 1.5rem; line-height: 1.3; }
+h2 { font-size: 1.25rem; }
+p { margin: 0 0 .75rem; }
+a { color: #1d4ed8; }
