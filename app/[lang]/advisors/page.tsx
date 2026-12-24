@@ -1,10 +1,9 @@
 import { pageMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale }>;
 }) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'advisors');
 }
 
@@ -58,7 +57,8 @@ const advisorOrder = [
   'richardMontauk',
 ];
 
-const AdvisorsPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const AdvisorsPage = async (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = await props.params;
   const {
     people: { titleImage, sectionAdvisors },
   } = usei18n(lang);

@@ -92,7 +92,10 @@ const LocaleSelect = ({ lang, onDropdownChange }: LocaleSelectProps) => {
   return (
     <div className="w-full md:relative md:inline-block" ref={dropdownRef}>
       <button
+        type="button"
         onClick={toggleDropdown}
+        aria-expanded={dropdownOpen}
+        aria-haspopup="true"
         className={`flex items-center bg-transparent pb-1 pt-2 text-xl text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 md:font-bold md:hover:font-bold lg:w-20 lg:border-none lg:p-3 lg:px-0 lg:font-medium lg:text-black ${
           dropdownOpen
             ? 'rounded-full border-2 border-sky-800 px-4'
@@ -101,7 +104,7 @@ const LocaleSelect = ({ lang, onDropdownChange }: LocaleSelectProps) => {
       >
         {locale.toUpperCase()}
         <ChevronDown
-          className={`ml-2 h-5 w-5 transition-transform ${
+          className={`ms-2 h-5 w-5 transition-transform ${
             dropdownOpen ? 'rotate-180' : ''
           }`}
           aria-hidden="true"
@@ -110,7 +113,7 @@ const LocaleSelect = ({ lang, onDropdownChange }: LocaleSelectProps) => {
 
       {dropdownOpen && (
         <div
-          className={`mt-2 flex rounded-xl text-black shadow-gray-500 lg:absolute lg:right-0 lg:block lg:border lg:border-none lg:border-gray-500 lg:bg-transparent lg:shadow-lg lg:shadow-md`}
+          className={`mt-2 flex rounded-xl text-black shadow-gray-500 lg:absolute lg:end-0 lg:block lg:border lg:border-none lg:border-gray-500 lg:bg-transparent lg:shadow-lg lg:shadow-md`}
         >
           {i18n.locales.map((localeOption) => (
             <button

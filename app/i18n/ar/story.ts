@@ -26,25 +26,25 @@ const sevenwhoweare: Story = {
       {
         title: 'المساواة العالمية',
         text: 'نؤمن بأن الفحص الصحي يجب أن يكون متاحًا للجميع، بغض النظر عن الموقع الجغرافي أو الوضع الاقتصادي.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'الصرامة العلمية',
         text: 'كل خوارزمية ومجموعة بيانات وشراكة تستند إلى أبحاث مُحكّمة وتحقق سريري.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'الخصوصية أولاً',
         text: 'يتم إخفاء هوية بيانات المستخدم وتشفيرها والتعامل معها وفق أعلى معايير الحوكمة الأخلاقية للبيانات.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'التعاون المفتوح',
         text: 'نُقيم شراكات مع الجامعات والمنظمات غير الحكومية والحكومات لتعزيز البحث وتعظيم التأثير العالمي.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
     ],
@@ -52,17 +52,17 @@ const sevenwhoweare: Story = {
   section4: {
     title: 'أثرنا في لمحة',
     subtitle:
-      'نبني أكبر قاعدة بيانات مفتوحة لأصوات السعال لدعم أبحاث الصحة التنفسية عالميًا.',
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+      'نبني أكبر مجموعة بيانات مفتوحة لأصوات السعال لدعم أبحاث الصحة التنفسية عالميًا.',
+    cardtitle: ['256,600', '5+', '250+', '10+'],
     cardtext: [
-      'عينات سعال تم جمعها',
+      'مرضى خضعوا لاختبار PCR في دراسات سريرية',
       'دول تم الوصول إليها',
       'متطوعون نشطون',
       'شركاء بحثيون',
     ],
     cardsubtext: [
-      'المساهمة في الأبحاث العالمية',
-      'بناء قاعدة بيانات عالمية حقيقية',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
+      'بناء مجموعة بيانات عالمية حقيقية',
       'طلاب وباحثون',
       'جامعات ومؤسسات',
     ],

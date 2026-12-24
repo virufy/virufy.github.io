@@ -41,15 +41,15 @@ const HomePage: homepage = {
     title: 'Nuestro Impacto en un Vistazo',
     subtitle:
       'Construyendo el conjunto de datos abiertos de audio de tos más grande del mundo para avanzar en la investigación de la salud respiratoria a nivel global.',
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256 600', '5+', '250+', '10+'],
     cardtext: [
-      'Muestras de tos recopiladas',
+      'Pacientes con prueba PCR en estudios clínicos',
       'Países alcanzados',
       'Voluntarios activos',
       'Socios de investigación',
     ],
     cardsubtext: [
-      'Contribuyendo a la investigación global',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Construyendo un conjunto de datos verdaderamente global',
       'Estudiantes e investigadores',
       'Universidades e instituciones',
@@ -66,7 +66,7 @@ const HomePage: homepage = {
       'Trabajo publicado',
     ],
     cardtext: [
-      'Nuestros modelos se entrenan con datos de más de 200,000 pacientes, procedentes de estudios clínicos con hospitales asociados, campañas de recolección por teléfono y conjuntos de datos públicos.',
+      'Nuestros modelos se entrenan con datos de 256 600 pacientes con prueba PCR en estudios clínicos realizados en Colombia, Japón, Pakistán e India (Khanzada et al., 2025, Journal of Behavioral Economics for Policy).',
       'Se necesitan estudios clínicos para validar la IA en condiciones locales antes de publicar cualquier resultado predictivo.',
       'La disponibilidad clínica dependerá de los requisitos regulatorios aplicables y de la evidencia que los respalde en cada jurisdicción.',
       'Nuestra investigación se describe en artículos revisados por pares y preprints, y se ha concedido una patente en Estados Unidos.',

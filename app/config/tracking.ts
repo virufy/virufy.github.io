@@ -30,3 +30,7 @@ export const ADS_CONVERSION_LABELS: Record<ConversionKind, string> = {
   apply: '',
   donate: '',
 };
+
+/** Hotjar site ID and snippet version. Loaded only after cookie consent. */
+export const HOTJAR_SITE_ID = 1878866;
+export const HOTJAR_SNIPPET_VERSION = 6;

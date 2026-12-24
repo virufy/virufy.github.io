@@ -1,10 +1,9 @@
 import { blogContent, blogMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale; slug: string };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale; slug: string }>;
 }) {
+  const params = await props.params;
   return blogMetadata(params.lang, params.slug);
 }
 
@@ -23,11 +22,10 @@ export function generateStaticParams() {
   );
 }
 
-export default function Page({
-  params: { lang, slug },
-}: {
-  params: { lang: Locale; slug: string };
+export default async function Page(props: {
+  params: Promise<{ lang: Locale; slug: string }>;
 }) {
+  const { lang, slug } = await props.params;
   const post = blogPosts[slug];
   const { title } = blogContent(lang, slug);
 
@@ -39,7 +37,7 @@ export default function Page({
         {/* Background image */}
         <ExportedImage
           src={paperBackground}
-          alt="paper background"
+          alt=""
           fill
           className="object-cover object-bottom"
           priority
@@ -50,11 +48,14 @@ export default function Page({
         <div className="relative z-10 flex flex-col space-y-6 px-8 py-20 pb-[300px] sm:px-12 lg:px-40">
           <h1 className="text-3xl font-semibold">{title}</h1>
           {post.description && (
-            <p className="italic text-black/80">{post.description}</p>
+            <p lang="en" className="italic text-black/80">
+              {post.description}
+            </p>
           )}
           {post.date && <p className="italic text-black/80">{post.date}</p>}
 
           <div
+            lang="en"
             className="space-y-6 text-black [&_a]:text-red-400 [&_a]:underline [&_em]:italic [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-bold [&_h3]:text-xl [&_h3]:font-semibold [&_li]:mb-2 [&_p]:leading-relaxed [&_p]:text-black/90 [&_strong]:font-bold [&_ul]:list-disc [&_ul]:pl-6"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />

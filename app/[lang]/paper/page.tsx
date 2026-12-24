@@ -1,4 +1,5 @@
 'use client';
+import { use } from 'react';
 
 import { type Locale } from '@/i18n-config';
 import ExportedImage from 'next-image-export-optimizer';
@@ -6,7 +7,8 @@ import { usei18n } from '../../i18n';
 import Title from '../components/Title';
 import Text from '../components/Text';
 
-const PapersPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const PapersPage = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const { paper: content } = usei18n(lang);
 
   const paperSections = Object.values(content.papers).sort((a, b) => {

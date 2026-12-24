@@ -14,7 +14,7 @@ const Ai: Ai = {
     aiSlides: [
       {
         title: 'Recopilación de datos',
-        text: 'Simplemente registre una tos breve usando nuestra aplicación web fácil de usar. La interfaz lo guía para capturar una muestra de tos natural de alta calidad en condiciones constantes, lo que garantiza un audio óptimo para un análisis respiratorio preciso.',
+        text: 'Simplemente registra una tos breve usando nuestra aplicación web fácil de usar. La interfaz te guía para capturar una muestra de tos natural de alta calidad en condiciones constantes, lo que garantiza un audio óptimo para un análisis respiratorio preciso.',
         image: '/images/ai/carousel-image-1.webp',
       },
       {
@@ -72,7 +72,7 @@ const Ai: Ai = {
     title: '¿Listo para marcar la diferencia?',
     text: 'Tenemos la misión de hacer que los exámenes de salud sean tan simples como toser. Comuníquese para descubrir cómo sus contribuciones financieras aceleran directamente nuestra investigación clínica y el despliegue de nuestra tecnología de IA accesible en comunidades de todo el mundo.',
     buttonText: 'Apóyanos',
-    url: '/es/donate',
+    url: '/es/donate/',
   },
 };
 

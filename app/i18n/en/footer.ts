@@ -3,9 +3,9 @@ import { type Footer } from '../types/footer';
 const footer: Footer = {
   cookiePolicy: {
     title: 'Cookie Policy',
-    lastUpdated: 'Last updated: November 12, 2026',
+    lastUpdated: 'Last updated: December 23, 2026',
     analyticsNotice:
-      'We use Google Analytics 4 only after you accept cookies. Google Signals and ad personalization are disabled. We honor Global Privacy Control (GPC) as a decline. We do not use Hotjar, Meta Pixel, X Pixel, or Google Ads tags.',
+      'On the main website we use Google Analytics 4 and Hotjar (heatmaps and visit recordings, cookies starting with “_hj”) only after you accept cookies. Google Signals and ad personalization are disabled. We honor Global Privacy Control (GPC) as a decline. We do not use Meta Pixel, X Pixel, or Google Ads tags.',
     body: [
       {
         question: 'General',
@@ -357,7 +357,7 @@ const footer: Footer = {
               {
                 type: 'link',
                 text: 'Microsoft Edge',
-                href: 'https://support.microsoft.com/en-us/help/10607/microsoft-edge-view-delete-browser-history',
+                href: 'https://support.microsoft.com/en-us/edge/view-and-delete-browser-history-in-microsoft-edge',
               },
               {
                 type: 'text',
@@ -366,7 +366,7 @@ const footer: Footer = {
               {
                 type: 'link',
                 text: 'Microsoft Internet Explorer',
-                href: 'https://support.microsoft.com/en-gb/help/17442/windows-internet-explorer-delete-manage-cookies',
+                href: 'https://support.microsoft.com/en-gb/edge/manage-cookies-in-microsoft-edge-view-allow-block-delete-and-use',
               },
               {
                 type: 'text',

@@ -134,7 +134,7 @@ const JobList = ({
                 </button>
 
                 <button
-                  className="w-full rounded-full border border-red-500 bg-gray-200 px-6 py-2 font-bold text-red-500 transition duration-150 ease-linear hover:bg-gray-300 md:font-medium"
+                  className="w-full rounded-full border border-red-700 bg-gray-200 px-6 py-2 font-bold text-red-700 transition duration-150 ease-linear hover:bg-gray-300 md:font-medium"
                   type="button"
                   onClick={closeModalAndGoToPreviousPage}
                 >

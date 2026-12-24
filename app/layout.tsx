@@ -1,4 +1,4 @@
-import { i18n, type Locale } from '@/i18n-config';
+import { i18n } from '@/i18n-config';
 import type { Metadata } from 'next';
 import { Montserrat, Nunito_Sans } from 'next/font/google';
 import './globals.css';
@@ -27,13 +27,13 @@ export async function generateStaticParams() {
 
 export default async function RootLayout({
   children,
-  params: { lang },
 }: Readonly<{
   children: React.ReactNode;
-  params: { lang: Locale };
 }>) {
+  // The root layout has no [lang] segment, so it never gets a lang param;
+  // scripts/fix-html-lang.js sets <html lang/dir> on each exported page.
   return (
-    <html lang={lang ?? i18n.defaultLocale} suppressHydrationWarning>
+    <html lang={i18n.defaultLocale} suppressHydrationWarning>
       <body className={`${montserrat.className} ${nunitoSans.variable}`}>
         <main>{children}</main>
       </body>

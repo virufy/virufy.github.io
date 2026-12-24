@@ -27,25 +27,25 @@ const story: Story = {
       {
         title: 'Global Equity',
         text: 'We believe health screening should be accessible to everyone, regardless of geography or economic status.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Scientific Rigor',
         text: 'Every algorithm, dataset, and partnership is grounded in peer-reviewed research and clinical validation.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Privacy First',
         text: 'User data is anonymized, encrypted, and handled with the highest standards of ethical data stewardship.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Open Collaboration',
         text: 'We partner with universities, NGOs, and governments to advance research and maximize global impact.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
     ],
@@ -54,15 +54,15 @@ const story: Story = {
     title: 'Our Impact at a Glance',
     subtitle:
       "Building the world's largest open cough audio dataset to advance respiratory health research globally.",
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256,600', '5+', '250+', '10+'],
     cardtext: [
-      'Cough Samples Collected',
+      'PCR-Tested Patients in Clinical Studies',
       'Countries Reached',
       'Active Volunteers',
       'Research Partners',
     ],
     cardsubtext: [
-      'Contributing to global research',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Building a truly global dataset',
       'Student and researchers',
       'Universities and institutions',

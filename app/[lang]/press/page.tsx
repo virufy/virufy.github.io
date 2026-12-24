@@ -2,19 +2,19 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { type Locale } from '@/i18n-config';
 import { usei18n } from '../../i18n';
+import { withSeo } from '@/app/i18n/metadata';
 import { ColorProps, TextSizeProps } from '../themes';
 
 export async function generateStaticParams() {
   return [{ lang: 'en' }, { lang: 'es' }, { lang: 'ar' }, { lang: 'ja' }];
 }
 
-export function generateMetadata({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}): Metadata {
+export async function generateMetadata(props: {
+  params: Promise<{ lang: Locale }>;
+}): Promise<Metadata> {
+  const { lang } = await props.params;
   const { press } = usei18n(lang);
-  return { title: press.meta.title, description: press.meta.description };
+  return withSeo(lang, 'press', press.meta.title, press.meta.description);
 }
 
 // Internal links in the shared data are written as /en/...; point them at the current language.
@@ -23,7 +23,8 @@ const localize = (url: string, lang: Locale) =>
 
 const sectionTitle = `mb-6 ${TextSizeProps.h2} ${ColorProps.textGreenDark}`;
 
-const PressPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const PressPage = async (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = await props.params;
   const { press, publications } = usei18n(lang);
   const { hero, logo, boilerplate, facts, papers, talks, contact } = press;
   const paperItems = publications.newsCards.filter(

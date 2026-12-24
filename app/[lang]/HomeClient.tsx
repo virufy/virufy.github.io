@@ -1,6 +1,6 @@
 'use client';
 import { type Locale } from '@/i18n-config';
-import { usei18n } from '../i18n';
+import type { homepage } from '@/app/i18n/types/home';
 import ExportedImage from 'next-image-export-optimizer';
 import Link from 'next/link';
 import { useState, useRef } from 'react';
@@ -21,6 +21,14 @@ const Container: React.FC<ContainerProps> = ({
     {children}
   </div>
 );
+// Labels for the mobile "read more" toggle (previously English in every language).
+const readMoreLabels: Record<Locale, { more: string; less: string }> = {
+  en: { more: 'Read More ▼', less: 'See Less ▲' },
+  ja: { more: 'もっと見る ▼', less: '閉じる ▲' },
+  es: { more: 'Leer más ▼', less: 'Ver menos ▲' },
+  ar: { more: 'اقرأ المزيد ▼', less: 'عرض أقل ▲' },
+};
+
 const titlestyle =
   'mb-6 w-full text-4xl font-semibold text-[#1B6E64] md:text-4xl';
 const subtitlestyle = 'mb-6 w-full text-xl font-bold text-gray-700 md:text-3xl';
@@ -36,7 +44,7 @@ interface CardProps {
 
 const Card: React.FC<CardProps> = ({ title, text, icon, first }) => (
   <div
-    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} md:border-b-4 md:border-blue-300 md:gap-6 md:px-6 md:py-4`}
+    className={`flex w-full flex-row items-center gap-4 rounded rounded-xl border border-2 border-blue-300 bg-white p-4 shadow-sm md:rounded-none md:border-0 md:shadow-none ${first ? 'md:border-t-4 md:border-blue-300' : ''} md:gap-6 md:border-b-4 md:border-blue-300 md:px-6 md:py-4`}
   >
     {/* Icon */}
     {icon && (
@@ -55,20 +63,24 @@ const Card: React.FC<CardProps> = ({ title, text, icon, first }) => (
   </div>
 );
 
-const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
+const SevenHomepage = ({
+  params: { lang },
+  home,
+}: {
+  params: { lang: Locale };
+  home: homepage;
+}) => {
   const {
-    home: {
-      phoneAlt,
-      heartAlt,
-      introSection,
-      section2,
-      section3,
-      impactSection,
-      validationSection,
-      section4,
-      section5,
-    },
-  } = usei18n(lang);
+    phoneAlt,
+    heartAlt,
+    introSection,
+    section2,
+    section3,
+    impactSection,
+    validationSection,
+    section4,
+    section5,
+  } = home;
 
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -89,7 +101,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
         <section className="relative my-24 overflow-hidden py-24">
           <Container transparent>
-            <div className="mx-auto items-center gap-12 text-center md:grid md:grid-cols-2 md:text-left">
+            <div className="mx-auto items-center gap-12 text-center md:grid md:grid-cols-2 md:text-start">
               <div className="space-y-6">
                 <h1 className="mb-6 w-full bg-gradient-to-b from-blue-500 to-emerald-500 bg-clip-text text-2xl font-bold text-sky-700 text-transparent md:text-5xl">
                   {introSection.title}
@@ -113,7 +125,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                   </Link>
                 </div>
               </div>
-              <div className="relative mt-12 flex hidden h-full w-full items-center justify-center md:mt-0 md:block lg:ml-10">
+              <div className="relative mt-12 flex hidden h-full w-full items-center justify-center md:mt-0 md:block lg:ms-10">
                 <ExportedImage
                   src="/images/sevenhome/PhoneHero.png"
                   alt={phoneAlt}
@@ -130,7 +142,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       <section className="relative w-full overflow-hidden border-y-[1.5px] border-[#BCC7D4] bg-gradient-to-br from-white to-[#dbeef3]">
         {/* Text Content */}
         <div className="relative mx-auto flex min-h-[700px] max-w-7xl py-20">
-          <div className="flex-1 items-center px-5 text-center md:px-20 md:text-left">
+          <div className="flex-1 items-center px-5 text-center md:px-20 md:text-start">
             <h2 className="mb-6 w-full text-4xl font-semibold text-[#1B6E64] md:text-4xl">
               {section2.title}
             </h2>
@@ -144,6 +156,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 alt={heartAlt}
                 width={600}
                 height={600}
+                sizes="(max-width: 767px) 90vw, 600px"
                 className="scale-150 object-contain object-center md:hidden"
               />
             </div>
@@ -161,14 +174,14 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
               onClick={() => setOpen(!open)}
               className="rounded-full border border-blue-500 bg-white px-8 py-4 text-sm font-semibold text-blue-700 shadow-sm transition hover:bg-gray-100 md:hidden"
             >
-              {open ? 'See Less ▲' : 'Read More ▼'}
+              {open ? readMoreLabels[lang].less : readMoreLabels[lang].more}
             </button>
           </div>
         </div>
         {/* Background Image */}
 
         <div
-          className={`z-0 -my-9 hidden overflow-hidden md:relative md:mx-auto md:block lg:absolute lg:bottom-0 lg:right-0 lg:mt-12 lg:translate-x-20`}
+          className={`z-0 -my-9 hidden overflow-hidden md:relative md:mx-auto md:block lg:absolute lg:bottom-0 lg:end-0 lg:mt-12 lg:translate-x-20 rtl:lg:-translate-x-20`}
           style={{
             width: 'clamp(0px, 70vw, 1100px)',
           }}
@@ -197,9 +210,9 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
             className="object-contain object-cover object-center"
           />
         </div>
-        <section className="relative z-10 mx-auto w-full max-w-7xl rounded-3xl border border-[#BCC7D4] bg-white py-20 text-left">
+        <section className="relative z-10 mx-auto w-full max-w-7xl rounded-3xl border border-[#BCC7D4] bg-white py-20 text-start">
           <Container>
-            <div className="items-center p-2 md:text-left">
+            <div className="items-center p-2 md:text-start">
               <h2 className={titlestyle}>{section3.title}</h2>
               <p className={`${textstyle} font-normal lg:max-w-4xl`}>
                 {section3.subtitle}
@@ -230,7 +243,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 </p>
               </div>
 
-              <div className="ml-10 flex hidden items-center justify-center pl-10 md:mt-12 md:w-[30%] lg:block lg:w-[40%]">
+              <div className="ms-10 flex hidden items-center justify-center ps-10 md:mt-12 md:w-[30%] lg:block lg:w-[40%]">
                 <ExportedImage
                   src="/images/sevenhome/HealthPhone.png"
                   alt={phoneAlt}
@@ -258,14 +271,25 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
               {impactSection.cardtitle.map((title, i) => (
                 <div
                   key={title}
-                  className="flex flex-col rounded-2xl border border-[#BCC7D4] p-2 text-center shadow-sm shadow-xl md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
+                  className="flex flex-col rounded-2xl border border-[#BCC7D4] p-2 text-center shadow-sm shadow-xl [container-type:inline-size] md:my-0 md:max-w-[276px] md:items-start md:p-6 md:text-left"
                 >
-                  <p className="bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[42px] font-semibold text-transparent md:text-left md:text-[48px]">
+                  <p className="whitespace-nowrap bg-gradient-to-b from-[#2A9D8F] to-[#0E72C9] bg-clip-text text-center text-[length:min(42px,23cqi)] font-semibold text-transparent md:text-left md:text-[length:min(48px,23cqi)] [&:lang(ja)]:text-[length:min(42px,19cqi)]">
                     {title}
                   </p>
                   <p className="text-black">{impactSection.cardtext[i]}</p>
                   <span className="my-3 text-gray-700">
-                    {impactSection.cardsubtext[i]}
+                    {i === 0 ? (
+                      <a
+                        href="https://sabeconomics.org/ojs/index.php/jbep/article/view/232"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-blue-600"
+                      >
+                        {impactSection.cardsubtext[i]}
+                      </a>
+                    ) : (
+                      impactSection.cardsubtext[i]
+                    )}
                   </span>
                 </div>
               ))}
@@ -296,7 +320,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 {i === validationSection.cardtitle.length - 1 && (
                   <Link
                     href={`/${lang}/publications`}
-                    className="mt-3 inline-block font-semibold text-blue-500 underline"
+                    className="mt-3 inline-block font-semibold text-blue-700 underline"
                   >
                     {validationSection.link}
                   </Link>
@@ -320,7 +344,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
         <section className="relative z-10 mx-auto w-full max-w-7xl py-20 md:rounded-3xl md:border md:border-[#BCC7D4] md:bg-white">
           <Container transparent>
-            <div className="w-full md:text-left">
+            <div className="w-full md:text-start">
               <h2 className={titlestyle}>{section4.title}</h2>
               <p className={`${subtitlestyle} font-normal`}>
                 {section4.subtitle}
@@ -343,7 +367,7 @@ const SevenHomepage = ({ params: { lang } }: { params: { lang: Locale } }) => {
       </div>
 
       {/* CTA */}
-      <div className="w-full border border-y-2 border-[#BCC7D4] text-center md:text-left">
+      <div className="w-full border border-y-2 border-[#BCC7D4] text-center md:text-start">
         <section className="border-y-1 relative z-10 mx-auto w-full max-w-7xl border-[#BCC7D4] py-24">
           <Container transparent>
             {/* Title */}

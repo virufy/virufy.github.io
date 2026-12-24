@@ -1,11 +1,10 @@
-import { pageMetadata } from '@/app/i18n/metadata';
+import { redirectStubMetadata } from '@/app/i18n/metadata';
 
-export function generateMetadata({
-  params,
-}: {
-  params: { lang: import('@/i18n-config').Locale };
+export async function generateMetadata(props: {
+  params: Promise<{ lang: import('@/i18n-config').Locale }>;
 }) {
-  return pageMetadata(params.lang, 'bio/ankit');
+  const params = await props.params;
+  return redirectStubMetadata(params.lang, 'bio/ankit');
 }
 
 import RedirectWithSpinner from '../../components/RedirectWithSpinner';

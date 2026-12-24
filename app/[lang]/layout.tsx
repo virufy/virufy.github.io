@@ -4,7 +4,9 @@ import Navbar from './Navbar';
 import SearchProvider from './SearchProvider';
 import ClientConsentWrapper from './components/ClientConsentWrapper';
 import SetHtmlLang from './components/SetHtmlLang';
+import { SiteJsonLd } from './components/JsonLd';
 import { Suspense } from 'react';
+import { usei18n } from '../i18n';
 
 export async function generateStaticParams() {
   return i18n.locales.map((locale) => ({ lang: locale }));
@@ -12,22 +14,37 @@ export async function generateStaticParams() {
 
 export default async function LangLayout({
   children,
-  params: { lang },
+  params,
 }: Readonly<{
   children: React.ReactNode;
-  params: { lang: Locale };
+  params: Promise<{ lang: string }>;
 }>) {
+  const lang = (await params).lang as Locale;
+  // Resolve the dictionary on the server and hand client components only the
+  // slice they render, so the browser does not download every language.
+  const { navbar, footer, cookieModal } = usei18n(lang);
+
   return (
     <>
+      <SiteJsonLd lang={lang} />
       <SetHtmlLang lang={lang} />
-      <ClientConsentWrapper lang={lang} />
+      <ClientConsentWrapper cookieModal={cookieModal} />
       <SearchProvider>
         <Suspense fallback={null}>
-          <Navbar lang={lang} />
+          <Navbar lang={lang} navbar={navbar} />
         </Suspense>
 
         <section>{children}</section>
-        <Footer lang={lang} />
+        <Footer
+          lang={lang}
+          footer={{
+            cookiePolicy: { title: footer.cookiePolicy.title },
+            privacyPolicy: { title: footer.privacyPolicy.title },
+            IntellectualProperty: { title: footer.IntellectualProperty.title },
+            personalInfo: footer.personalInfo,
+            nonProfitSection: footer.nonProfitSection,
+          }}
+        />
       </SearchProvider>
     </>
   );

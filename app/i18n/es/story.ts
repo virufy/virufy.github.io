@@ -31,25 +31,25 @@ const sevenwhoweare: Story = {
       {
         title: 'Equidad Global',
         text: 'Creemos que el acceso a la detección de la salud debe estar disponible para todos, sin importar la ubicación geográfica o el nivel económico.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Rigor Científico',
         text: 'Cada algoritmo, conjunto de datos y colaboración se basa en investigaciones revisadas por pares y validación clínica.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Privacidad Primero',
         text: 'Los datos de los usuarios se anonimizan, se cifran y se gestionan con los más altos estándares de ética en el manejo de datos.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
       {
         title: 'Colaboración Abierta',
         text: 'Colaboramos con universidades, ONG y gobiernos para impulsar la investigación y maximizar el impacto global.',
-        icon: './images/icons/Icon-story-globe.png',
+        icon: '/images/icons/Icon-story-globe.png',
         style: '',
       },
     ],
@@ -58,15 +58,15 @@ const sevenwhoweare: Story = {
     title: 'Nuestro Impacto en un Vistazo',
     subtitle:
       'Construyendo el conjunto de datos abiertos de audio de tos más grande del mundo para avanzar en la investigación de la salud respiratoria a nivel global.',
-    cardtitle: ['250K+', '5+', '250+', '10+'],
+    cardtitle: ['256 600', '5+', '250+', '10+'],
     cardtext: [
-      'Muestras de tos recopiladas',
+      'Pacientes con prueba PCR en estudios clínicos',
       'Países alcanzados',
       'Voluntarios activos',
       'Socios de investigación',
     ],
     cardsubtext: [
-      'Contribuyendo a la investigación global',
+      'Khanzada et al., 2025, Journal of Behavioral Economics for Policy',
       'Construyendo un conjunto de datos verdaderamente global',
       'Estudiantes e investigadores',
       'Universidades e instituciones',

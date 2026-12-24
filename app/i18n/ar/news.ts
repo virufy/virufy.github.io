@@ -2,7 +2,7 @@ import type { SevenNewsPage } from '../types/news';
 
 const sevenNewsContent: SevenNewsPage = {
   hero: {
-    title: 'فيروفي في الأخبار',
+    title: 'Virufy في الأخبار',
     subtitle:
       'تابع أحدث الأخبار والبيانات الصحفية والتغطية الإعلامية حول مهمة Virufy في إضفاء الديمقراطية على الرعاية الصحية من خلال فحص صحة الجهاز التنفسي المدعوم بالذكاء الاصطناعي.',
     bgImage: '/images/icons/icon-news-bg.png',
@@ -27,7 +27,7 @@ const sevenNewsContent: SevenNewsPage = {
   },
 
   section5: {
-    title: 'ألهامك من هذا العمل؟ ساهم في تشكيل ما سيأتي بعده.',
+    title: 'هل ألهمك هذا العمل؟ ساهم في تشكيل ما سيأتي بعده.',
     text: 'انضم إلى الباحثين والمصممين والمهندسين والمدافعين الذين يعملون معًا على تعزيز صحة الجهاز التنفسي على مستوى عالمي.',
     button: 'انضم إلى فريقنا',
   },
@@ -86,7 +86,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'فيروفي تستعرض نجاحها في فحص الجهاز التنفسي باستخدام الذكاء الاصطناعي في أبوظبي',
+        'Virufy تستعرض نجاحها في فحص الجهاز التنفسي باستخدام الذكاء الاصطناعي في أبوظبي',
       date: 'يونيو 2025',
       subText: '',
       url: '/ar/news/uae-adghw-apr-2025',
@@ -96,7 +96,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'Virufy تعرض تقنية مبتكرة لفحص COVID-19 في معرض Prototypes for Humanity 2024 في دبي',
+        'Virufy تعرض تقنية مبتكرة لفحص كوفيد-19 في معرض Prototypes for Humanity 2024 في دبي',
       date: 'نوفمبر 2024',
       subText: '',
       url: '/ar/news/press-release-dubai',
@@ -106,7 +106,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'تطبيق Virufy Beta يُطلق في كولومبيا، موفرًا الكشف عن COVID-19 في المنزل لـ 4,500 مستخدم',
+        'تطبيق Virufy Beta يُطلق في كولومبيا، موفرًا الكشف عن كوفيد-19 في المنزل لـ 4,500 مستخدم',
       date: 'فبراير 2023',
       subText: '',
       url: '/ar/news/beta-app-release-2023',
@@ -125,7 +125,7 @@ const sevenNewsContent: SevenNewsPage = {
       year: 2022,
     },
     {
-      title: 'هذا التطبيق يسعى لتشخيص COVID-19 بمجرد السعال أمام الهاتف',
+      title: 'هذا التطبيق يسعى لتشخيص كوفيد-19 بمجرد السعال أمام الهاتف',
       date: 'فبراير 2021',
       subText: 'Forbes، المكسيك',
       url: 'https://www.forbes.com.mx/emprendedores-app-diagnostico-covid-19-toser-telefono/',
@@ -134,7 +134,7 @@ const sevenNewsContent: SevenNewsPage = {
       year: 2021,
     },
     {
-      title: 'COVID-19: تطبيق Virufy يمكنه تشخيص الفيروس من خلال تحليل السعال',
+      title: 'كوفيد-19: تطبيق Virufy يمكنه تشخيص الفيروس من خلال تحليل السعال',
       date: 'يناير 2021',
       subText: 'MSN',
       url: 'https://www.americatv.com.pe/noticias/actualidad/covid-19-aplicativo-virufy-puede-diagnosticar-virus-mediante-analisis-tiene-precision-80-y-no-reemplazara-pruebas-diagnostico-grado-hospitalario-tos-n433332',
@@ -143,7 +143,7 @@ const sevenNewsContent: SevenNewsPage = {
       year: 2021,
     },
     {
-      title: 'VIRUFY: منصة تتيح الكشف عما إذا كنا مصابين بـ COVID-19',
+      title: 'VIRUFY: منصة تتيح الكشف عما إذا كنا مصابين بـ كوفيد-19',
       date: 'أكتوبر 2020',
       subText: 'Expreso، ليما، بيرو',
       url: 'https://www.expreso.com.pe/actualidad/virufy-plataforma-que-permite-detectar-si-estamos-contagiados-con-covid-19/',
@@ -153,7 +153,7 @@ const sevenNewsContent: SevenNewsPage = {
     },
     {
       title:
-        'سفير One Young World في اليابان يستهدف COVID-19 باستخدام الذكاء الاصطناعي',
+        'سفير One Young World في اليابان يستهدف كوفيد-19 باستخدام الذكاء الاصطناعي',
       date: 'مايو 2020',
       subText: 'One Young World، طوكيو، اليابان',
       url: 'https://oywj.org/ambassadors-in-action/2020/05/oywj-ambassador-targets-covid-19-using-ai/',

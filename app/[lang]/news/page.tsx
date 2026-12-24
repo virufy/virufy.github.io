@@ -13,11 +13,17 @@ const newsContentMap: Record<Locale, typeof enNewsContent> = {
   ar: arNewsContent,
 };
 
-export function generateMetadata({ params }: { params: { lang: Locale } }) {
+export async function generateMetadata(props: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const params = await props.params;
   return pageMetadata(params.lang, 'news');
 }
 
-export default function Page({ params }: { params: { lang: Locale } }) {
+export default async function Page(props: {
+  params: Promise<{ lang: Locale }>;
+}) {
+  const params = await props.params;
   return (
     <ArticlesClient
       section="news"

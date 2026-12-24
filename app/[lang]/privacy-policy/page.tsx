@@ -2,7 +2,7 @@
 
 import { type Locale } from '@/i18n-config.ts';
 
-const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
+const PrivacyPolicyPage = ({}: { params: Promise<{ lang: Locale }> }) => {
   return (
     <>
       <div className="relative flex justify-center overflow-hidden bg-gradient-to-b from-[#FBFEFF] to-[#EEF8FD] pt-24 text-[#16223A]">
@@ -12,7 +12,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <br></br>Privacy Policy
           </h1>
           <p>
-            <i>Last updated: November 12, 2026</i>
+            <i>Last updated: December 23, 2026</i>
           </p>
           <p>
             The Covid Detection Foundation d.b.a. Virufy (“Virufy”, “we”, “us”
@@ -497,7 +497,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
 
                 <ul className="mx-5 my-2">
                   <p className="my-2">
-                    The analytics service we currently use is:{' '}
+                    The analytics services we currently use are:{' '}
                   </p>
                   <li className="my-2">
                     - <strong>Google Analytics 4.</strong> We use Google
@@ -506,6 +506,14 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                     how Google uses personal information, please visit{' '}
                     <a href="https://policies.google.com/privacy?hl=en">
                       Google’s Privacy Policy
+                    </a>.
+                  </li>
+                  <li className="my-2">
+                    - <strong>Hotjar.</strong> On the main website we use Hotjar
+                    (heatmaps and visit recordings) only after you accept
+                    cookies. For more information, please visit{' '}
+                    <a href="https://www.hotjar.com/legal/policies/privacy/">
+                      Hotjar’s Privacy Policy
                     </a>.
                   </li>
                 </ul>
@@ -965,7 +973,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 , and{' '}
                 <a
                   className="text-blue-500 underline"
-                  href="https://www.networkadvertising.org/mobile-choice/"
+                  href="https://thenai.org/opt-out/mobile-opt-out/"
                 >
                   others
                 </a>
@@ -978,7 +986,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
                 learn more, visit the{' '}
                 <a
                   className="text-blue-500 underline"
-                  href="http://www.networkadvertising.org/managing/opt_out.asp"
+                  href="https://thenai.org/opt-out/"
                 >
                   Network Advertising Initiative
                 </a>
@@ -1520,7 +1528,7 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               ,{' '}
               <a
                 className="text-blue-500 underline"
-                href="http://www.openwellhealth.com"
+                href="https://openwellhealth.com/"
               >
                 Supplemental Consumer Health Data Privacy Statement
               </a>
@@ -1545,10 +1553,10 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
             <p className="my-2">
               We do not currently use marketing or advertising cookies, offer
               personalized marketing through this website, or sell consumer
-              health data for personalized advertising. Google Analytics 4 is
-              used only after cookie consent, with Google Signals and ad
-              personalization disabled. We honor Global Privacy Control (GPC)
-              as a decline of optional tracking.
+              health data for personalized advertising. On the main website,
+              Google Analytics 4 and Hotjar are used only after cookie consent,
+              with Google Signals and ad personalization disabled. We honor
+              Global Privacy Control (GPC) as a decline of optional tracking.
             </p>
 
             <ul className="mx-5 my-2 list-disc">

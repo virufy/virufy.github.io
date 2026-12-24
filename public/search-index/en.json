@@ -143,7 +143,7 @@
     "id": "en-faq-4",
     "lang": "en",
     "title": "What was the main difficulty in collecting and processing data? Was there any region where artificial intelligence was less accurate, for example?",
-    "content": "The process is slow and cumbersome when collecting from hospitals, requiring clinical study forms and IRB approvals. With supervision from various medical advisors, including from Harvard and Stanford, we have enrolled more than 200,000 patients in our clinical studies. For collecting directly from users, we spent significant efforts with pro bono expert lawyers to ensure compliance with data privacy laws, including LGPD, GDPR, and CCPA. As described in our research paper, some of the difficulties we found in processing data included excessive background noises and incorrect cough recordings submitted by users, which required the AI developers to manually clean the audio samples before training AI models.",
+    "content": "The process is slow and cumbersome when collecting from hospitals, requiring clinical study forms and IRB approvals. With supervision from various medical advisors, including from Harvard and Stanford, we have enrolled 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ). For collecting directly from users, we spent significant efforts with pro bono expert lawyers to ensure compliance with data privacy laws, including LGPD, GDPR, and CCPA. As described in our research paper, some of the difficulties we found in processing data included excessive background noises and incorrect cough recordings submitted by users, which required the AI developers to manually clean the audio samples before training AI models.",
     "url": "/en/faq"
   },
   {
@@ -206,7 +206,7 @@
     "id": "en-faq-13",
     "lang": "en",
     "title": "How many donors have you had in total?",
-    "content": "We have more than 5,000 cough recordings from over 10 countries, mostly in South America and South Asia. Some of these are clinical, and others are contributed directly by individuals in our app.",
+    "content": "We have data from 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India, collected between April 2020 and March 2024 ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ).",
     "url": "/en/faq"
   },
   {
@@ -262,7 +262,7 @@
     "id": "en-faq-21",
     "lang": "en",
     "title": "What phase of the investigation are you at? Is there a deadline to participate?",
-    "content": "We have put considerable effort to form partnerships, build our mobile app, register our California non-profit entity, and build our policies for compliance with data privacy laws across dozens of countries. Our data collection app is at the breakthrough stage, as have addressed the majority of healthcare data privacy and technical concerns to allow for launch. We have already gotten data privacy, information security, and UI/UX in place for our data collection mobile app, along with a scalable backend AWS infrastructure. We had large volumes of data collection exceeding 200,000 patients and with the help of AI are building the solution. There is no deadline, and we always welcome partners who can provide grant funding, volunteer services, and clinical data collection.",
+    "content": "We have put considerable effort to form partnerships, build our mobile app, register our California non-profit entity, and build our policies for compliance with data privacy laws across dozens of countries. Our data collection app is at the breakthrough stage, as have addressed the majority of healthcare data privacy and technical concerns to allow for launch. We have already gotten data privacy, information security, and UI/UX in place for our data collection mobile app, along with a scalable backend AWS infrastructure. We had large volumes of data collection from 256,600 PCR-tested patients in clinical studies conducted in Colombia, Japan, Pakistan, and India ( Khanzada et al., 2025, Journal of Behavioral Economics for Policy ) and with the help of AI are building the solution. There is no deadline, and we always welcome partners who can provide grant funding, volunteer services, and clinical data collection.",
     "url": "/en/faq"
   },
   {
@@ -399,13 +399,6 @@
     "url": "/en/join-us/8"
   },
   {
-    "id": "en-job-9",
-    "lang": "en",
-    "title": "Business Manager",
-    "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the Virufy management and development team to help manage the overall business, product, and finances.",
-    "url": "/en/join-us/9"
-  },
-  {
     "id": "en-job-10",
     "lang": "en",
     "title": "Project Manager",
@@ -453,13 +446,6 @@
     "title": "Paralegal",
     "content": "Seeking an individual to contribute on a part-time volunteer basis and collaborate closely with the Virufy globally-dispersed legal team.",
     "url": "/en/join-us/16"
-  },
-  {
-    "id": "en-job-17",
-    "lang": "en",
-    "title": "Business Analyst",
-    "content": "Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.",
-    "url": "/en/join-us/17"
   },
   {
     "id": "en-job-18",
@@ -523,13 +509,6 @@
     "title": "General Volunteer Application",
     "content": "Seeking individuals who are passionate about global health and want to contribute on a part-time volunteer basis, even if a specific role isn't currently listed. This is your opportunity to tell us how you'd like to support Virufy's mission to harness AI for pandemic detection and response.",
     "url": "/en/join-us/26"
-  },
-  {
-    "id": "en-job-27",
-    "lang": "en",
-    "title": "Grant Writer",
-    "content": "Seeking an individual to contribute on a part-time volunteer basis and be responsible for drafting grant proposals on Virufy’s behalf to help secure funding from foundations, corporations, private donors, and fiscal nonprofit sponsors. We are looking for a strong writer to create a compelling narrative around Virufy’s mission and business plan, so that our group will be competitive among thousands of other grant apps.",
-    "url": "/en/join-us/27"
   },
   {
     "id": "en-job-us-executive-intern",
@@ -896,13 +875,6 @@
     "url": "/en/join-us/jp-paralegal"
   },
   {
-    "id": "en-job-jp-business-analyst",
-    "lang": "en",
-    "title": "Business Analyst",
-    "content": "Business analysts are the drivers of our continued growth and success. With their commitment to innovation, these analysts seek, develop, and help implement strategic initiatives for improved efficiency and productivity. We’re currently searching for an experienced business analyst to help guide our organization to the future. From researching progressive systems solutions to evaluating their impacts, the ideal candidate will be a detailed planner, expert communicator, and top-notch analyst. This person should also be wholly committed to the discovery and development of innovative solutions in an ever-changing digital landscape.",
-    "url": "/en/join-us/jp-business-analyst"
-  },
-  {
     "id": "en-job-jp-python-programmer",
     "lang": "en",
     "title": "Python Programmer",
@@ -1024,8 +996,8 @@
   {
     "id": "en-story-section4-card-1",
     "lang": "en",
-    "title": "250K+",
-    "content": "Cough Samples Collected Contributing to global research",
+    "title": "256,600",
+    "content": "PCR-Tested Patients in Clinical Studies Khanzada et al., 2025, Journal of Behavioral Economics for Policy",
     "url": "/en/story"
   },
   {
@@ -1591,33 +1563,12 @@
   {
     "id": "en-news-13",
     "lang": "en",
-    "title": "Ambassadors of the Month July",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/news-item/july-2020-ambassadors-month"
-  },
-  {
-    "id": "en-news-14",
-    "lang": "en",
     "title": "One Young World Japan Ambassador Targets COVID-19 Using A.I.",
     "content": "One Young World, Tokyo, Japan",
     "url": "https://oywj.org/ambassadors-in-action/2020/05/oywj-ambassador-targets-covid-19-using-ai/"
   },
   {
-    "id": "en-news-15",
-    "lang": "en",
-    "title": "North American Ambassadors on the Frontlines of the COVID-19 Response",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/north-american-ambassadors-frontlines-covid-19-response"
-  },
-  {
-    "id": "en-news-16",
-    "lang": "en",
-    "title": "One Young World Tokyo 2020 Caucus",
-    "content": "One Young World",
-    "url": "https://www.oneyoungworld.com/event/one-young-world-tokyo-caucus-2020"
-  },
-  {
-    "id": "en-news-17",
+    "id": "en-news-14",
     "lang": "en",
     "title": "Virufy Presentation to One Young World Tokyo 2020 Cacus",
     "content": "One Young World, Tokyo, Japan",
@@ -1727,13 +1678,6 @@
     "title": "Volunteer Stories",
     "content": "Several ambassadors have volunteered at Virufy and have given testimonials. We have strong trust in members of the One Young World community and warmly welcome any ambassadors interested to contribute. “Virufy unites the power of youth and technology to transform the world. We hope that this solution will reach the whole world and that it will become a support for doctors, especially in low-income countries.” “Virufy will impact globally, no matter the users' background or social status. This is what changing the status quo feels like.” “I think that Virufy will develop a very accurate solution and this will be useful for the entire world in every industry. So I encourage everyone to take some minutes and contribute with us.”",
     "url": "/en/one-young-world"
-  },
-  {
-    "id": "en-share-your-cough",
-    "lang": "en",
-    "title": "Covid-19 Cough Data Collection Study",
-    "content": "An Independent Nonprofit Research Organization",
-    "url": "/en/study/welcome"
   },
   {
     "id": "en-donate-intro",

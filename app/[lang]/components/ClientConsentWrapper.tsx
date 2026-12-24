@@ -1,8 +1,12 @@
 'use client';
 
 import ModalCookie from './ModalCookie';
-import { type Locale } from '@/i18n-config';
+import type { CookieModal } from '@/app/i18n/types/cookiemodal';
 
-export default function ClientConsentWrapper({ lang }: { lang: Locale }) {
-  return <ModalCookie lang={lang} />;
+export default function ClientConsentWrapper({
+  cookieModal,
+}: {
+  cookieModal: CookieModal;
+}) {
+  return <ModalCookie cookieModal={cookieModal} />;
 }

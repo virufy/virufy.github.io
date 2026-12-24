@@ -3,6 +3,7 @@ const GitexGlobal2025Dubai = () => {
     <>
       <div className="relative flex justify-center bg-gradient-to-b from-black to-[#4064AD] pt-24 text-white">
         <div className="flex max-w-7xl flex-col space-y-6 px-8 py-20 sm:px-12 lg:px-40">
+          <h1 className="text-3xl font-semibold">GITEX GLOBAL 2025 in Dubai</h1>
           <div>
             <p>
               <strong>Dubai, UAE, October 20th, 2025</strong>
@@ -31,6 +32,7 @@ const GitexGlobal2025Dubai = () => {
             <h2>
               <strong>Why the Virufy Partnership Matters:</strong>
             </h2>
+            <ul className="list-disc ps-6">
             <li>
               It marks a significant step in adopting cough-sound analysis for 
               population-scale health screening, enabling the potential for early 
@@ -44,6 +46,7 @@ const GitexGlobal2025Dubai = () => {
               The tool could become part of a scalable, first-line screening ecosystem 
               that complements traditional diagnostics and broadens public access to care.
             </li>
+            </ul>
           </div>
           <div>
             <p>

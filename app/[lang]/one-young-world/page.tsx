@@ -1,4 +1,5 @@
 'use client';
+import { use } from 'react';
 
 import { type Locale } from '@/i18n-config';
 import { basePath } from '@/next.config.mjs';
@@ -8,11 +9,8 @@ import MainContent from './MainContent';
 import { Globe2 } from 'lucide-react';
 import ActionBanner from '../components/ActionBanner';
 
-const OneYoungWorldPage = ({
-  params: { lang },
-}: {
-  params: { lang: Locale };
-}) => {
+const OneYoungWorldPage = (props: { params: Promise<{ lang: Locale }> }) => {
+  const { lang } = use(props.params);
   const {
     oneYoungWorld: { header, oyw, BannerSection },
   } = usei18n(lang);

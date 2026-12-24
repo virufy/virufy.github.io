@@ -2,20 +2,28 @@
 
 import { type Locale } from '@/i18n-config';
 import { type Dispatch, type SetStateAction, useEffect, useState } from 'react';
-import { usei18n } from '../i18n';
+import type { Footer as FooterType } from '@/app/i18n/types/footer';
 import FooterNavbar from './components/footer/FooterNavbar';
 import SellMyInformationModal from './components/footer/SellMyInformationModal';
 
-const Footer = ({ lang }: { lang: Locale }) => {
+// Only the fields the footer renders; the long policy bodies stay on their own
+// pages instead of being serialized into every page.
+export type FooterProps = {
+  cookiePolicy: Pick<FooterType['cookiePolicy'], 'title'>;
+  privacyPolicy: Pick<FooterType['privacyPolicy'], 'title'>;
+  IntellectualProperty: Pick<FooterType['IntellectualProperty'], 'title'>;
+  personalInfo: FooterType['personalInfo'];
+  nonProfitSection: FooterType['nonProfitSection'];
+};
+
+const Footer = ({ lang, footer }: { lang: Locale; footer: FooterProps }) => {
   const {
-    footer: {
-      cookiePolicy,
-      privacyPolicy,
-      personalInfo,
-      nonProfitSection,
-      IntellectualProperty,
-    },
-  } = usei18n(lang);
+    cookiePolicy,
+    privacyPolicy,
+    personalInfo,
+    nonProfitSection,
+    IntellectualProperty,
+  } = footer;
 
   const [showModalMyInformation, setShowModalMyInformation] = useState(false);
 

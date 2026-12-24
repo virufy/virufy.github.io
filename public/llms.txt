@@ -1,0 +1,34 @@
+# Virufy
+
+> Virufy is a 501(c)(3) nonprofit (legal name: Covid Detection Foundation) researching AI analysis of cough and breathing sounds to make noninvasive respiratory health screening accessible on smartphones. The site is available in English, Japanese, Spanish and Arabic.
+
+Virufy is in a data collection and research phase; over 250,000 patients have been enrolled across clinical studies in five countries. Clinical and regulatory approvals are required before any screening tool can be deployed.
+
+## Key pages (English)
+
+- [Home](https://virufy.org/en/): mission and overview
+- [Our story and mission](https://virufy.org/en/story/): how Virufy grew from a student research project into a global nonprofit
+- [The science behind cough analysis](https://virufy.org/en/ai/): approach and research
+- [Publications](https://virufy.org/en/publications/): peer-reviewed papers, white papers and press releases
+- [Leadership](https://virufy.org/en/leadership/) and [Advisors](https://virufy.org/en/advisors/)
+- [FAQ](https://virufy.org/en/faq/)
+- [Join our volunteer team](https://virufy.org/en/join-us/)
+- [Donate](https://virufy.org/en/donate/)
+
+## Publications
+
+- [AI-Powered Acoustic Diagnostics for Global Respiratory Health (white paper, June 2026)](https://virufy.org/en/publications/virufy-white-paper-2026/)
+- [Data-Efficient Cough Analysis Through Active Learning and Segmentation (March 2026)](https://virufy.org/en/publications/data-efficient-cough-ai/)
+- [Organizational and leadership support and its relationship to volunteer motivation in a remote-first nonprofit startup (July 2026)](https://link.springer.com/article/10.1186/s43093-026-00914-6)
+- [The Double Pivot: NSF I-Corps Customer Discovery in a University-Spun Health AI Venture (July 2026)](https://onlinelibrary.wiley.com/doi/10.1002/jsc.70107)
+- [Hierarchical Multi-modal Transformer for Automatic Detection of COVID-19 (ACM, 2022)](https://dl.acm.org/doi/10.1145/3556384.3556414)
+
+## Other languages
+
+- Japanese: https://virufy.org/ja/
+- Spanish: https://virufy.org/es/
+- Arabic: https://virufy.org/ar/
+
+## Machine-readable
+
+- [Sitemap](https://virufy.org/sitemap.xml)
