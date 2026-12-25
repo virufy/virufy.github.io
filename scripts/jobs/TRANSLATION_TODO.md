@@ -1,3 +1,91 @@
 # Translation TODO
 
-No roles need translation.
+English fallback roles needing review in ja, es and ar:
+
+- uae-general-job-application: General Job Application
+- uae-data-privacy-intern: Data Privacy Intern
+- uae-associate-data-scientist: Associate Data Scientist
+- uae-project-manager: Project Manager
+- uae-executive-intern: Executive Intern
+- uae-ai-adoption-lead: AI Adoption Lead
+- uae-hr-business-partner: HR Business Partner
+- uae-hr-administrative-assistant: HR Administrative Assistant
+- uae-technical-recruiter: Technical Recruiter
+- uae-business-analyst: Business Analyst
+- uae-corporate-attorney-it-oriented: Corporate Attorney (IT Oriented)
+- uae-machine-learning-engineer: Machine Learning Engineer
+- uae-machine-learning-engineer-modeling: Machine Learning Engineer (Modeling)
+- uae-audio-signal-processing-engineer: Audio Signal Processing Engineer
+- uae-software-engineer: Software Engineer
+- uae-devops-engineer: DevOps Engineer
+- uae-infosec-engineer: Infosec Engineer
+- uae-technical-writer: Technical Writer
+- uae-quality-assurance-engineer: Quality Assurance Engineer
+- uae-aws-architect: AWS Architect
+- uae-cloud-engineer: Cloud Engineer
+
+Stale translations kept from Testing, English source changed (refresh ja, es, ar):
+
+- uae-cloud-engineer (ja)
+- uae-aws-architect (ja)
+- uae-quality-assurance-engineer (ja)
+- uae-technical-writer (ja)
+- uae-infosec-engineer (ja)
+- uae-devops-engineer (ja)
+- uae-software-engineer (ja)
+- uae-audio-signal-processing-engineer (ja)
+- uae-machine-learning-engineer-modeling (ja)
+- uae-machine-learning-engineer (ja)
+- uae-corporate-attorney-it-oriented (ja)
+- uae-business-analyst (ja)
+- uae-technical-recruiter (ja)
+- uae-hr-administrative-assistant (ja)
+- uae-hr-business-partner (ja)
+- uae-ai-adoption-lead (ja)
+- uae-executive-intern (ja)
+- uae-project-manager (ja)
+- uae-associate-data-scientist (ja)
+- uae-data-privacy-intern (ja)
+- uae-general-job-application (ja)
+- uae-cloud-engineer (es)
+- uae-aws-architect (es)
+- uae-quality-assurance-engineer (es)
+- uae-technical-writer (es)
+- uae-infosec-engineer (es)
+- uae-devops-engineer (es)
+- uae-software-engineer (es)
+- uae-audio-signal-processing-engineer (es)
+- uae-machine-learning-engineer-modeling (es)
+- uae-machine-learning-engineer (es)
+- uae-corporate-attorney-it-oriented (es)
+- uae-business-analyst (es)
+- uae-technical-recruiter (es)
+- uae-hr-administrative-assistant (es)
+- uae-hr-business-partner (es)
+- uae-ai-adoption-lead (es)
+- uae-executive-intern (es)
+- uae-project-manager (es)
+- uae-associate-data-scientist (es)
+- uae-data-privacy-intern (es)
+- uae-general-job-application (es)
+- uae-cloud-engineer (ar)
+- uae-aws-architect (ar)
+- uae-quality-assurance-engineer (ar)
+- uae-technical-writer (ar)
+- uae-infosec-engineer (ar)
+- uae-devops-engineer (ar)
+- uae-software-engineer (ar)
+- uae-audio-signal-processing-engineer (ar)
+- uae-machine-learning-engineer-modeling (ar)
+- uae-machine-learning-engineer (ar)
+- uae-corporate-attorney-it-oriented (ar)
+- uae-business-analyst (ar)
+- uae-technical-recruiter (ar)
+- uae-hr-administrative-assistant (ar)
+- uae-hr-business-partner (ar)
+- uae-ai-adoption-lead (ar)
+- uae-executive-intern (ar)
+- uae-project-manager (ar)
+- uae-associate-data-scientist (ar)
+- uae-data-privacy-intern (ar)
+- uae-general-job-application (ar)
