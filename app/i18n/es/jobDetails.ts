@@ -919,7 +919,6 @@ const jobDetails: JobDetails = {
       'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
     ],
     minQualifications: [
-      'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
       'Graduado de escuela secundaria o título universitario.',
       'Identificación con fotografía válida (licencia de conducir o pasaporte).',
       'Debe ser multilingüe (inglés, español y portugués).',
@@ -975,7 +974,6 @@ const jobDetails: JobDetails = {
       'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
     ],
     minQualifications: [
-      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
     ],
@@ -1173,7 +1171,6 @@ const jobDetails: JobDetails = {
       'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
     ],
     minQualifications: [
-      'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
       'Graduado/a de secundaria o título universitario.',
       'Documento de identidad válido (licencia de conducir o pasaporte).',
     ],
@@ -1402,7 +1399,6 @@ const jobDetails: JobDetails = {
       'Desarrollar relaciones significativas y duraderas con socios para una integración óptima de sistemas, y responder preguntas e inquietudes de gerentes y ejecutivos con investigaciones y recomendaciones fundamentadas.',
     ],
     minQualifications: [
-      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
       '2 o más años de experiencia en análisis y desarrollo de sistemas.',
@@ -1459,7 +1455,6 @@ const jobDetails: JobDetails = {
       'Evaluar el contenido actual y desarrollar métodos innovadores para mejorarlo.',
     ],
     minQualifications: [
-      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
       'Graduado de secundaria o con título universitario.',
       'Identificación con foto válida (licencia de conducir o pasaporte).',
       'Dos o más años de experiencia como redactor técnico eficaz.',
@@ -1573,7 +1568,6 @@ const jobDetails: JobDetails = {
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
-      'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
       'Graduado de escuela secundaria o con título universitario.',
       'Identificación con foto válida (Licencia de conducir o pasaporte).',
     ],
