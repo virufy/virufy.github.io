@@ -696,76 +696,78 @@ const PrivacyPolicyPage = ({}: { params: { lang: Locale } }) => {
               by one or more of the following lawful bases:
             </p>
 
-            <table className="w-full border-collapse">
-              <thead>
-                <tr>
-                  <th className="border border-gray-300 p-2">
-                    <u>Privacy Policy Section</u>
-                  </th>
-                  <th className="border border-gray-300 p-2">
-                    <u>Lawful Basis:</u> <br /> Performance of a Contract (i.e.,
-                    to provide the Services to you)
-                  </th>
-                  <th className="border border-gray-300 p-2">
-                    <u>Lawful Basis:</u> <br /> Legitimate Interest
-                  </th>
-                  <th className="border border-gray-300 p-2">
-                    <u>Lawful Basis:</u> <br /> Consent
-                  </th>
-                  <th className="border border-gray-300 p-2">
-                    <u>Lawful Basis:</u> <br /> For Compliance with Legal
-                    Obligations
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border border-gray-300 p-2">
-                  <td className="border border-gray-300 p-2">
-                    <u>Section 3A:</u> Provide the Services
-                  </td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                </tr>
-                <tr className="border border-gray-300 p-2">
-                  <td className="border border-gray-300 p-2">
-                    <u>Section 3B:</u> Operate Our Business
-                  </td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                </tr>
-                <tr className="border border-gray-300 p-2">
-                  <td className="border border-gray-300 p-2">
-                    <u>Section 3C:</u> Marketing
-                  </td>
-                  <td className="border border-gray-300 p-2 text-center"></td>
-                  <td className="p- border border-gray-300 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center"></td>
-                </tr>
-                <tr className="border border-gray-300 p-2">
-                  <td className="border border-gray-300 p-2">
-                    <u>Section 3D:</u> With Your Consent or Direction
-                  </td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center"></td>
-                </tr>
-                <tr className="border border-gray-300 p-2">
-                  <td className="border border-gray-300 p-2">
-                    <u>Section 3F:</u> Automated Decision Making
-                  </td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                  <td className="border border-gray-300 p-2 text-center">✔</td>
-                </tr>
-              </tbody>
-            </table>
+            <div className="overflow-x-auto" tabIndex={0}>
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="border border-gray-300 p-2">
+                      <u>Privacy Policy Section</u>
+                    </th>
+                    <th className="border border-gray-300 p-2">
+                      <u>Lawful Basis:</u> <br /> Performance of a Contract (i.e.,
+                      to provide the Services to you)
+                    </th>
+                    <th className="border border-gray-300 p-2">
+                      <u>Lawful Basis:</u> <br /> Legitimate Interest
+                    </th>
+                    <th className="border border-gray-300 p-2">
+                      <u>Lawful Basis:</u> <br /> Consent
+                    </th>
+                    <th className="border border-gray-300 p-2">
+                      <u>Lawful Basis:</u> <br /> For Compliance with Legal
+                      Obligations
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border border-gray-300 p-2">
+                    <td className="border border-gray-300 p-2">
+                      <u>Section 3A:</u> Provide the Services
+                    </td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                  </tr>
+                  <tr className="border border-gray-300 p-2">
+                    <td className="border border-gray-300 p-2">
+                      <u>Section 3B:</u> Operate Our Business
+                    </td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                  </tr>
+                  <tr className="border border-gray-300 p-2">
+                    <td className="border border-gray-300 p-2">
+                      <u>Section 3C:</u> Marketing
+                    </td>
+                    <td className="border border-gray-300 p-2 text-center"></td>
+                    <td className="p- border border-gray-300 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center"></td>
+                  </tr>
+                  <tr className="border border-gray-300 p-2">
+                    <td className="border border-gray-300 p-2">
+                      <u>Section 3D:</u> With Your Consent or Direction
+                    </td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center"></td>
+                  </tr>
+                  <tr className="border border-gray-300 p-2">
+                    <td className="border border-gray-300 p-2">
+                      <u>Section 3F:</u> Automated Decision Making
+                    </td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                    <td className="border border-gray-300 p-2 text-center">✔</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
             <p className="my-2">
               If we process personal information that is considered a “special

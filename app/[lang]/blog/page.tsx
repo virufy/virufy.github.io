@@ -145,7 +145,7 @@ export default function BlogPage({
           />
         </div>
 
-        <div className="relative px-4 pb-8 pt-8 text-center sm:px-6 sm:pb-12 sm:pt-12 lg:pb-16 lg:pt-16">
+        <div className="relative px-4 pb-8 pt-20 text-center sm:px-6 sm:pb-12 sm:pt-24 lg:pb-16 lg:pt-28">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#bcc7d4] bg-[#d9eaf8] px-3 py-1.5 text-xs text-[#084b8a] sm:mb-6 sm:px-4 sm:text-sm">
             {content.hero.tagIcon && (
               <ExportedImage src={content.hero.tagIcon} alt="" height={17} width={17} className="h-4 w-4" />

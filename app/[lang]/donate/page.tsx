@@ -52,7 +52,7 @@ const SevenSupportUs = ({ params: { lang } }: { params: { lang: Locale } }) => {
         </div>
 
         {/* Hero content */}
-        <section className="relative mt-2 px-4 pb-12 pt-12 text-center sm:mt-3 sm:px-6 sm:pb-16 sm:pt-16 md:mt-4 md:pb-20 md:pt-20 lg:pb-24 lg:pt-24">
+        <section className="relative mt-2 px-4 pb-12 pt-20 text-center sm:mt-3 sm:px-6 sm:pb-16 md:mt-4 md:pb-20 lg:pb-24 lg:pt-24">
           <div className="mx-auto flex max-w-3xl flex-col items-center">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#bcc7d4] bg-[#d9eaf8] py-1 pl-3 pr-4 text-xs text-[#084b8a] sm:mb-8 sm:py-1 sm:pl-4 sm:pr-5 sm:text-sm md:mb-10">
               <ExportedImage

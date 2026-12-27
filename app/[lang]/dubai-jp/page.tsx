@@ -16,7 +16,7 @@ export default function DubaiInternshipPage() {
                         fill
                         sizes="100vw"
                     />
-                    <div className="relative flex flex-col items-center justify-center pb-12 pt-32 md:pb-48 md:pt-72">
+                    <div className="relative flex flex-col items-center justify-center pb-12 pt-48 md:pb-48 md:pt-72">
                         <div className="max-w-4xl px-8 text-center font-medium text-white md:max-w-4xl">
                             <h1 className="text-2xl font-medium leading-loose md:text-3xl md:leading-normal">
                                 Virufyドバイ2025年医療AIインターンシップ募集
