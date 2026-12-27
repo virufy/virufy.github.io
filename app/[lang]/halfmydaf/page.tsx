@@ -17,7 +17,7 @@ const HalfmyDAF2025Letter = () => {
         </h1>
       </div>
 
-      <div className="flex items-stretch justify-evenly bg-[#255292] p-2 font-bold">
+      <div className="flex flex-wrap items-stretch justify-evenly gap-x-6 gap-y-2 bg-[#255292] p-2 font-bold">
         <a href="https://www.halfmydaf.com/">Website </a>
         <a href="https://www.halfmydaf.com/frequently-asked-questions">
           FAQ Page
@@ -30,11 +30,11 @@ const HalfmyDAF2025Letter = () => {
         </a>
       </div>
 
-      <div className="grid gap-5 p-10">
+      <div className="grid grid-cols-1 gap-5 px-4 py-10 sm:px-10">
         <h2 className="p-2 text-2xl font-bold">Overview</h2>
         <section className="block rounded-xl bg-[#255292] p-5">
           <h3 className="py-2 font-bold">What is #HalfMyDAF?</h3>
-          <p className="mx-10 py-2">
+          <p className="mx-3 py-2 sm:mx-10">
             #HalfMyDAF is an initiative aimed at encouraging donors who have
             existing Donor Advised Funds (DAF) to distribute their charitable
             funds proactively. In the U.S., over $251 billion remain unused in
@@ -56,7 +56,7 @@ const HalfmyDAF2025Letter = () => {
           <h3 className="py-2 font-bold">
             What is a Donor Advised Fund (DAF)?
           </h3>
-          <p className="mx-10">
+          <p className="mx-3 sm:mx-10">
             A Donor Advised Fund (DAF) is a charitable giving account created by
             an individual or organization at a sponsoring institution (e.g.,
             Fidelity, Schwab, Vanguard, or Amalgamated Foundation). When donors
@@ -71,7 +71,7 @@ const HalfmyDAF2025Letter = () => {
         </section>
         <section className="block rounded-xl bg-[#255292] p-5">
           <h3 className="py-2 font-bold">Eligibility</h3>
-          <ul className="mx-10 py-2">
+          <ul className="mx-3 py-2 sm:mx-10">
             <li>
               Nonprofits: Must be U.S.-based 501(c)(3) organizations (
               <strong>Virufy</strong> meets this criterion).
@@ -96,7 +96,7 @@ const HalfmyDAF2025Letter = () => {
         </section>
         <section className="block rounded-xl bg-[#255292] p-5">
           <h3 className="py-2 font-bold">Why We Should Participate</h3>
-          <ul className="mx-10">
+          <ul className="mx-3 sm:mx-10">
             <li>#HalfMyDAF is offering $2.25 million in matching funds</li>
             <li>
               $1 million of that amount is a general matching fund for all
@@ -122,7 +122,7 @@ const HalfmyDAF2025Letter = () => {
             What Our Donors Should Do to Participate
           </h3>
           <p className="py-2 font-bold">Virufy donors must:</p>
-          <ol className="mx-10 my-2">
+          <ol className="mx-3 my-2 sm:mx-10">
             <li>
               <strong>Identify themselves as DAF holders:</strong> They must
               have existing active DAF accounts with sponsors like Fidelity,
@@ -131,7 +131,7 @@ const HalfmyDAF2025Letter = () => {
             <li>
               <strong>Initiate the Donation:</strong>
 
-              <ul className="mx-10">
+              <ul className="mx-3 sm:mx-10">
                 <li>
                   Make a grant recommendation from their DAF sponsor’s platform
                   to <strong>Virufy</strong> (minimum grant amount $250)
@@ -147,7 +147,7 @@ const HalfmyDAF2025Letter = () => {
                 Commitment Form
               </a>
               :
-              <ul className="mx-10">
+              <ul className="mx-3 sm:mx-10">
                 <li>
                   Fill out this simple commitment form pledging to spend at
                   least half of their DAF account balance by{' '}
@@ -179,11 +179,11 @@ const HalfmyDAF2025Letter = () => {
             Virufy’s role in #HalfMyDAF 2025 is proactive outreach.
             Specifically, Virufy must:
           </p>
-          <ol className="mx-10 my-2">
+          <ol className="mx-3 my-2 sm:mx-10">
             <li>
               <strong>Identify and Reach Potential DAF Donors:</strong>
 
-              <ul className="mx-10">
+              <ul className="mx-3 sm:mx-10">
                 <li>
                   Board members and stakeholders may use their networks to find
                   individuals or organizations with existing DAF accounts.
@@ -197,7 +197,7 @@ const HalfmyDAF2025Letter = () => {
             <li>
               <strong>Facilitate Efficient Fund Transfers:</strong>
 
-              <ul className="mx-10">
+              <ul className="mx-3 sm:mx-10">
                 <li>
                   Register for electronic ACH payments through Amalgamated
                   Foundation’s GranteeView Portal to ensure we receive the money

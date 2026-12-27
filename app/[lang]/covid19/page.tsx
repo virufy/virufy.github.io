@@ -34,7 +34,7 @@ const Covid19Page = ({ params: { lang } }: { params: { lang: Locale } }) => {
           />
 
           {/* Text Container */}
-          <div className="relative flex h-[300px] flex-col items-center justify-center md:h-[650px]">
+          <div className="relative flex h-[300px] flex-col items-center justify-center pt-24 md:h-[650px] md:pt-0">
             {/* Sizing & Spacing Container */}
             <div className="max-w-xl px-8 text-center font-medium text-white md:max-w-4xl">
               <h1 className="font-large text-2xl leading-loose md:text-4xl md:leading-normal">

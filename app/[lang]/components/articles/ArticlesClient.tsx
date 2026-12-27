@@ -124,7 +124,7 @@ const ArticlesClient = ({ content, params, section }: Props) => {
               {content.pillSelector.options.map((option) => {
                 const isActive = option.id === section;
                 const baseClasses =
-                  'font-inter rounded-full px-6 py-3 text-base font-medium leading-[24px] tracking-[-0.31px] transition';
+                  'font-inter rounded-full px-4 py-3 text-base font-medium leading-[24px] tracking-[-0.31px] transition sm:px-6';
 
                 if (isActive) {
                   return (

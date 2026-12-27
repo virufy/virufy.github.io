@@ -108,7 +108,6 @@ const JobDetailPage = ({
           <li
             key={index}
             style={{
-              color: 'white',
               listStylePosition: 'inside',
               paddingLeft: '1.2em',
               textIndent: '-1.2em',
@@ -118,7 +117,6 @@ const JobDetailPage = ({
             <a
               href={`mailto:${emailMatch[0]}`}
               style={{
-                color: '#00000',
                 textDecoration: 'underline',
               }}
             >
