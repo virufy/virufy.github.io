@@ -391,7 +391,7 @@
   }
   [dir="rtl"] & {
     right: auto;
-    left: 12px;
+    left: 52px;
   }
 `),Oi=zr.div`
   position: absolute;
