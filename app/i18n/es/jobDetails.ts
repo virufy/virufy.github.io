@@ -909,23 +909,23 @@ const jobDetails: JobDetails = {
     description:
       'Buscando personas apasionadas por la salud global y que quieran contribuir como voluntarios a tiempo parcial, incluso si una función específica no figura actualmente en la lista. Esta es su oportunidad para decirnos cómo le gustaría apoyar la misión de Virufy de aprovechar la IA para la detección y respuesta a pandemias.',
     region: 'UAE',
-    hours: ['Más de 10 horas por semana mientras localiza políticas activamente.'],
+    hours: [
+      'Horario flexible de voluntariado a tiempo parcial, normalmente de 5 a 10 horas por semana.',
+    ],
     responsibilities: [
-      'Definir la hoja de ruta del producto y gestionar la cartera de productos.',
-      'Analizar las necesidades de los usuarios y las condiciones del mercado.',
-      'Comunicar los requisitos del producto al equipo de desarrollo.',
-      'Priorice las tareas y asegúrese de que se realicen con éxito.',
-      'Desarrollar, implementar y mantener cronogramas de producción.',
-      'Trabaje en colaboración con el equipo de desarrollo, UI/UX y empresas asociadas.',
+      'Cuéntanos en qué área te gustaría colaborar: ingeniería, datos y aprendizaje automático, investigación clínica, operaciones, recursos humanos o comunicaciones.',
+      'Trabaja con un líder de equipo en tareas acordes con tus habilidades y disponibilidad.',
+      'Participa en las reuniones del equipo y comparte los avances en Slack.',
+      'Cumple las normas de privacidad y seguridad de datos de Virufy al manejar datos de estudios.',
     ],
     minQualifications: [
       'Legalmente autorizado para trabajar en los Estados Unidos (No patrocinamos Visas).',
-      'Graduado de escuela secundaria o título universitario.',
-      'Identificación con fotografía válida (licencia de conducir o pasaporte).',
-      'Debe ser multilingüe (inglés, español y portugués).',
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
+      'Ser estudiante, recién graduado o profesional de un campo afín.',
+      'Inglés fluido.',
     ],
     desiredSkills: [
-      'Experiencia previa en producto.',
+      'Se valora el conocimiento de árabe.',
       'Organizado, colaborativo y orientado a los detalles.',
       'Habilidades de comunicación excepcionales.',
       'Fuerte sentido de responsabilidad.',
@@ -963,21 +963,22 @@ const jobDetails: JobDetails = {
   'uae-machine-learning-engineer': {
     title: 'Ingeniero de Aprendizaje Automático',
     description:
-      'Nuestro equipo de voluntarios a tiempo parcial trabaja con aprendizaje automático, aprendizaje profundo y análisis de señales para el análisis de audio en un entorno médico. Damos la bienvenida a individuos con experiencia profesional en estos dominios para postular. El candidato estará inmerso en un entorno colaborativo junto a ingenieros de IA y mentores.',
+      'Nuestro equipo de voluntarios aplica el aprendizaje automático y el procesamiento de señales al audio en el ámbito de la salud. Apoyarás las canalizaciones de datos y los modelos junto con ingenieros de IA y mentores.',
     region: 'UAE',
     hours: [
-      'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
+      'El puesto tiene una duración de 3 a 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
     ],
     responsibilities: [
-      'Mantener la tubería ETL para datos.',
-      'Preprocesar datos para modelos de aprendizaje automático.',
-      'Asistir a reuniones semanales del equipo para discutir avances y actualizaciones de estado.',
-      'Realizar cualquier otra tarea administrativa según sea necesario para el equipo de Aprendizaje Automático.',
+      'Mantener las canalizaciones de ingesta de datos y ETL para los flujos de trabajo de aprendizaje automático.',
+      'Preprocesar, limpiar y validar conjuntos de datos.',
+      'Escribir scripts de Python para automatizar el procesamiento de datos en la nube y de forma local.',
+      'Apoyar las pruebas y la evaluación de modelos de aprendizaje automático para audio.',
+      'Documentar el trabajo y compartir los hallazgos en las reuniones del equipo.',
     ],
     minQualifications: [
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
-      'Graduado de secundaria o título universitario.',
-      'Identificación con foto válida (licencia de conducir o pasaporte).',
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
+      'Ser estudiante de pregrado o de maestría.',
     ],
     desiredSkills: [
       'Experiencia con Python y Pandas o bibliotecas de datos similares.',
@@ -1160,22 +1161,22 @@ const jobDetails: JobDetails = {
   'uae-project-manager': {
     title: 'Gerente de Proyecto (Project Manager)',
     description:
-      'Buscamos un/a Gerente de Proyecto con talento que disfrute resolver problemas en el momento. Trabajarás junto con el/la Líder de Operaciones de la empresa ejecutando múltiples proyectos e iniciativas con plazos ajustados. Crearás sistemas y procesos para facilitar el flujo del trabajo en un entorno tipo startup. Eso significa que también estarás construyendo procesos eficientes junto al liderazgo. Consulta más detalles del rol a continuación.',
+      'Nuestro equipo de voluntarios gestiona proyectos de IA para la salud que abarcan ingeniería, investigación y operaciones. Trabajarás con el líder de operaciones para planificar los proyectos y darles seguimiento.',
     region: 'UAE',
     hours: [
       'El puesto tiene una duración de 6 meses. Se solicita invertir entre 10-15 horas por semana en el desarrollo de su rol dentro de esta organización.',
     ],
     responsibilities: [
-      'Trabajar con el/la Líder de Operaciones en diferentes actividades para establecer la organización adecuadamente.',
-      'Coordinar con varios equipos y departamentos en distintos países. Ser el punto de contacto para toda la comunicación, proyectos e iniciativas.',
-      'Hacer seguimiento de proyectos e iniciativas desde su inicio hasta su finalización y mantener documentación precisa de los hitos.',
-      'Informar al equipo directivo sobre el estado de los proyectos, plazos, entregables y posibles obstáculos.',
-      'Mitigar riesgos y encontrar soluciones eficientes ante problemas que surjan durante los proyectos.',
+      'Planificar y coordinar los proyectos y darles seguimiento, de principio a fin.',
+      'Llevar la documentación de los proyectos, las notas de las reuniones y las acciones pendientes.',
+      'Identificar riesgos y dependencias, y ayudar a planificar medidas de mitigación.',
+      'Informar al equipo directivo y a las partes interesadas sobre los avances.',
+      'Mejorar los procesos y flujos de trabajo del equipo.',
     ],
     minQualifications: [
       'Autorización legal para trabajar en los Estados Unidos (no patrocinamos Visas).',
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
       'Graduado/a de secundaria o título universitario.',
-      'Documento de identidad válido (licencia de conducir o pasaporte).',
     ],
     desiredSkills: [
       'Experiencia previa en gestión de proyectos (preferida).',
@@ -1184,6 +1185,7 @@ const jobDetails: JobDetails = {
       'Excelentes habilidades de comunicación escrita y verbal.',
       'Persona organizada y ordenada.',
       'Actitud de liderazgo (proactivo/a).',
+      'Se valora el conocimiento de árabe.',
     ],
     questions: ['Comunícate con hr@virufy.org y te responderemos con prontitud.'],
   },
@@ -1403,8 +1405,8 @@ const jobDetails: JobDetails = {
     ],
     minQualifications: [
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas H-1B).',
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
       'Graduado de secundaria o con título universitario.',
-      'Identificación con foto válida (licencia de conducir o pasaporte).',
       '2 o más años de experiencia en análisis y desarrollo de sistemas.',
       'Dominio intermedio de programación en Python, SQL y gestión de bases de datos.',
       'Habilidades analíticas comprobadas.',
@@ -1460,8 +1462,8 @@ const jobDetails: JobDetails = {
     ],
     minQualifications: [
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos visas).',
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
       'Graduado de secundaria o con título universitario.',
-      'Identificación con foto válida (licencia de conducir o pasaporte).',
       'Dos o más años de experiencia como redactor técnico eficaz.',
       'Capacidad comprobada para aprender y comprender rápidamente temas complejos.',
       'Experiencia redactando documentación y manuales de procedimiento para diversos públicos.',
@@ -1569,13 +1571,12 @@ const jobDetails: JobDetails = {
       'Realizar demostraciones que muestren los servicios de la empresa para soluciones de TI en tecnologías, incluida la integración con software de terceros.',
     ],
     minQualifications: [
+      'Residir en los EAU y estar disponible en el horario laboral de los EAU (GST, UTC+4).',
       'Título universitario en Negocios, Ingeniería, Economía y/o campo relacionado con Tecnología o experiencia equivalente.',
       'Mínimo de 2+ años en áreas específicas del dominio tecnológico (desarrollo de software, computación en la nube, ingeniería de sistemas, infraestructura, seguridad, redes, datos y análisis).',
       'Mínimo de 2+ años de experiencia en sistemas operativos Linux, Windows, AWS, Azure, programación en SQL, Python.',
       'Habilidades de comunicación para interactuar y comprender temas técnicos y tecnologías emergentes y su relevancia para el mercado.',
       'Autorizado legalmente para trabajar en los Estados Unidos (No patrocinamos Visas H-1B).',
-      'Graduado de escuela secundaria o con título universitario.',
-      'Identificación con foto válida (Licencia de conducir o pasaporte).',
     ],
     desiredSkills: [
       '2 a 3 años de experiencia trabajando con tecnologías y arquitecturas de AWS.',
