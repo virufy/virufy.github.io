@@ -155,7 +155,7 @@ const PressPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
         <p className="mt-6">
           <Link
             href={`/${lang}/publications`}
-            className="font-bold text-[#3074DC] underline"
+            className="font-bold text-[#0E72C9] underline"
           >
             {papers.allLink}
           </Link>

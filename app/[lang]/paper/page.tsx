@@ -73,10 +73,10 @@ const PapersPage = ({ params: { lang } }: { params: { lang: Locale } }) => {
                 />
 
                 <Title
-                  H="h2"
+                  H=""
                   as="h2"
                   Text={section.title}
-                  TitleClassProps="mb-4 text-xl font-bold text-gray-600"
+                  TitleClassProps="mb-4 text-xl font-bold text-gray-600 md:text-[2.3rem] md:leading-[2.1rem] lg:text-2xl"
                 />
 
                 {section.links.map((link, linkIndex) => (
